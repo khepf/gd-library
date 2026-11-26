@@ -563,7 +563,8 @@
       link.classList.toggle("active", link.dataset.artist === tab));
     document.body.dataset.artist = tab;
     $("#songPanel").classList.toggle("hidden", tab !== "songs");
-    $("#shelves").classList.toggle("hidden", tab === "songs");
+    $("#gamePanel").classList.toggle("hidden", tab !== "game");
+    $("#shelves").classList.toggle("hidden", tab === "songs" || tab === "game");
   }
 
   function renderSongs() {
@@ -848,6 +849,7 @@
     index: 0,
     loadToken: 0,
     cue: null, // regex for the song to start on, when opened from a song search
+    start: null, // { id, url, time }: start this recording at that song and second and play, when opened from the game
     gapless: false, // this tape streams through `gapless` (see gapless.js) rather than one file at a time
   };
   const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
@@ -945,6 +947,16 @@
       if (player.gapless) gapless.load(tracks);
       renderTrackList();
       $("#cassette").classList.remove("empty");
+      // opened from the game: pick up the song where the game left it, and keep playing
+      const start = player.start && player.start.id === rec.id ? player.start : null;
+      player.start = null;
+      const startAt = start ? tracks.findIndex((t) => t.url === start.url) : -1;
+      if (startAt >= 0) {
+        loadTrack(startAt, false);
+        if (start.time > 0) seekTo(start.time);
+        play();
+        return;
+      }
       // opened from a song search: wind the tape to that song
       const cueAt = player.cue ? tracks.findIndex((t) => player.cue.test(t.title)) : -1;
       loadTrack(Math.max(cueAt, 0), false);
@@ -1158,7 +1170,10 @@
   function play() {
     if (!player.tracks.length) return;
     initMeter(); // needs a user gesture, which every play() call comes from
-    audio.play().catch((e) => { if (e.name !== "AbortError") lcd(undefined, undefined, "TAPE JAMMED"); });
+    audio.play().catch((e) => {
+      if (e.name === "NotAllowedError") lcd(undefined, undefined, "PRESS PLAY ▶");
+      else if (e.name !== "AbortError") lcd(undefined, undefined, "TAPE JAMMED");
+    });
   }
   function pause() { audio.pause(); }
   function stopAudio(silent) {
@@ -1391,14 +1406,17 @@
       location.replace(`#/${DEFAULT_ARTIST}/${parts.join("/")}`);
       return;
     }
-    const isTab = (t) => t === "songs" || !!ARTISTS[t];
+    const isTab = (t) => t === "songs" || t === "game" || !!ARTISTS[t];
     if (!isTab(parts[0])) {
       let saved = null;
       try { saved = localStorage.getItem("gdvault:artist"); } catch { /* ignore */ }
-      location.replace(`#/${isTab(saved) ? saved : DEFAULT_ARTIST}`);
+      location.replace(`#/${isTab(saved) && saved !== "game" ? saved : DEFAULT_ARTIST}`);
       return;
     }
-    try { localStorage.setItem("gdvault:artist", parts[0]); } catch { /* ignore */ }
+    if (parts[0] !== "game") {
+      window.JerryGame?.hide();
+      try { localStorage.setItem("gdvault:artist", parts[0]); } catch { /* ignore */ }
+    }
 
     const showWall = () => {
       if (player.show) closePlayer();
@@ -1410,6 +1428,15 @@
       $("#boxview").classList.remove("hidden");
     };
     const decode = (s) => { try { return decodeURIComponent(s); } catch { return s; } };
+
+    if (parts[0] === "game") {
+      showWall();
+      wallArtist = null;
+      setTab("game", "Hear a song from a random show and guess the year");
+      window.JerryGame?.show({ api, ARTISTS, cueTape: (start) => { player.start = start; } });
+      trackView("/game", "Guess the Year");
+      return;
+    }
 
     let date, recId, path, label, boxTitle, extra;
     if (parts[0] === "songs") {

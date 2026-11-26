@@ -100,6 +100,89 @@ button { font: inherit; cursor: pointer; }
 .song-picks .chip { text-decoration: none; }
 .song-note { opacity: .7; font-size: .85rem; margin-top: 26px; }
 
+/* Game tab */
+.game-panel { max-width: 640px; margin: 18px auto 0; text-align: center; }
+.game-panel h3 {
+  font-family: "Permanent Marker", cursive; font-weight: normal; color: #ffd86b;
+  margin: 10px 0; font-size: 1.6rem; text-shadow: 2px 2px 0 rgba(0,0,0,.5);
+}
+.game-panel h4 { font-family: "Permanent Marker", cursive; font-weight: normal; color: #ffd86b; margin: 0 0 8px; }
+.game-intro { opacity: .9; margin: 0 auto 18px; max-width: 520px; }
+.game-start { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+#gameNick {
+  font: inherit; font-size: 1.15rem; padding: 8px 12px; border-radius: 6px; border: 0;
+  background: rgba(243,233,210,.95); color: #2b1c11; flex: 1 1 220px; max-width: 300px; min-width: 0;
+}
+.chip-go { background: #ffd86b; box-shadow: 0 3px 0 #b5361d; font-family: "Permanent Marker", cursive; }
+.chip-go:active { box-shadow: 0 1px 0 #b5361d; }
+.game-buttons { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 14px; }
+
+.game-hud {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  font-family: "VT323", monospace; font-size: 1.5rem; color: var(--lcd);
+  background: #10170c; border-radius: 6px; padding: 4px 14px;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,.7);
+}
+.game-nick { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.game-lives { color: #ff6b5a; letter-spacing: 2px; }
+.game-status { font-family: "Permanent Marker", cursive; font-size: 1.4rem; margin: 18px 0 10px; min-height: 1.6em; }
+.game-status.is-right { color: #9fe870; }
+.game-status.is-wrong { color: #ff8a7a; }
+
+.game-timer {
+  position: relative; height: 22px; border-radius: 999px; overflow: hidden;
+  background: rgba(0,0,0,.4); box-shadow: inset 0 2px 4px rgba(0,0,0,.6); margin-bottom: 16px;
+}
+.game-timer-fill {
+  position: absolute; inset: 0; background: #ffd86b; transform-origin: left;
+  transition: transform .1s linear, background .3s;
+}
+.game-timer-fill.hurry { background: #e4572e; }
+.game-timer-num {
+  position: relative; font-family: "VT323", monospace; font-size: 1.3rem; line-height: 22px;
+  color: #2b1c11; text-shadow: 0 0 4px rgba(255,255,255,.6);
+}
+
+.game-choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.game-choice {
+  font-family: "Permanent Marker", cursive; font-size: 1.6rem; padding: 14px 0;
+  border: 0; border-radius: 6px; color: var(--marker);
+  background: linear-gradient(var(--kraft-light), var(--kraft)); box-shadow: 0 4px 0 var(--kraft-dark);
+}
+.game-choice:not(:disabled):hover { filter: brightness(1.08); }
+.game-choice:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1px 0 var(--kraft-dark); }
+.game-choice:disabled { cursor: default; opacity: .55; }
+.game-choice.right { background: #9fe870; box-shadow: 0 4px 0 #4f8f2c; opacity: 1; }
+.game-choice.wrong { background: #ff8a7a; box-shadow: 0 4px 0 #b5361d; opacity: 1; }
+@media (max-width: 420px) { .game-choices { grid-template-columns: repeat(2, 1fr); } }
+.game-quit { margin-top: 18px; background: none; border: 0; color: var(--cream); opacity: .6; text-decoration: underline; }
+
+.game-reveal {
+  margin: 18px auto 14px; padding: 12px 16px; max-width: 480px;
+  background: var(--cream); color: #2b1c11; border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.4); transform: rotate(-.6deg);
+}
+.game-reveal-song { font-family: "Permanent Marker", cursive; font-size: 1.3rem; }
+.game-reveal-venue { opacity: .8; }
+.game-reveal-link { color: #b5361d; display: inline-block; margin-top: 6px; }
+
+.game-final { font-family: "VT323", monospace; font-size: 4.5rem; line-height: 1; color: var(--lcd); text-shadow: 0 0 12px rgba(159,232,112,.5); }
+.game-final-sub { margin: 4px 0; }
+.game-saving { opacity: .75; font-size: .9rem; min-height: 1.3em; }
+
+.game-board { margin: 28px auto 0; max-width: 420px; }
+.game-board-note { opacity: .7; }
+.game-scores { list-style: none; counter-reset: rank; padding: 0; margin: 0; text-align: left; }
+.game-scores li {
+  counter-increment: rank; display: grid; grid-template-columns: 2em 1fr auto auto; gap: 10px; align-items: baseline;
+  padding: 4px 8px; border-bottom: 1px dashed rgba(243,233,210,.2);
+}
+.game-scores li::before { content: counter(rank) "."; opacity: .6; }
+.game-scores li.mine { background: rgba(255,216,107,.18); border-radius: 4px; }
+.gs-nick { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gs-score { font-family: "VT323", monospace; font-size: 1.3rem; color: #ffd86b; }
+.gs-when { opacity: .6; font-size: .85rem; }
+
 /* year labels between a song's tapes */
 .tape-year {
   grid-column: 1 / -1;

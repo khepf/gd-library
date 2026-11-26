@@ -13,6 +13,8 @@ A wall of cardboard boxes, one per year, holding live Grateful Dead (1965–1995
   - Click any song on the J-card to jump to it.
   - The *Source* menu switches between the recordings of the same show (SBD, AUD, matrix and so on). Recordings are listed most-played first (rating breaks ties), and the most-played one loads first.
 
+- **Game** (`#/game`): Guess the Year. Enter a nickname, or play as guest (you get `Guest` plus a random 6-digit number). Each round plays a random song from a random Grateful Dead or Jerry Garcia show, starting somewhere in the middle. Pick the year from six choices (keys `1`–`6` work too). You get 15 seconds, and the clock only runs while sound is playing. A right answer scores 100 points plus 10 for every second left. A wrong answer or running out of time costs a life, and the game ends after three. After each answer you can go on to the next song or end the game. "Hear the whole show" also ends the game and saves your score. It then loads that tape in the player and keeps playing the song from where the clip had reached.
+
 Keyboard: `Space` plays or pauses, `←`/`→` go to the previous or next song, and `Esc` ejects or goes back. Media keys and lock-screen controls also work.
 
 ## Run
@@ -37,3 +39,17 @@ python -m http.server 8000     # then open http://localhost:8000
 ## Analytics
 
 Google Tag Manager (container `GTM-559GRVHW`) is loaded in `index.html`. The app is a single page that changes views using the URL after `#`, so on every view change it pushes a `virtual_page_view` event to the `dataLayer`. The event carries `page_path` (e.g. `/gd/1977/1977-05-08`), `page_location`, `page_title`, `artist`, `year` and `show_date`. In GTM, a GA4 Event tag named `page_view` fires on that custom event, and the Google tag has `send_page_view` set to `false` so the first page isn't counted twice.
+
+## Game scoreboard (Firebase)
+
+When a game ends with a score above zero, the score is saved on the player's device (`localStorage`). If `firebase-config.js` is filled in, it is also added to a Firestore collection called `scores`, with these fields: `nickname`, `score`, `correct`, `rounds`, `playedAt` (server time) and `playedAtLocal` (the player's clock, in ISO format). The game screen shows the top 10.
+
+To set it up:
+
+1. In the [Firebase console](https://console.firebase.google.com), create a project (or use an existing one), then add a **Web app** to it.
+2. Go to **Build › Firestore Database** and create a database in production mode.
+3. Open the database's **Rules** tab, paste in the contents of `firestore.rules`, and publish.
+4. Copy the web app's config object into `firebase-config.js`. These values aren't secret, so they can be committed.
+5. If you've restricted the API key, add your site's domain under **Authentication › Settings › Authorized domains**, or in the key's HTTP referrer list in Google Cloud.
+
+The Firebase SDK loads from Google's CDN only when the game needs it, so there is still no build step. The rules allow anyone to read scores and to add one, but not to change or delete a score, and they reject entries that couldn't be real (more than 250 points per right answer, or more than 3 misses). Scores are still sent by the browser, though, so a determined cheater could post a fake score that passes those checks. Delete it from the Firebase console if that happens.
