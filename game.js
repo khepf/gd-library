@@ -1,8 +1,9 @@
 /* =========================================================
    Guess the Year: a random song from a random GD or JG show, joined mid-song.
    Pick the year from six choices within 15 seconds. Three misses and the game ends.
-   Loaded before app.js; app.js calls JerryGame.show({ api, ARTISTS }) from its router.
+   Loaded before app.js; app.js calls JerryGame.show({ api, ARTISTS, cueTape }, roomCode) from its router.
    Scores go to Firestore when firebase-config.js is filled in, and always to localStorage.
+   Live multiplayer rooms are in game-live.js, which uses the pieces exported here as JerryGame.kit.
    ========================================================= */
 (() => {
   "use strict";
@@ -58,7 +59,7 @@
   // ---------------------------------------------------------
   // picking a song
   // ---------------------------------------------------------
-  async function pickRound() {
+  async function pickRound(used = game.used) {
     const { api, ARTISTS } = deps;
     for (let attempt = 0; attempt < 8; attempt++) {
       try {
@@ -66,7 +67,7 @@
         const artist = Math.random() < 0.6 ? "gd" : "jg";
         const a = ARTISTS[artist];
         const shows = (await api.searchYear(artist, randInt(a.first, a.last)))
-          .filter((s) => !game.used.has(`${artist}:${s.date}`));
+          .filter((s) => !used.has(`${artist}:${s.date}`));
         if (!shows.length) continue;
         const show = pick(shows);
         const rec = show.recordings[0]; // the most-played recording: usually the best sounding
@@ -96,9 +97,10 @@
     audio.play().catch(() => { /* the tap-to-play button covers this */ });
   }
 
-  // Load the track, jump to somewhere between 20% and 70% of the way in, and play.
+  // Load the track, jump to `frac` of the way in (by default somewhere between 20% and 70%), and play.
   // Resolves once sound is coming out; rejects if the tape won't load.
-  function playClip(track, token) {
+  // isCurrent() says whether the round that asked for this clip is still the one on screen.
+  function playClip(track, { frac = 0.2 + Math.random() * 0.5, isCurrent }) {
     return new Promise((resolve, reject) => {
       const off = () => {
         clearTimeout(timeout);
@@ -107,10 +109,10 @@
         audio.removeEventListener("error", onError);
       };
       const onMeta = () => {
-        const d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : game.round.track.duration;
-        if (d) audio.currentTime = d * (0.2 + Math.random() * 0.5);
+        const d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : track.duration;
+        if (d) audio.currentTime = d * frac;
         audio.play().catch((err) => {
-          if (err.name !== "NotAllowedError" || token !== game.token) return;
+          if (err.name !== "NotAllowedError" || !isCurrent()) return;
           // the browser wants a tap first
           clearTimeout(timeout);
           showTapToPlay();
@@ -138,12 +140,14 @@
   // ---------------------------------------------------------
   const panel = () => $("#gamePanel");
   function screen(...nodes) {
+    panel().classList.remove("menu"); // the wide two-card layout is only for the start screen
     panel().replaceChildren(...nodes);
   }
 
   function hud() {
     const h = el("div", "game-hud");
     h.append(
+      el("span", "game-mode-tag", "Solo game"),
       el("span", "game-nick", game.nickname),
       el("span", "game-score", `Score ${game.score}`),
       el("span", "game-lives", "♥".repeat(game.lives) + "♡".repeat(LIVES - game.lives)),
@@ -152,41 +156,75 @@
     return h;
   }
 
-  function startScreen() {
+  // the colour theme and labels: solo is yellow, live rooms are blue
+  function setMode(mode) {
+    panel().classList.toggle("mode-live", mode === "live");
+  }
+
+  // The game menu: a nickname at the top, then two cards side by side.
+  // Left (yellow): Solo. Right (blue): With friends. Each card has its own rules, buttons and high scores.
+  function startScreen(roomCode) {
     game.token++;
     stopTimer();
     stopAudio();
-    const intro = el("p", "game-intro",
-      `You'll hear a song from a random Grateful Dead or Jerry Garcia show, joined somewhere in the middle. ` +
-      `Pick the year it was played. You have ${ROUND_SECONDS} seconds per song, and three misses end the game.`);
+    setMode(null);
+    const liveOK = !!(window.JerryLive && firebaseReady());
 
-    const form = el("form", "game-start");
+    // nickname, used by both cards
+    const nickRow = el("div", "game-start");
     const input = el("input");
     input.id = "gameNick";
     input.type = "text";
     input.maxLength = 20;
-    input.placeholder = "Your nickname";
-    input.setAttribute("aria-label", "Nickname");
+    input.placeholder = "Nickname (optional)";
+    input.setAttribute("aria-label", "Nickname (optional)");
     input.autocomplete = "nickname";
     try { input.value = localStorage.getItem(NICK_KEY) || ""; } catch { /* ignore */ }
-    const go = el("button", "chip chip-go", "Start");
-    go.type = "submit";
-    const guest = el("button", "chip", "Play as guest");
-    guest.type = "button";
-    form.append(input, go, guest);
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
+    nickRow.append(input);
+    const nickMsg = el("p", "game-saving", "Leave it blank to play as a guest.");
+    // the nickname to play under: what was typed, or a guest name like Guest482913
+    const getNick = () => {
       const nick = cleanNick(input.value);
-      if (!nick) { input.focus(); input.placeholder = "Type a nickname, or play as guest"; return; }
       try { localStorage.setItem(NICK_KEY, nick); } catch { /* ignore */ }
-      startGame(nick);
-    });
-    guest.addEventListener("click", () => startGame(`Guest${randInt(100000, 999999)}`));
+      return nick || `Guest${randInt(100000, 999999)}`;
+    };
 
+    const cards = el("div", "game-cards");
+    cards.append(card("solo", "Solo", soloMenu(getNick)));
+    if (liveOK) {
+      const friends = card("live", "With friends", window.JerryLive.menu(getNick, roomCode));
+      if (roomCode) friends.classList.add("invited");
+      cards.append(friends);
+    } else {
+      cards.classList.add("single");
+    }
+
+    screen(
+      el("h3", null, "Guess the Year"),
+      el("p", "game-intro", "Hear a song from a live Grateful Dead or Jerry Garcia tape, joined somewhere in the middle. Name the year it was played."),
+      nickRow, nickMsg, cards,
+    );
+    panel().classList.add("menu");
+    if (!matchMedia("(pointer: coarse)").matches) (roomCode ? $("#roomCode") || input : input).focus();
+  }
+
+  function card(kind, title, nodes) {
+    const c = el("section", `game-card ${kind === "live" ? "mode-live" : "solo"}`);
+    c.append(el("h4", "game-card-title", title), ...nodes);
+    return c;
+  }
+
+  function soloMenu(getNick) {
+    const rules = el("ul", "game-rules");
+    for (const t of ["Just you against the tapes", `${ROUND_SECONDS} seconds per song`, "3 misses and the game's over"]) rules.append(el("li", null, t));
+    const go = el("button", "chip chip-go", "Start a solo game");
+    go.type = "button";
+    go.addEventListener("click", () => { const nick = getNick(); if (nick) startGame(nick); });
+    const row = el("div", "game-buttons");
+    row.append(go);
     const board = el("div", "game-board");
-    screen(el("h3", null, "Guess the Year"), intro, form, board);
     fillLeaderboard(board);
-    if (!matchMedia("(pointer: coarse)").matches) input.focus();
+    return [rules, row, board];
   }
 
   function cleanNick(s) {
@@ -195,6 +233,7 @@
 
   function startGame(nickname) {
     unlockAudio();
+    setMode("solo");
     Object.assign(game, { nickname, score: 0, correct: 0, rounds: 0, lives: LIVES, next: null });
     game.used.clear();
     nextRound();
@@ -219,7 +258,7 @@
     roundScreen();
     $(".game-status").textContent = "Loading the tape…";
     try {
-      await playClip(round.track, token);
+      await playClip(round.track, { isCurrent: () => token === game.token });
     } catch {
       if (token !== game.token) return;
       nextRound(); // that tape wouldn't play; quietly try another
@@ -228,7 +267,7 @@
     if (token !== game.token) return;
     $(".game-status").textContent = "Which year?";
     panel().querySelectorAll(".game-choice").forEach((b) => { b.disabled = false; });
-    startTimer();
+    startTimer(() => answer(null));
   }
 
   function roundScreen() {
@@ -260,7 +299,7 @@
   }
 
   // the clock only runs while sound is actually playing, so a slow connection doesn't eat your time
-  function startTimer() {
+  function startTimer(onTimeUp) {
     game.elapsed = 0;
     let last = performance.now();
     game.timer = setInterval(() => {
@@ -272,7 +311,7 @@
       if (fill) fill.style.transform = `scaleX(${left / ROUND_SECONDS})`;
       if (num) num.textContent = String(Math.ceil(left));
       if (fill) fill.classList.toggle("hurry", left <= 5);
-      if (left <= 0) answer(null);
+      if (left <= 0) onTimeUp();
     }, 100);
   }
   function stopTimer() {
@@ -380,7 +419,7 @@
     buttons.append(again, change);
     const board = el("div", "game-board");
     screen(
-      el("h3", null, "Game over"),
+      el("h3", null, "Solo game over"),
       el("div", "game-final", String(entry.score)),
       el("p", "game-final-sub", `${entry.nickname}: ${entry.correct} right out of ${entry.rounds} songs`),
       saving, buttons, board,
@@ -436,9 +475,22 @@
     fbPromise ??= Promise.all([
       import(`https://www.gstatic.com/firebasejs/${FIREBASE_VERSION}/firebase-app.js`),
       import(`https://www.gstatic.com/firebasejs/${FIREBASE_VERSION}/firebase-firestore.js`),
-    ]).then(([app, fs]) => ({ fs, db: fs.getFirestore(app.initializeApp(window.FIREBASE_CONFIG)) }));
+      import(`https://www.gstatic.com/firebasejs/${FIREBASE_VERSION}/firebase-auth.js`),
+    ]).then(([app, fs, auth]) => {
+      const fbApp = app.initializeApp(window.FIREBASE_CONFIG);
+      return { fs, db: fs.getFirestore(fbApp), authLib: auth, auth: auth.getAuth(fbApp) };
+    });
     fbPromise.catch(() => { fbPromise = null; });
     return fbPromise;
+  }
+
+  // Rooms need to know who's who. Anonymous sign-in gives each browser a lasting id with no account,
+  // and the rules use it so players can only write their own answers.
+  async function signIn() {
+    const fb = await firebase();
+    await fb.auth.authStateReady();
+    if (!fb.auth.currentUser) await fb.authLib.signInAnonymously(fb.auth);
+    return fb.auth.currentUser.uid;
   }
 
   async function saveRemote(entry) {
@@ -446,21 +498,28 @@
     await fs.addDoc(fs.collection(db, "scores"), { ...entry, playedAt: fs.serverTimestamp() });
   }
 
-  async function topScores() {
+  // solo games go in "scores", multiplayer results in "liveScores"
+  const BOARDS = {
+    solo: { collection: "scores", online: "Solo high scores", local: "Your best solo scores" },
+    live: { collection: "liveScores", online: "Multiplayer high scores" },
+  };
+
+  async function topScores(kind) {
     const { fs, db } = await firebase();
-    const snap = await fs.getDocs(fs.query(fs.collection(db, "scores"), fs.where("score", ">", 0), fs.orderBy("score", "desc"), fs.limit(10)));
+    const snap = await fs.getDocs(fs.query(fs.collection(db, BOARDS[kind].collection), fs.where("score", ">", 0), fs.orderBy("score", "desc"), fs.limit(10)));
     return snap.docs.map((d) => {
       const v = d.data();
       return { ...v, when: v.playedAt?.toDate?.() || new Date(v.playedAtLocal) };
     });
   }
 
-  async function fillLeaderboard(box, mine) {
+  // mine: the entry just saved, to highlight it
+  async function fillLeaderboard(box, mine, kind = "solo") {
     const online = firebaseReady();
-    box.replaceChildren(el("h4", null, online ? "Top scores" : "Your best scores"), el("p", "game-board-note", "Loading…"));
+    box.replaceChildren(el("h4", null, online ? BOARDS[kind].online : BOARDS[kind].local), el("p", "game-board-note", "Loading…"));
     let rows;
     try {
-      rows = online ? await topScores() : loadLocal().filter((r) => r.score > 0).slice(0, 10).map((r) => ({ ...r, when: new Date(r.playedAtLocal) }));
+      rows = online ? await topScores(kind) : loadLocal().filter((r) => r.score > 0).slice(0, 10).map((r) => ({ ...r, when: new Date(r.playedAtLocal) }));
     } catch {
       rows = null;
     }
@@ -473,8 +532,10 @@
     for (const r of rows) {
       const li = el("li");
       if (mine && r.nickname === mine.nickname && r.score === mine.score && r.playedAtLocal === mine.playedAtLocal) li.classList.add("mine");
+      const nick = el("span", "gs-nick", r.nickname);
+      if (kind === "live" && r.players) nick.append(el("span", "gs-detail", r.won ? ` · won, ${r.players} players` : ` · ${r.players} players`));
       li.append(
-        el("span", "gs-nick", r.nickname),
+        nick,
         el("span", "gs-score", String(r.score)),
         el("span", "gs-when", isNaN(r.when) ? "" : r.when.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })),
       );
@@ -485,24 +546,44 @@
 
   // number keys 1-6 pick an answer
   document.addEventListener("keydown", (e) => {
-    if (!game.timer || e.target.matches("input, select, textarea")) return;
+    if (!game.timer || window.JerryLive?.code() || e.target.matches("input, select, textarea")) return;
     const n = parseInt(e.key, 10);
     if (n >= 1 && n <= CHOICES && game.round) answer(game.round.choices[n - 1]);
   });
 
+  const live = () => window.JerryLive;
   window.JerryGame = {
-    show(d) {
+    // roomCode comes from a #/game/ABCD link
+    show(d, roomCode) {
       deps = d;
+      const inRoom = live()?.code();
+      if (roomCode) {
+        if (inRoom === roomCode) return;
+        if (inRoom) live().leave({ quiet: true });
+        startScreen(roomCode);
+        return;
+      }
+      if (inRoom) { live().leave({ quiet: true }); startScreen(); return; } // back to plain #/game
       if (!panel().children.length) startScreen();
     },
     // leaving the Game tab ends whatever was going on
     hide() {
+      if (live()?.code()) live().leave({ quiet: true });
       if (!panel() || !panel().children.length) return;
       game.token++;
       stopTimer();
       stopAudio();
       game.next = null;
       panel().replaceChildren();
+    },
+    // shared with game-live.js
+    kit: {
+      ROUND_SECONDS, BASE_POINTS, POINTS_PER_SECOND, CHOICES, NICK_KEY,
+      $, el, panel, screen, pickRound, playClip, stopAudio, unlockAudio, showTapToPlay,
+      startTimer, stopTimer, elapsed: () => game.elapsed,
+      cleanNick, fmtLongDate, firebase, signIn, setMode, fillLeaderboard,
+      startScreen: (code) => { game.token++; startScreen(code); },
+      deps: () => deps,
     },
   };
 })();

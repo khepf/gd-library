@@ -113,8 +113,8 @@ button { font: inherit; cursor: pointer; }
   font: inherit; font-size: 1.15rem; padding: 8px 12px; border-radius: 6px; border: 0;
   background: rgba(243,233,210,.95); color: #2b1c11; flex: 1 1 220px; max-width: 300px; min-width: 0;
 }
-.chip-go { background: #ffd86b; box-shadow: 0 3px 0 #b5361d; font-family: "Permanent Marker", cursive; }
-.chip-go:active { box-shadow: 0 1px 0 #b5361d; }
+.chip.chip-go { background: #ffd86b; box-shadow: 0 3px 0 #b5361d; font-family: "Permanent Marker", cursive; }
+.chip.chip-go:active { box-shadow: 0 1px 0 #b5361d; }
 .game-buttons { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 14px; }
 
 .game-hud {
@@ -853,3 +853,65 @@ button { font: inherit; cursor: pointer; }
   .key { font-size: .7rem; letter-spacing: 0; }
   .key span { font-size: .95rem; }
 }
+
+/* Game: live rooms */
+#roomCode {
+  font-family: "VT323", monospace; font-size: 1.5rem; letter-spacing: 4px; text-transform: uppercase; text-align: center;
+  padding: 4px 10px; border-radius: 6px; border: 0; width: 6.5em;
+  background: rgba(243,233,210,.95); color: #2b1c11;
+}
+.live-code {
+  font-family: "VT323", monospace; font-size: 4rem; line-height: 1; letter-spacing: 10px; color: var(--lcd);
+  background: #10170c; display: inline-block; padding: 6px 18px 6px 28px; border-radius: 8px;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,.7); text-shadow: 0 0 12px rgba(159,232,112,.5);
+}
+.live-players { list-style: none; padding: 0; margin: 0 auto 14px; max-width: 320px; }
+.live-players li { padding: 4px 8px; border-bottom: 1px dashed rgba(243,233,210,.2); }
+.live-players li.mine { background: rgba(255,216,107,.18); border-radius: 4px; }
+.live-tag { font-size: .75rem; background: #ffd86b; color: #2b1c11; border-radius: 999px; padding: 0 8px; margin-left: 8px; }
+.live-song { white-space: nowrap; }
+.live-waiting { opacity: .8; font-size: .95rem; min-height: 1.4em; }
+.game-choice.picked { background: #f3e9d2; box-shadow: 0 4px 0 #9a8a6a; opacity: 1; outline: 3px solid #ffd86b; }
+.live-standings { margin: 0 auto 10px; max-width: 420px; }
+.game-panel h4 + .live-standings { margin-top: 0; }
+
+/* Game: telling solo and multiplayer apart. Solo keeps the yellow; rooms are blue. */
+/* the start screen: two cards side by side, stacked on phones */
+.game-panel.menu { max-width: 900px; }
+.game-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 10px; align-items: start; }
+.game-cards.single { grid-template-columns: minmax(0, 440px); justify-content: center; }
+@media (max-width: 700px) { .game-cards { grid-template-columns: 1fr; } }
+.game-card {
+  background: rgba(0,0,0,.28); border-radius: 10px; padding: 14px 16px 18px;
+  border-top: 5px solid #ffd86b; box-shadow: 0 6px 16px rgba(0,0,0,.35);
+}
+.game-card.mode-live { border-top-color: #7fd3f0; }
+.game-card.invited { box-shadow: 0 0 0 3px #7fd3f0, 0 6px 16px rgba(0,0,0,.35); }
+.game-card .game-card-title { font-size: 1.5rem; margin: 0 0 6px; }
+.game-rules { list-style: none; padding: 0; margin: 0 0 14px; opacity: .9; }
+.game-rules li { margin: 2px 0; }
+.game-card .game-buttons { margin-top: 0; }
+.game-card .game-board { margin-top: 22px; }
+.live-invite { font-weight: bold; color: #7fd3f0; margin: 0 0 8px; }
+
+.game-hud { flex-wrap: wrap; row-gap: 0; }
+.game-mode-tag {
+  flex-basis: 100%; text-align: left; font-family: "Kalam", cursive; font-size: .85rem;
+  text-transform: uppercase; letter-spacing: 1px; color: #ffd86b; opacity: .9;
+}
+.game-mode-banner { color: #7fd3f0; text-align: center; margin-bottom: 4px; }
+
+.mode-live h3, .mode-live h4 { color: #7fd3f0; }
+.mode-live .game-hud { box-shadow: inset 0 2px 6px rgba(0,0,0,.7), 0 0 0 2px #2e86ab; }
+.mode-live .game-hud .game-mode-tag { color: #7fd3f0; }
+.mode-live .chip.chip-go { background: #7fd3f0; box-shadow: 0 3px 0 #1f5f7a; }
+.mode-live .chip.chip-go:active { box-shadow: 0 1px 0 #1f5f7a; }
+.mode-live .game-timer-fill { background: #7fd3f0; }
+.mode-live .game-timer-fill.hurry { background: #e4572e; }
+.mode-live .gs-score { color: #7fd3f0; }
+.mode-live .game-scores li.mine, .mode-live .live-players li.mine { background: rgba(127,211,240,.16); }
+.mode-live .live-tag { background: #7fd3f0; }
+.mode-live .game-final { color: #7fd3f0; text-shadow: 0 0 12px rgba(127,211,240,.5); }
+.live-or { opacity: .8; align-self: center; }
+.live-join { margin-top: 12px; }
+.gs-detail { opacity: .6; font-size: .8rem; }

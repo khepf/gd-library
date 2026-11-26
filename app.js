@@ -1433,7 +1433,9 @@
       showWall();
       wallArtist = null;
       setTab("game", "Hear a song from a random show and guess the year");
-      window.JerryGame?.show({ api, ARTISTS, cueTape: (start) => { player.start = start; } });
+      // #/game/ABCD is an invite to a live room
+      const room = /^[A-Za-z]{4}$/.test(parts[1] || "") ? parts[1].toUpperCase() : null;
+      window.JerryGame?.show({ api, ARTISTS, cueTape: (start) => { player.start = start; } }, room);
       trackView("/game", "Guess the Year");
       return;
     }
