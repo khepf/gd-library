@@ -4,7 +4,7 @@
    (Project settings > General > Your apps > SDK setup and configuration > Config).
    These values aren't secret: firestore.rules is what keeps the data safe. */
 window.FIREBASE_CONFIG = {
-  apiKey: "AIzaSyDdoP5aI5ePPqrKMIZSfSa_IEyhmpON3HM",
+  apiKey: "instertapikeyhere",
   authDomain: "jerrytapes-net.firebaseapp.com",
   projectId: "jerrytapes-net",
   storageBucket: "jerrytapes-net.firebasestorage.app",
