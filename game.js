@@ -31,7 +31,9 @@
   const NICK_KEY = "gdvault:game:nick";
   const CODE_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ"; // no I or O, which look like 1 and 0
   const ROOM_LIFETIME_MS = 24 * 60 * 60 * 1000; // for an optional Firestore TTL policy on expireAt
-  const USED_KEEP = 300; // how many played shows a room remembers, so songs don't repeat
+  const USED_KEEP = 300;
+  const OPEN_ROOM_MS = 5 * 60 * 1000; // a room that hasn't moved on in this long isn't listed as going on
+  const ROOMS_REFRESH_MS = 8000;      // how often the menu's list of games refreshes // how many played shows a room remembers, so songs don't repeat
   // tracks that aren't a song you could date: tuning, crowd noise, banter, interviews...
   const NOT_A_SONG = /tun(e|ing)|crowd|banter|applause|intro\b|set ?break|encore break|silence|interview|announce|soundcheck|dead air|^\s*(drums|space)\s*$/i;
 
@@ -255,7 +257,7 @@
       changeRoom: (fn) => fs.runTransaction(db, async (t) => {
         const s = await t.get(roomRef);
         const patch = s.exists() ? fn(s.data()) : null;
-        if (patch) t.update(roomRef, { ...patch, expireAt: expireAt() });
+        if (patch) t.update(roomRef, { ...patch, updatedAt: fs.serverTimestamp(), expireAt: expireAt() });
         return !!patch;
       }),
     };
@@ -318,7 +320,7 @@
         }
         if (!code) throw userError("Couldn't find a free room code.");
         await fs.setDoc(fs.doc(db, "rooms", code), {
-          ...newRoom(uid), createdAt: fs.serverTimestamp(), expireAt: fs.Timestamp.fromMillis(Date.now() + ROOM_LIFETIME_MS),
+          ...newRoom(uid), createdAt: fs.serverTimestamp(), updatedAt: fs.serverTimestamp(), expireAt: fs.Timestamp.fromMillis(Date.now() + ROOM_LIFETIME_MS),
         });
         store = remoteStore(fb, code, uid);
       } catch (err) {
@@ -905,8 +907,8 @@
     return String(s).replace(/[\u0000-\u001f\u007f]/g, "").replace(/\s+/g, " ").trim().slice(0, 20);
   }
 
-  // A nickname, a Start button, and (when rooms can work) a box to join a friend's game.
-  // roomCode: from a #/game/ABCD invite link, which fills in the box.
+  // A nickname, a Start button, and (when rooms can work) the games going on now, each with a Join button.
+  // roomCode: from a #/game/ABCD invite link; that game goes at the top of the list.
   function startScreen(roomCode) {
     live.token++;
     stopTimer();
@@ -932,7 +934,7 @@
 
     const rules = el("ul", "game-rules");
     for (const t of [`${ROUND_SECONDS} seconds per song`, "3 misses and your game's over",
-      ...(online ? ["Friends can join your game any time with its room code"] : [])]) rules.append(el("li", null, t));
+      ...(online ? ["Anyone can join a game that's going on"] : [])]) rules.append(el("li", null, t));
 
     const msg = el("p", "game-saving", "Leave the nickname blank to play as a guest.");
     const go = el("button", roomCode ? "chip" : "chip chip-go", "Start a game");
@@ -940,50 +942,101 @@
     const row = el("div", "game-buttons");
     row.append(go);
 
-    let join = null, codeIn = null;
-    const parts = [];
-    if (online) {
-      const joinRow = el("div", "game-start live-join");
-      codeIn = el("input");
-      codeIn.id = "roomCode";
-      codeIn.maxLength = 4;
-      codeIn.placeholder = "CODE";
-      codeIn.setAttribute("aria-label", "Room code");
-      codeIn.autocomplete = "off";
-      codeIn.value = roomCode || "";
-      codeIn.addEventListener("input", () => { codeIn.value = codeIn.value.toUpperCase().replace(/[^A-Z]/g, ""); });
-      join = el("button", roomCode ? "chip chip-go" : "chip", "Join");
-      join.type = "button";
-      joinRow.append(el("span", "live-or", "or join a friend's game:"), codeIn, join);
-      parts.push(joinRow);
-    }
-
-    const busy = (on) => { go.disabled = on; if (join) join.disabled = on; };
+    // while starting or joining, every button on the menu is off (the games list redraws, so it checks this too)
+    const state = { busy: false };
+    const busy = (on) => {
+      state.busy = on;
+      panel().querySelectorAll("button.chip").forEach((b) => { b.disabled = on; });
+    };
     go.addEventListener("click", () => { busy(true); startGame(getNick()); });
-    const doJoin = async () => {
-      const code = codeIn.value.trim().toUpperCase();
-      if (!/^[A-Z]{4}$/.test(code)) { msg.textContent = "Room codes are 4 letters."; codeIn.focus(); return; }
+    const join = async (code) => {
       const nick = getNick();
       unlockAudio();
       busy(true);
-      msg.textContent = "Joining…";
+      msg.textContent = `Joining game ${code}…`;
       try { await joinGame(code, nick); }
       catch (err) { msg.textContent = failText(err); busy(false); }
     };
-    join?.addEventListener("click", doJoin);
-    codeIn?.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); doJoin(); } });
 
+    const rooms = online ? el("div", "game-rooms") : null;
     const board = el("div", "game-board");
     fillLeaderboard(board);
-    const invite = roomCode && el("p", "live-invite", `You're invited to game ${roomCode}. Type a nickname (or leave it blank), then press Join.`);
 
     screen(
       el("h3", null, "Guess the Year"),
       el("p", "game-intro", "Hear a song from a live Grateful Dead or Jerry Garcia tape, joined somewhere in the middle. Name the year it was played."),
-      ...(invite ? [invite] : []),
-      nickRow, rules, row, ...parts, msg, board,
+      nickRow, rules, row, msg, ...(rooms ? [rooms] : []), board,
     );
-    if (!matchMedia("(pointer: coarse)").matches) (roomCode ? join || input : input).focus();
+    if (rooms) {
+      rooms.append(el("h4", null, "Games going on now"), el("p", "game-board-note", "Looking for games…"));
+      fillRooms(rooms, roomCode, join, state);
+    }
+    if (!matchMedia("(pointer: coarse)").matches) input.focus();
+  }
+
+  // the games that have moved on in the last few minutes and still have someone playing
+  async function openRooms() {
+    await signIn(); // rooms can only be read signed in
+    const { fs, db } = await firebase();
+    const since = fs.Timestamp.fromMillis(Date.now() - OPEN_ROOM_MS);
+    const snap = await fs.getDocs(fs.query(fs.collection(db, "rooms"),
+      fs.where("updatedAt", ">", since), fs.orderBy("updatedAt", "desc"), fs.limit(20)));
+    const rooms = await Promise.all(snap.docs.map(async (d) => {
+      const room = d.data();
+      const ps = await fs.getDocs(fs.collection(db, "rooms", d.id, "players"));
+      const players = ps.docs.map((p) => ({ id: p.id, ...p.data() }))
+        .filter((p) => playing(p) && !away(p, room.n)).sort(byScore);
+      return { code: d.id, ...room, players };
+    }));
+    return rooms.filter((r) => r.players.length);
+  }
+
+  // Draws the list of games into box, and keeps it fresh while the menu is up.
+  // invited: a room code from an invite link, listed first even if it looks quiet.
+  async function fillRooms(box, invited, join, state) {
+    let rooms = null, err = null;
+    try { rooms = await openRooms(); } catch (e) { err = e; }
+    if (!box.isConnected) return;
+    setTimeout(() => { if (box.isConnected) fillRooms(box, invited, join, state); }, ROOMS_REFRESH_MS);
+    if (state.busy) return; // don't redraw the buttons out from under a join that's under way
+
+    const parts = [el("h4", null, "Games going on now")];
+    if (err) {
+      parts.push(el("p", "game-board-note", `Couldn't look for games (${failText(err)}).`));
+      box.replaceChildren(...parts);
+      return;
+    }
+    if (invited && !rooms.some((r) => r.code === invited)) rooms.unshift({ code: invited, players: [], n: -1, invite: true });
+    else if (invited) rooms.sort((a, b) => (b.code === invited) - (a.code === invited));
+    if (!rooms.length) {
+      parts.push(el("p", "game-board-note", "Nobody's playing right now. Start a game and it'll show up here for others to join."));
+      box.replaceChildren(...parts);
+      return;
+    }
+    const ul = el("ul", "game-room-list");
+    for (const r of rooms) {
+      const li = el("li", r.code === invited ? "invited" : null);
+      const info = el("div", "grl-info");
+      if (r.invite) {
+        info.append(el("div", "grl-who", "The game from your invite link"),
+          el("div", "grl-detail", `Room ${r.code}: it hasn't moved on lately, but you can try joining.`));
+      } else {
+        const song = r.n < 0 ? "Just starting" : r.phase === "play" ? `On song ${r.n + 1}` : `Song ${r.n + 1} just finished`;
+        const who = r.players.slice(0, 4).map((p) => `${p.nickname} (${p.score})`).join(", ")
+          + (r.players.length > 4 ? ` and ${r.players.length - 4} more` : "");
+        info.append(
+          el("div", "grl-who", who),
+          el("div", "grl-detail", `${song} · ${r.players.length} playing${r.code === invited ? " · you're invited" : ""}`),
+        );
+      }
+      const btn = el("button", r.code === invited ? "chip chip-go" : "chip", "Join");
+      btn.type = "button";
+      btn.addEventListener("click", () => join(r.code));
+      li.append(info, btn);
+      ul.append(li);
+    }
+    parts.push(ul);
+    box.replaceChildren(...parts);
   }
 
   // ---------------------------------------------------------

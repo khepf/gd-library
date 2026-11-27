@@ -855,14 +855,16 @@ button { font: inherit; cursor: pointer; }
 }
 
 /* Game: rooms (every game has one, so friends can join) */
-#roomCode {
-  font-family: "VT323", monospace; font-size: 1.5rem; letter-spacing: 4px; text-transform: uppercase; text-align: center;
-  padding: 4px 10px; border-radius: 6px; border: 0; width: 6.5em;
-  background: rgba(243,233,210,.95); color: #2b1c11;
+.game-rooms { margin: 24px auto 0; max-width: 480px; }
+.game-room-list { list-style: none; padding: 0; margin: 0; text-align: left; }
+.game-room-list li {
+  display: flex; align-items: center; gap: 12px; padding: 8px 10px;
+  border-bottom: 1px dashed rgba(243,233,210,.2);
 }
-.live-or { opacity: .8; align-self: center; }
-.live-join { margin-top: 14px; }
-.live-invite { font-weight: bold; color: #ffd86b; margin: 0 0 10px; }
+.game-room-list li.invited { background: rgba(255,216,107,.18); border-radius: 4px; }
+.grl-info { flex: 1; min-width: 0; }
+.grl-who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.grl-detail { opacity: .7; font-size: .85rem; }
 .live-waiting { opacity: .8; font-size: .95rem; min-height: 1.4em; }
 .game-rules { list-style: none; padding: 0; margin: 12px 0 0; opacity: .9; }
 .game-rules li { margin: 2px 0; }
