@@ -1,11 +1,11 @@
 rules_version = '2';
 
 // Security rules for the game. Paste into Firebase console > Firestore > Rules.
-// scores: solo high scores. liveScores: multiplayer high scores. rooms: live multiplayer games.
+// scores: high scores. rooms: games, which friends can drop into at any time.
 // Anyone can read the high scores. Nobody can change or delete a score from the site.
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Solo high scores. Anyone can add one.
+    // High scores. Anyone can add one.
     match /scores/{id} {
       allow read: if true;
 
@@ -30,51 +30,16 @@ service cloud.firestore {
       allow update, delete: if false;
     }
 
-    // Multiplayer high scores: one entry per player per room (the id is ROOM_uid), saved by that player
-    // when the game ends. The score has to match the player's entry in that finished room.
-    match /liveScores/{id} {
-      allow read: if true;
-
-      allow create: if request.auth != null
-        && request.resource.data.keys().hasOnly(['nickname', 'score', 'correct', 'songs', 'players', 'won', 'room', 'uid', 'playedAt', 'playedAtLocal'])
-        && request.resource.data.uid == request.auth.uid
-        && request.resource.data.room is string
-        && request.resource.data.room.matches('^[A-Z]{4}$')
-        && id == request.resource.data.room + '_' + request.auth.uid
-        && request.resource.data.nickname is string
-        && request.resource.data.nickname.size() > 0
-        && request.resource.data.nickname.size() <= 20
-        && request.resource.data.songs is int
-        && request.resource.data.songs >= 1
-        && request.resource.data.songs <= 20
-        && request.resource.data.correct is int
-        && request.resource.data.correct >= 0
-        && request.resource.data.correct <= request.resource.data.songs
-        && request.resource.data.score is int
-        && request.resource.data.score > 0
-        && request.resource.data.score <= request.resource.data.correct * 250
-        && request.resource.data.players is int
-        && request.resource.data.players >= 2
-        && request.resource.data.players <= 50
-        && request.resource.data.won is bool
-        && request.resource.data.playedAt == request.time
-        && request.resource.data.playedAtLocal is string
-        && request.resource.data.playedAtLocal.size() <= 40
-        && get(/databases/$(database)/documents/rooms/$(request.resource.data.room)).data.status == 'done'
-        && get(/databases/$(database)/documents/rooms/$(request.resource.data.room)/players/$(request.auth.uid)).data.score == request.resource.data.score;
-
-      allow update, delete: if false;
-    }
-
-    // Live multiplayer rooms. Players sign in anonymously (no account), which gives each browser an id.
-    // Only the host can change the room; each player can only write their own entry.
+    // Game rooms. Players sign in anonymously (no account), which gives each browser an id.
+    // Any player in the room can move it on (reveal the answer, play the next song); nobody can change its host.
+    // Each player can only write their own entry.
     match /rooms/{code} {
       allow read: if request.auth != null;
       allow create: if request.auth != null
         && code.matches('^[A-Z]{4}$')
         && request.resource.data.host == request.auth.uid;
       allow update: if request.auth != null
-        && resource.data.host == request.auth.uid
+        && exists(/databases/$(database)/documents/rooms/$(code)/players/$(request.auth.uid))
         && request.resource.data.host == resource.data.host;
       allow delete: if false;
 
@@ -83,11 +48,14 @@ service cloud.firestore {
         allow create: if request.auth != null && request.auth.uid == uid
           && validPlayer(request.resource.data)
           && request.resource.data.score == 0;
-        // one answer at a time: the score can only go up, by at most 250 (100 + 10 x 15 seconds)
+        // one answer at a time: the score can only go up, by at most 250 (100 + 10 x 15 seconds),
+        // or go back to a fresh game (Play again)
         allow update: if request.auth != null && request.auth.uid == uid
           && validPlayer(request.resource.data)
-          && request.resource.data.score >= resource.data.score
-          && request.resource.data.score - resource.data.score <= 250;
+          && ((request.resource.data.score >= resource.data.score
+               && request.resource.data.score - resource.data.score <= 250)
+              || (request.resource.data.score == 0 && request.resource.data.correct == 0
+               && request.resource.data.rounds == 0 && request.resource.data.lives == 3));
         allow delete: if request.auth != null && request.auth.uid == uid;
       }
     }
@@ -95,6 +63,6 @@ service cloud.firestore {
 
   function validPlayer(p) {
     return p.nickname is string && p.nickname.size() > 0 && p.nickname.size() <= 20
-      && p.score is int;
+      && p.score is int && p.correct is int && p.rounds is int && p.lives is int && p.lives <= 3;
   }
 }
