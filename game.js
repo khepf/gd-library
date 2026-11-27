@@ -31,9 +31,9 @@
   const NICK_KEY = "gdvault:game:nick";
   const CODE_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ"; // no I or O, which look like 1 and 0
   const ROOM_LIFETIME_MS = 24 * 60 * 60 * 1000; // for an optional Firestore TTL policy on expireAt
-  const USED_KEEP = 300;
+  const USED_KEEP = 300; // how many played shows a room remembers, so songs don't repeat
   const OPEN_ROOM_MS = 5 * 60 * 1000; // a room that hasn't moved on in this long isn't listed as going on
-  const ROOMS_REFRESH_MS = 8000;      // how often the menu's list of games refreshes // how many played shows a room remembers, so songs don't repeat
+  const ROOMS_REFRESH_MS = 30000;     // how often the menu's list of games refreshes
   // tracks that aren't a song you could date: tuning, crowd noise, banter, interviews...
   const NOT_A_SONG = /tun(e|ing)|crowd|banter|applause|intro\b|set ?break|encore break|silence|interview|announce|soundcheck|dead air|^\s*(drums|space)\s*$/i;
 
