@@ -34,6 +34,7 @@
   const USED_KEEP = 300; // how many played shows a room remembers, so songs don't repeat
   const OPEN_ROOM_MS = 5 * 60 * 1000; // a room that hasn't moved on in this long isn't listed as going on
   const ROOMS_REFRESH_MS = 30000;     // how often the menu's list of games refreshes
+  const ROOMS_IDLE_MS = 5 * 60 * 1000; // ...until nobody has touched the page for this long; it picks up again on the next tap or key
   // tracks that aren't a song you could date: tuning, crowd noise, banter, interviews...
   const NOT_A_SONG = /tun(e|ing)|crowd|banter|applause|intro\b|set ?break|encore break|silence|interview|announce|soundcheck|dead air|^\s*(drums|space)\s*$/i;
 
@@ -969,7 +970,7 @@
     );
     if (rooms) {
       rooms.append(el("h4", null, "Games going on now"), el("p", "game-board-note", "Looking for games…"));
-      fillRooms(rooms, roomCode, join, state);
+      watchRooms(rooms, roomCode, join, state);
     }
     if (!matchMedia("(pointer: coarse)").matches) input.focus();
   }
@@ -991,13 +992,45 @@
     return rooms.filter((r) => r.players.length);
   }
 
-  // Draws the list of games into box, and keeps it fresh while the menu is up.
+  // Keeps the games list fresh, but only while someone's looking: it pauses while the tab is hidden
+  // (or the phone is locked), and after ROOMS_IDLE_MS with no taps, clicks or keys. It catches up as soon as they're back.
+  function watchRooms(box, invited, join, state) {
+    const WAKE = ["pointerdown", "keydown", "visibilitychange"];
+    Object.assign(state, { active: Date.now(), timer: null, loading: false, paused: false });
+    const looking = () => document.visibilityState === "visible" && Date.now() - state.active < ROOMS_IDLE_MS;
+    const stop = () => { clearTimeout(state.timer); WAKE.forEach((t) => document.removeEventListener(t, wake)); };
+    const refresh = async () => {
+      clearTimeout(state.timer);
+      if (state.loading) return;
+      state.loading = true;
+      state.paused = false;
+      await fillRooms(box, invited, join, state);
+      state.loading = false;
+      if (!box.isConnected) { stop(); return; }
+      state.timer = setTimeout(tick, ROOMS_REFRESH_MS);
+    };
+    const tick = () => {
+      if (!box.isConnected) { stop(); return; }
+      if (looking()) { refresh(); return; }
+      state.paused = true;
+      if (!box.querySelector(".game-rooms-paused")) box.append(el("p", "game-board-note game-rooms-paused", "Paused while you're away. Tap anywhere to update."));
+    };
+    function wake() {
+      if (!box.isConnected) { stop(); return; }
+      if (document.visibilityState !== "visible") return;
+      state.active = Date.now();
+      if (state.paused) refresh();
+    }
+    WAKE.forEach((t) => document.addEventListener(t, wake));
+    refresh();
+  }
+
+  // Draws the list of games into box.
   // invited: a room code from an invite link, listed first even if it looks quiet.
   async function fillRooms(box, invited, join, state) {
     let rooms = null, err = null;
     try { rooms = await openRooms(); } catch (e) { err = e; }
     if (!box.isConnected) return;
-    setTimeout(() => { if (box.isConnected) fillRooms(box, invited, join, state); }, ROOMS_REFRESH_MS);
     if (state.busy) return; // don't redraw the buttons out from under a join that's under way
 
     const parts = [el("h4", null, "Games going on now")];
