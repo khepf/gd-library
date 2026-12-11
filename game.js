@@ -1,13 +1,13 @@
 /* =========================================================
    Guess the Year: a random song from a random GD or JG show, joined mid-song.
-   Pick the year from six choices within 15 seconds. Three misses and the game ends.
+   Pick the year from six choices within 30 seconds. Three misses and the game ends.
    Loaded before app.js; app.js calls JerryGame.show({ api, ARTISTS }) from its router.
    Scores go to Firestore when firebase-config.js is filled in, and always to localStorage.
    ========================================================= */
 (() => {
   "use strict";
 
-  const ROUND_SECONDS = 15;
+  const ROUND_SECONDS = 30;
   const LIVES = 3;
   const CHOICES = 6;
   const FIRST_YEAR = 1965, LAST_YEAR = 1995;

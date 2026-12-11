@@ -19,8 +19,8 @@ service cloud.firestore {
         && request.resource.data.rounds - request.resource.data.correct <= 3
         && request.resource.data.score is int
         && request.resource.data.score > 0 // zero scores aren't kept
-        // a correct answer is worth at most 100 + 10 x 15 seconds = 250
-        && request.resource.data.score <= request.resource.data.correct * 250
+        // a correct answer is worth at most 100 + 10 x 30 seconds = 400
+        && request.resource.data.score <= request.resource.data.correct * 400
         && request.resource.data.playedAt == request.time
         && request.resource.data.playedAtLocal is string
         && request.resource.data.playedAtLocal.size() <= 40;
