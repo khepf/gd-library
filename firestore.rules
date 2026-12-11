@@ -1,11 +1,9 @@
 rules_version = '2';
 
-// Security rules for the game. Paste into Firebase console > Firestore > Rules.
-// scores: high scores. rooms: games, which friends can drop into at any time.
-// Anyone can read the high scores. Nobody can change or delete a score from the site.
+// Security rules for the game's scoreboard. Paste into Firebase console > Firestore > Rules.
+// Anyone can read the scores and add one. Nobody can change or delete a score from the site.
 service cloud.firestore {
   match /databases/{database}/documents {
-    // High scores. Anyone can add one.
     match /scores/{id} {
       allow read: if true;
 
@@ -29,40 +27,5 @@ service cloud.firestore {
 
       allow update, delete: if false;
     }
-
-    // Game rooms. Players sign in anonymously (no account), which gives each browser an id.
-    // Any player in the room can move it on (reveal the answer, play the next song); nobody can change its host.
-    // Each player can only write their own entry.
-    match /rooms/{code} {
-      allow read: if request.auth != null;
-      allow create: if request.auth != null
-        && code.matches('^[A-Z]{4}$')
-        && request.resource.data.host == request.auth.uid;
-      allow update: if request.auth != null
-        && exists(/databases/$(database)/documents/rooms/$(code)/players/$(request.auth.uid))
-        && request.resource.data.host == resource.data.host;
-      allow delete: if false;
-
-      match /players/{uid} {
-        allow read: if request.auth != null;
-        allow create: if request.auth != null && request.auth.uid == uid
-          && validPlayer(request.resource.data)
-          && request.resource.data.score == 0;
-        // one answer at a time: the score can only go up, by at most 250 (100 + 10 x 15 seconds),
-        // or go back to a fresh game (Play again)
-        allow update: if request.auth != null && request.auth.uid == uid
-          && validPlayer(request.resource.data)
-          && ((request.resource.data.score >= resource.data.score
-               && request.resource.data.score - resource.data.score <= 250)
-              || (request.resource.data.score == 0 && request.resource.data.correct == 0
-               && request.resource.data.rounds == 0 && request.resource.data.lives == 3));
-        allow delete: if request.auth != null && request.auth.uid == uid;
-      }
-    }
-  }
-
-  function validPlayer(p) {
-    return p.nickname is string && p.nickname.size() > 0 && p.nickname.size() <= 20
-      && p.score is int && p.correct is int && p.rounds is int && p.lives is int && p.lives <= 3;
   }
 }

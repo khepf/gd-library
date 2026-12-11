@@ -113,8 +113,8 @@ button { font: inherit; cursor: pointer; }
   font: inherit; font-size: 1.15rem; padding: 8px 12px; border-radius: 6px; border: 0;
   background: rgba(243,233,210,.95); color: #2b1c11; flex: 1 1 220px; max-width: 300px; min-width: 0;
 }
-.chip.chip-go { background: #ffd86b; box-shadow: 0 3px 0 #b5361d; font-family: "Permanent Marker", cursive; }
-.chip.chip-go:active { box-shadow: 0 1px 0 #b5361d; }
+.chip-go { background: #ffd86b; box-shadow: 0 3px 0 #b5361d; font-family: "Permanent Marker", cursive; }
+.chip-go:active { box-shadow: 0 1px 0 #b5361d; }
 .game-buttons { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 14px; }
 
 .game-hud {
@@ -853,36 +853,3 @@ button { font: inherit; cursor: pointer; }
   .key { font-size: .7rem; letter-spacing: 0; }
   .key span { font-size: .95rem; }
 }
-
-/* Game: rooms (every game has one, so friends can join) */
-.game-rooms { margin: 24px auto 0; max-width: 480px; }
-.game-room-list { list-style: none; padding: 0; margin: 0; text-align: left; }
-.game-room-list li {
-  display: flex; align-items: center; gap: 12px; padding: 8px 10px;
-  border-bottom: 1px dashed rgba(243,233,210,.2);
-}
-.game-room-list li.invited { background: rgba(255,216,107,.18); border-radius: 4px; }
-.grl-info { flex: 1; min-width: 0; }
-.grl-who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.grl-detail { opacity: .7; font-size: .85rem; }
-.live-waiting { opacity: .8; font-size: .95rem; min-height: 1.4em; }
-.game-rules { list-style: none; padding: 0; margin: 12px 0 0; opacity: .9; }
-.game-rules li { margin: 2px 0; }
-.game-choice.picked { background: #f3e9d2; box-shadow: 0 4px 0 #9a8a6a; opacity: 1; outline: 3px solid #ffd86b; }
-.game-saving.is-wrong { color: #ff8a7a; opacity: 1; }
-
-.game-room { margin: 8px 0 0; }
-.game-room-info { display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: wrap; font-size: .95rem; }
-.game-room-code { font-family: "VT323", monospace; font-size: 1.5rem; letter-spacing: 3px; color: var(--lcd); }
-.game-invite { font-size: .85rem; }
-.game-players { list-style: none; padding: 0; margin: 8px auto 0; max-width: 420px; text-align: left; }
-.game-players li {
-  display: grid; grid-template-columns: 1fr auto 3.5em 2.5em; gap: 10px; align-items: baseline;
-  padding: 2px 8px; border-bottom: 1px dashed rgba(243,233,210,.2); font-size: .95rem;
-}
-.game-players li.mine { background: rgba(255,216,107,.18); border-radius: 4px; }
-.gp-nick { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.gp-lives { color: #ff6b5a; letter-spacing: 1px; font-size: .8rem; }
-.gp-score { font-family: "VT323", monospace; font-size: 1.2rem; color: #ffd86b; text-align: right; }
-.gp-state { opacity: .7; font-size: .85rem; text-align: center; }
-.game-hud { flex-wrap: wrap; row-gap: 0; }
