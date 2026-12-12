@@ -52,6 +52,7 @@
           ><a href="#/game" data-artist="game">Game</a>
         </nav>
         <p id="wallTagline"></p>
+        <a id="todayBanner" class="today-banner hidden" href="#/today"></a>
       </header>
       <div id="shelves" class="shelves"></div>
       <div id="songPanel" class="song-panel hidden">
@@ -99,6 +100,12 @@
       <div class="boxview-bar">
         <button id="backToWall" class="chip">&larr; Back to the wall</button>
         <h2 id="boxTitle"></h2>
+        <div id="dayNav" class="day-nav hidden">
+          <button id="dayPrev" class="chip" aria-label="Previous day">&lsaquo;</button>
+          <select id="dayMonth" aria-label="Month"></select>
+          <select id="dayDay" aria-label="Day"></select>
+          <button id="dayNext" class="chip" aria-label="Next day">&rsaquo;</button>
+        </div>
         <input
           id="boxFilter"
           type="search"

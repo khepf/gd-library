@@ -65,6 +65,14 @@ button { font: inherit; cursor: pointer; }
   text-shadow: 2px 2px 0 #b5361d, 3px 3px 0 rgba(0,0,0,.35);
 }
 .wall-header p { margin: 4px 0 0; opacity: .85; }
+/* On This Day line under the tagline */
+.today-banner {
+  display: inline-block; margin-top: 10px; padding: 4px 14px;
+  color: #ffd86b; text-decoration: none;
+  border: 1px dashed rgba(255,216,107,.5); border-radius: 999px;
+  background: rgba(0,0,0,.25);
+}
+.today-banner:hover { background: rgba(255,216,107,.15); border-style: solid; }
 .artist-switch {
   display: inline-flex; margin-top: 12px;
   background: rgba(0,0,0,.35); border-radius: 999px; padding: 4px;
@@ -318,13 +326,22 @@ button { font: inherit; cursor: pointer; }
   font-size: clamp(1.4rem, 3vw, 2.2rem);
   color: #ffd86b;
   text-shadow: 2px 2px 0 rgba(0,0,0,.5);
+  text-wrap: balance; /* even lines, not "… — 11" / "shows" */
 }
+#backToWall .bk-short { display: none; }
 .chip {
   background: var(--cream); color: #2b1c11;
   border: 0; border-radius: 6px; padding: 6px 14px;
   box-shadow: 0 3px 0 #9a8a6a;
 }
 .chip:active { transform: translateY(2px); box-shadow: 0 1px 0 #9a8a6a; }
+/* Today box: previous/next day and month/day menus */
+.day-nav { display: flex; align-items: center; gap: 6px; }
+.day-nav .chip { padding: 4px 12px; font-size: 1.2rem; line-height: 1; }
+.day-nav select {
+  font: inherit; padding: 5px 6px; border-radius: 6px; border: 0;
+  background: rgba(243,233,210,.92); color: #2b1c11;
+}
 #boxFilter {
   font: inherit; padding: 6px 10px; border-radius: 6px; border: 0;
   background: rgba(243,233,210,.92); color: #2b1c11; min-width: 0; flex: 0 1 260px;
@@ -409,14 +426,12 @@ button { font: inherit; cursor: pointer; }
   font-size: .74rem; line-height: 1.05;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.tape-case .t-lineage {
+.tape-case .t-foot {
+  display: flex; align-items: baseline; gap: 8px; margin-top: 1px;
   font-family: "VT323", monospace; font-size: .8rem; line-height: .95; color: #6b5d43;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; padding-right: 22px;
 }
-.tape-case .t-of {
-  position: absolute; right: 8px; bottom: 4px;
-  font-family: "VT323", monospace; font-size: .8rem; color: #6b5d43;
-}
+.tape-case .t-lineage { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tape-case .t-of { flex-shrink: 0; white-space: nowrap; }
 .tape-case .t-badges { margin-left: auto; flex-shrink: 0; display: flex; gap: 3px; }
 .tape-case .t-src, .tape-case .t-proj {
   font-family: "VT323", monospace; font-size: .8rem; line-height: 1.2;
@@ -833,7 +848,10 @@ button { font: inherit; cursor: pointer; }
 
   #boxview { padding: 12px 8px 30px; }
   .boxview-bar { gap: 10px; }
-  .boxview-bar h2 { flex-basis: calc(100% - 180px); }
+  /* title gets its own line on top; Back (short label) and the day picker share the next */
+  .boxview-bar h2 { order: -1; flex-basis: 100%; font-size: 1.35rem; }
+  #backToWall .bk-long { display: none; }
+  #backToWall .bk-short { display: inline; }
   #boxFilter { flex: 1 1 100%; }
   .crate-wrap { padding: 24px; }
   .crate { padding: 8px; }

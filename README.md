@@ -4,6 +4,7 @@ A wall of cardboard boxes, one per year, holding live Grateful Dead (1965–1995
 
 - **Wall**: use the switch at the top to choose **Grateful Dead** or **Jerry Garcia**, then click a year's box to open it.
 - **Box**: a top-down view of the open box. There's one cassette per show, showing its most-played recording and labelled with the date, venue and source. A "N versions" note means the show has other recordings to pick from in the player. Garcia tapes also carry a project label: JGB (Jerry Garcia Band), LoM (Legion of Mary), Recon (Reconstruction), G/S (Garcia & Saunders), G/K (Garcia & Kahn), OAITW (Old & In the Way), G/G (Garcia & Grisman), JGAB (Jerry Garcia Acoustic Band), Intv (interview), or JG if the project can't be identified. Type in the filter to search by date, venue, city or project.
+- **On this day**: the line under the wall's tagline says how many shows the Dead and Jerry played on today's date in other years (by your own clock). Click it to open a box of them, from both bands, oldest first. In that box, the arrows and the month and day menus go to any other date.
 - **Deck**: click a tape to load it into the cassette player.
   - EJECT closes the player.
   - REW goes to the previous song. If you're more than 4 seconds into a song, it restarts that song instead.
@@ -31,10 +32,11 @@ python -m http.server 8000     # then open http://localhost:8000
   - Grateful Dead: `collection:GratefulDead AND year:YYYY`.
   - Jerry Garcia: `creator:"Jerry Garcia" AND collection:taperssection AND year:YYYY`. These items have no venue field, so the venue is read from the title. The project label is guessed from the recording's identifier.
   - Recordings are grouped by date into shows, and results are cached in `localStorage` for 24 hours.
+  - On this day: one search per band that asks for that month and day in each year it was active (`date:[1977-12-12 TO 1977-12-12] OR …`). February 29 asks only for leap years. Cached the same way, per day.
 - Track list: `https://archive.org/metadata/<identifier>`. The app uses the VBR MP3 files, sorted by track number.
 - Audio: streamed from `https://archive.org/download/<identifier>/<file>`.
 - Gapless playback (`gapless.js`): songs run straight into each other with no pause, so segues like Scarlet > Fire play as on the tape. The whole show is fed into one `<audio>` element through Media Source Extensions: each MP3 is fetched in byte ranges about a minute ahead of the playhead, cut on frame boundaries and appended back to back. The encoder's silent padding at the start and end of each file (from its LAME header) is trimmed off, so songs join sample for sample. On iOS, in browsers without MP3 support in Media Source Extensions, and for recordings that only have Ogg files, the player falls back to playing one file at a time, with a short pause between songs.
-- URLs are shareable: `#/jg` shows the Garcia wall, `#/gd/1977` opens a box and `#/gd/1977/1977-05-08` loads a tape. Old links like `#/1977` still work.
+- URLs are shareable: `#/jg` shows the Garcia wall, `#/gd/1977` opens a box and `#/gd/1977/1977-05-08` loads a tape. `#/today` opens the shows on the visitor's date, and `#/today/05-08` opens May 8. Old links like `#/1977` still work.
 
 ## Analytics
 

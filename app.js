@@ -251,6 +251,39 @@
       return parts.flat().sort((a, b) => a.date.localeCompare(b.date));
     },
 
+    // Every show, from both bands, on one month and day ("MM-DD") in any year: one search per band,
+    // asking for that day in each year it was active.
+    _days: new Map(),
+    onThisDay(md) {
+      if (!this._days.has(md)) {
+        const p = this._onThisDay(md);
+        p.catch(() => this._days.delete(md)); // let a failed search be retried
+        this._days.set(md, p);
+      }
+      return this._days.get(md);
+    },
+
+    async _onThisDay(md) {
+      const key = `gdvault:day:${md}`;
+      try {
+        const cached = JSON.parse(localStorage.getItem(key) || "null");
+        if (cached && Date.now() - cached.t < CACHE_TTL_MS) return cached.shows;
+      } catch { /* ignore bad cache */ }
+
+      const parts = await Promise.all(["gd", "jg"].map(async (artist) => {
+        const a = ARTISTS[artist];
+        const dates = [];
+        for (let y = a.first; y <= a.last; y++) if (isRealDate(y, md)) dates.push(`${y}-${md}`); // Feb 29
+        if (!dates.length) return [];
+        const docs = await this._search(`${a.query} AND (${dates.map((d) => `date:[${d} TO ${d}]`).join(" OR ")})`, 5000);
+        return groupByShow(docs, artist).map((show) => ({ ...show, artist }));
+      }));
+      // stable sort keeps GD before JG for a shared date
+      const shows = parts.flat().sort((a, b) => a.date.localeCompare(b.date));
+      try { localStorage.setItem(key, JSON.stringify({ t: Date.now(), shows })); } catch { /* quota */ }
+      return shows;
+    },
+
     // one request gives us the songs, the taper's notes and listener reviews for a recording
     _meta: new Map(),
     async recording(identifier) {
@@ -497,6 +530,27 @@
     const [y, m, d] = iso.split("-").map(Number);
     return `${m}/${d}/${String(y).slice(2)}`;
   }
+  // month-and-day ("MM-DD") helpers for On This Day
+  const pad2 = (n) => String(n).padStart(2, "0");
+  function todayMD() {
+    const d = new Date(); // the visitor's own date
+    return `${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  }
+  function isRealDate(year, md) {
+    const [m, d] = md.split("-").map(Number);
+    const dt = new Date(year, m - 1, d);
+    return dt.getMonth() === m - 1 && dt.getDate() === d;
+  }
+  const isMD = (md) => /^\d\d-\d\d$/.test(md) && isRealDate(2000, md); // 2000 is a leap year, so 02-29 counts
+  function shiftMD(md, days) {
+    const [m, d] = md.split("-").map(Number);
+    const dt = new Date(2000, m - 1, d + days);
+    return `${pad2(dt.getMonth() + 1)}-${pad2(dt.getDate())}`;
+  }
+  function mdLabel(md, month = "long") {
+    const [m, d] = md.split("-").map(Number);
+    return new Date(2000, m - 1, d).toLocaleDateString("en-US", { month, day: "numeric" });
+  }
   function fmtLongDate(iso) {
     const dt = new Date(iso + "T12:00:00");
     return dt.toLocaleDateString(undefined, { weekday: "short", year: "numeric", month: "long", day: "numeric" });
@@ -558,13 +612,14 @@
 
   // the wall's tabs: one per artist, plus Songs
   function setTab(tab, tagline) {
-    $("#wallTagline").textContent = `${tagline} · pulled live from the Internet Archive`;
+    $("#wallTagline").textContent = `${tagline}`;
     document.querySelectorAll(".artist-switch a").forEach((link) =>
       link.classList.toggle("active", link.dataset.artist === tab));
     document.body.dataset.artist = tab;
     $("#songPanel").classList.toggle("hidden", tab !== "songs");
     $("#gamePanel").classList.toggle("hidden", tab !== "game");
     $("#shelves").classList.toggle("hidden", tab === "songs" || tab === "game");
+    if (tab === "songs" || tab === "game") $("#todayBanner").classList.add("hidden");
   }
 
   function renderSongs() {
@@ -649,6 +704,25 @@
       shelves.append(shelf);
     }
     fillCounts(artist);
+    updateTodayBanner();
+  }
+
+  // "On this day" line under the tagline: today's shows from both bands, linking to the Today box.
+  // Stays hidden until they're found, and if the search fails.
+  async function updateTodayBanner() {
+    const md = todayMD();
+    const banner = $("#todayBanner");
+    let shows;
+    try { shows = await api.onThisDay(md); } catch { return; }
+    if (!wallArtist || md !== todayMD()) return; // moved to Songs or Game, or midnight passed
+    const label = mdLabel(md);
+    const years = [...new Set(shows.map((s) => s.date.slice(0, 4)))];
+    const when = years.length <= 6 ? years.join(", ") : `${years[0]}–${years[years.length - 1]}`;
+    banner.textContent = shows.length
+      ? `On this day, ${label}: ${plural(shows.length, "show")} (${when}) →`
+      : `No shows on ${label}. Pick another day →`;
+    banner.href = `#/today/${md}`;
+    banner.classList.remove("hidden");
   }
 
   // how many boxes fit on one shelf at the current screen width
@@ -695,15 +769,22 @@
   // ---------------------------------------------------------
   // A box holds either one artist's year or every performance of a song.
   //   key   identifies what's loaded   base  hash prefix for its tapes   back  where "Back" goes
-  const boxState = { key: null, base: "", back: "", artist: null, song: null, shows: [], loading: null };
+  //   day   "MM-DD" for an On This Day box
+  const boxState = { key: null, base: "", back: "", artist: null, song: null, day: null, shows: [], loading: null };
   const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
-  async function loadBox({ key, base, back, artist, song = null, title, loading, load, titleFor, empty }) {
+  async function loadBox({ key, base, back, artist, song = null, day = null, title, loading, load, titleFor, empty }) {
     if (boxState.key === key && boxState.shows.length) return;
-    Object.assign(boxState, { key, base, back, artist, song, shows: [] });
+    Object.assign(boxState, { key, base, back, artist, song, day, shows: [] });
     document.body.dataset.artist = artist;
     $("#boxTitle").textContent = title;
-    $("#backToWall").textContent = song ? "← Back to songs" : "← Back to the wall";
+    // phones show the short label (see styles.css)
+    $("#backToWall").replaceChildren(
+      el("span", "bk-long", song ? "← Back to songs" : "← Back to the wall"),
+      el("span", "bk-short", song ? "← Songs" : "← Wall"),
+    );
+    $("#dayNav").classList.toggle("hidden", !day);
+    if (day) setDayNav(day);
     $("#boxFilter").value = "";
     $("#tapes").innerHTML = "";
     setBoxStatus(loading);
@@ -749,6 +830,55 @@
       empty: `No setlists mention “${song}”. Check the spelling, or try a shorter part of the title.`,
     });
   }
+
+  // every show on one month and day, any year, both bands
+  function openDayBox(md) {
+    const keep = (s) => s.replace(/ /g, "\u00a0"); // don't wrap inside "December 12" or "11 shows"
+    const label = mdLabel(md);
+    const title = md === todayMD() ? `Today, ${keep(label)}` : keep(label);
+    return loadBox({
+      key: `today/${md}`, base: `today/${md}`, back: `#/${lastWall()}`, artist: "today", day: md,
+      title,
+      loading: "Checking the calendar…",
+      load: () => api.onThisDay(md),
+      titleFor: (shows) => (shows.length ? `${title}\u00a0— ${keep(plural(shows.length, "show"))}` : title),
+      empty: `Nobody played a show on ${label} that's in the archive. Try the day before or after.`,
+    });
+  }
+
+  // the wall the visitor came from (a band, or both), for the Today box's back button
+  function lastWall() {
+    let saved = null;
+    try { saved = localStorage.getItem("gdvault:artist"); } catch { /* ignore */ }
+    return ARTISTS[saved] ? saved : DEFAULT_ARTIST;
+  }
+
+  // the Today box's day picker: previous/next day arrows and month and day menus
+  function setDayNav(md) {
+    const [m, d] = md.split("-").map(Number);
+    const month = $("#dayMonth"), day = $("#dayDay");
+    if (!month.options.length) {
+      for (let i = 1; i <= 12; i++) {
+        month.append(new Option(new Date(2000, i - 1, 1).toLocaleString("en-US", { month: "long" }), pad2(i)));
+      }
+    }
+    month.value = pad2(m);
+    const days = new Date(2000, m, 0).getDate(); // 2000 is a leap year: February has 29
+    day.innerHTML = "";
+    for (let i = 1; i <= days; i++) day.append(new Option(String(i), pad2(i)));
+    day.value = pad2(d);
+    $("#dayPrev").title = `Shows on ${mdLabel(shiftMD(md, -1))}`;
+    $("#dayNext").title = `Shows on ${mdLabel(shiftMD(md, 1))}`;
+  }
+  const goDay = (md) => { location.hash = `#/today/${md}`; };
+  $("#dayPrev").addEventListener("click", () => boxState.day && goDay(shiftMD(boxState.day, -1)));
+  $("#dayNext").addEventListener("click", () => boxState.day && goDay(shiftMD(boxState.day, 1)));
+  $("#dayMonth").addEventListener("change", (e) => {
+    // keep the day if the month has it, otherwise its last day (Jan 31 -> Feb 29)
+    const m = Number(e.target.value), last = new Date(2000, m, 0).getDate();
+    goDay(`${e.target.value}-${pad2(Math.min(Number($("#dayDay").value), last))}`);
+  });
+  $("#dayDay").addEventListener("change", (e) => goDay(`${$("#dayMonth").value}-${e.target.value}`));
 
   function setBoxStatus(msg, withRetry) {
     const s = $("#boxStatus");
@@ -815,14 +945,13 @@
         el("span", "t-band", rec.project ? rec.project.name : band),
         badges,
       );
+      // recording name and version count share the bottom row, so a long name ends in "…" before the count
+      const foot = el("div", "t-foot");
+      foot.append(el("span", "t-lineage", recLabel(rec.id, show.date)));
+      if (n > 1) foot.append(el("span", "t-of", `${n} versions`));
       const spine = el("div", "spine");
-      spine.append(
-        head,
-        el("div", "t-venue", venue),
-        el("div", "t-lineage", recLabel(rec.id, show.date)),
-      );
+      spine.append(head, el("div", "t-venue", venue), foot);
       b.append(spine);
-      if (n > 1) b.append(el("span", "t-of", `${n} versions`));
       b.title = [fmtLongDate(show.date), rec.project && rec.project.name, show.venue, show.location, rec.id,
         rec.rating ? `★ ${rec.rating.toFixed(1)}` : "", `${rec.downloads.toLocaleString()} plays`,
         n > 1 ? `${n} versions — pick another in the player` : ""].filter(Boolean).join("\n");
@@ -1397,6 +1526,7 @@
   // ROUTER   #/gd                            wall (gd = Grateful Dead, jg = Jerry Garcia)
   //          #/gd/1977                       box
   //          #/gd/1977/1977-05-08[/identifier]   player
+  //          #/today[/12-31[/1978-12-31/identifier]]   On This Day box and player (#/today = the visitor's today)
   // ---------------------------------------------------------
   async function route() {
     let parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
@@ -1406,16 +1536,22 @@
       location.replace(`#/${DEFAULT_ARTIST}/${parts.join("/")}`);
       return;
     }
-    const isTab = (t) => t === "songs" || t === "game" || !!ARTISTS[t];
+    const isTab = (t) => t === "songs" || t === "game" || t === "today" || !!ARTISTS[t];
     if (!isTab(parts[0])) {
       let saved = null;
       try { saved = localStorage.getItem("gdvault:artist"); } catch { /* ignore */ }
-      location.replace(`#/${isTab(saved) && saved !== "game" ? saved : DEFAULT_ARTIST}`);
+      location.replace(`#/${isTab(saved) && saved !== "game" && saved !== "today" ? saved : DEFAULT_ARTIST}`);
+      return;
+    }
+    // #/today (or a bad date) means the visitor's today
+    if (parts[0] === "today" && !isMD(parts[1] || "")) {
+      location.replace(`#/today/${todayMD()}`);
       return;
     }
     if (parts[0] !== "game") {
       window.JerryGame?.hide();
-      try { localStorage.setItem("gdvault:artist", parts[0]); } catch { /* ignore */ }
+      // Today isn't a wall to come back to
+      if (parts[0] !== "today") try { localStorage.setItem("gdvault:artist", parts[0]); } catch { /* ignore */ }
     }
 
     const showWall = () => {
@@ -1454,6 +1590,15 @@
       path = `/songs/${encodeURIComponent(song)}`;
       label = boxTitle = `“${song}”`;
       extra = { song };
+    } else if (parts[0] === "today") {
+      // #/today/<MM-DD>   #/today/<MM-DD>/<date>/<identifier>
+      const md = parts[1];
+      [, , date, recId] = parts;
+      showBox();
+      await openDayBox(md);
+      path = `/today/${md}`;
+      label = boxTitle = `On this day · ${mdLabel(md)}`;
+      extra = { day: md };
     } else {
       const [artist, yearStr] = parts;
       [, , date, recId] = parts;
