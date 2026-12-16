@@ -43,6 +43,12 @@
     <!-- ============ WALL OF BOXES ============ -->
     <section id="wall" class="view">
       <header class="wall-header">
+        <div id="testerBanner" class="tester-banner hidden">
+          <button type="button" class="tester-open">
+            📱 Android testers wanted. Help test the Google Play app!
+          </button>
+          <button type="button" class="tester-close" aria-label="Hide this message">&times;</button>
+        </div>
         <h1>Jerry Tapes<span class="tld">.net</span></h1>
         <nav class="artist-switch" aria-label="Choose artist">
           <a href="#/gd" data-artist="gd">Grateful Dead</a
@@ -264,10 +270,44 @@
       </div>
     </div>
 
+    <!-- ============ ANDROID TESTER SIGN-UP ============ -->
+    <dialog id="testerDialog" class="tester-dialog" aria-labelledby="testerTitle">
+      <form id="testerForm" class="tester-form">
+        <h2 id="testerTitle">Test the Android app</h2>
+        <fieldset>
+          <legend>Do you own an Android device?</legend>
+          <label><input type="radio" name="android" value="yes" required /> Yes</label>
+          <label><input type="radio" name="android" value="no" /> No</label>
+        </fieldset>
+        <label class="tester-email"
+          >What is your email address?
+          <input
+            type="email"
+            name="email"
+            required
+            maxlength="254"
+            autocomplete="email"
+            placeholder="you@example.com"
+          />
+        </label>
+        <input type="text" name="website" class="tester-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <p class="tester-note">
+          Use the email on your Google Play account. It's only used to add you
+          as a tester and is never shown to anyone.
+        </p>
+        <p id="testerStatus" class="tester-status" aria-live="polite"></p>
+        <div class="tester-actions">
+          <button type="button" class="chip tester-cancel">Cancel</button>
+          <button type="submit" class="chip chip-go">Sign me up</button>
+        </div>
+      </form>
+    </dialog>
+
     <audio id="audio" preload="auto" crossorigin="anonymous"></audio>
     <script src="firebase-config.js"></script>
     <script src="game.js"></script>
     <script src="gapless.js"></script>
     <script src="app.js"></script>
+    <script src="tester.js"></script>
   </body>
 </html>

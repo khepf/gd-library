@@ -27,5 +27,19 @@ service cloud.firestore {
 
       allow update, delete: if false;
     }
+
+    // Android tester sign-ups. Write-only from the site: nobody can read, list,
+    // change or delete them. Only the project owner sees them, in the Firebase console.
+    match /testers/{id} {
+      allow read, update, delete: if false;
+
+      allow create: if
+        request.resource.data.keys().hasOnly(['email', 'ownsAndroid', 'signedUpAt'])
+        && request.resource.data.email is string
+        && request.resource.data.email.size() <= 254
+        && request.resource.data.email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$')
+        && request.resource.data.ownsAndroid is bool
+        && request.resource.data.signedUpAt == request.time;
+    }
   }
 }

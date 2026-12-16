@@ -73,6 +73,40 @@ button { font: inherit; cursor: pointer; }
   background: rgba(0,0,0,.25);
 }
 .today-banner:hover { background: rgba(255,216,107,.15); border-style: solid; }
+/* Android tester call-out: sits in the page flow above the title, wraps on small screens */
+.tester-banner {
+  display: inline-flex; align-items: center; max-width: 100%;
+  margin: 0 auto 12px; border-radius: 999px;
+  background: #ffd86b; box-shadow: 0 2px 0 #b5361d;
+}
+.tester-banner button { border: 0; background: none; color: #2b1c11; }
+.tester-open {
+  flex: 1 1 auto; min-width: 0; padding: 5px 4px 5px 16px;
+  font-size: .95rem; font-weight: 700; line-height: 1.25; text-align: center;
+}
+.tester-close { flex: none; padding: 2px 12px 4px 8px; font-size: 1.3rem; line-height: 1; opacity: .6; }
+.tester-close:hover { opacity: 1; }
+.tester-dialog {
+  width: min(92vw, 400px); max-height: 90vh; overflow: auto;
+  border: 0; border-radius: 10px; padding: 20px;
+  background: var(--cream); color: #2b1c11;
+  box-shadow: 0 10px 40px rgba(0,0,0,.6);
+}
+.tester-dialog::backdrop { background: rgba(12,6,2,.7); }
+.tester-form h2 { font-family: "Permanent Marker", cursive; margin: 0 0 12px; font-size: 1.4rem; }
+.tester-form fieldset { border: 0; padding: 0; margin: 0 0 14px; }
+.tester-form legend { padding: 0; margin-bottom: 4px; font-weight: 700; }
+.tester-form fieldset label { margin-right: 18px; }
+.tester-email { display: block; font-weight: 700; }
+.tester-email input {
+  display: block; width: 100%; margin-top: 4px; padding: 8px 10px;
+  font: inherit; font-weight: 400; font-size: 16px; /* 16px stops iOS zooming in */
+  border: 1px solid #9a8a6a; border-radius: 6px; background: #fff;
+}
+.tester-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.tester-note { font-size: .85rem; opacity: .75; margin: 10px 0 0; }
+.tester-status { min-height: 1.3em; margin: 8px 0; font-weight: 700; }
+.tester-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
 .artist-switch {
   display: inline-flex; margin-top: 12px;
   background: rgba(0,0,0,.35); border-radius: 999px; padding: 4px;
