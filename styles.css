@@ -338,6 +338,26 @@ button { font: inherit; cursor: pointer; }
   opacity: .8;
   min-height: 1.2em;
 }
+/* the Favorites box: same box, gold */
+.box-favs .lid { background: linear-gradient(#fae39a, #e6bb4a); }
+.box-favs .side { background: linear-gradient(90deg, #bd8d1e, #8f6915); }
+.box-favs .front {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.18), rgba(0,0,0,.1)),
+    repeating-linear-gradient(90deg, rgba(0,0,0,.025) 0 3px, transparent 3px 7px),
+    linear-gradient(#f3cf5e, #d9a52a);
+  box-shadow: inset 0 -6px 10px rgba(0,0,0,.12), 0 6px 10px rgba(0,0,0,.4), 0 0 14px rgba(255,200,60,.3);
+}
+.box .fav-title {
+  font-family: "Permanent Marker", cursive;
+  color: var(--marker);
+  font-size: calc(var(--w) * .15);
+  line-height: 1;
+  margin-top: 16%;
+  white-space: nowrap;
+  transform: rotate(-3deg);
+  opacity: .92;
+}
 
 /* ---------------- BOX (TOP-DOWN) ---------------- */
 #boxview {
@@ -448,6 +468,16 @@ button { font: inherit; cursor: pointer; }
   display: flex; flex-direction: column; justify-content: center;
   overflow: hidden;
   border-left: 0;
+}
+/* a favorited tape: gold-tinted case and label */
+.tape-case.fav {
+  background: linear-gradient(180deg, rgba(255,236,160,.9), rgba(242,200,80,.55) 20%, rgba(242,200,80,.45) 80%, rgba(255,230,150,.85));
+  box-shadow: 0 3px 4px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,214,90,.9), 0 0 9px rgba(255,196,40,.35);
+}
+.tape-case.fav .spine {
+  background:
+    linear-gradient(90deg, var(--c) 0 12px, transparent 12px),
+    linear-gradient(#fdf0c2, #f2da90);
 }
 .tape-case .t-head { display: flex; align-items: center; gap: 6px; min-width: 0; }
 .tape-case .t-date { font-weight: 700; font-size: .9rem; line-height: 1.05; flex-shrink: 0; }
@@ -780,8 +810,22 @@ button { font: inherit; cursor: pointer; }
   max-height: 340px;
   min-height: 220px;
 }
-.jcard-head { border-bottom: 2px solid #e8573a; padding-bottom: 6px; margin-bottom: 6px; }
-.j-date { font-family: "Permanent Marker", cursive; font-size: 1.3rem; }
+.jcard-head { position: relative; border-bottom: 2px solid #e8573a; padding-bottom: 6px; margin-bottom: 6px; }
+.j-date { font-family: "Permanent Marker", cursive; font-size: 1.3rem; padding-right: 36px; }
+/* gold star: add / remove this tape from favorites */
+.fav-btn {
+  position: absolute; top: -4px; right: -2px;
+  border: 0; background: none; padding: 2px 4px;
+  font-size: 1.75rem; line-height: 1; color: #b8901f;
+  transition: transform .15s ease, color .15s ease, text-shadow .15s ease;
+}
+.fav-btn:hover, .fav-btn:focus-visible { transform: scale(1.18); color: #e0aa10; outline: none; }
+.fav-btn.on {
+  color: #f5b800;
+  text-shadow: 0 0 6px rgba(245, 184, 0, .55), 0 1px 0 #8a6500;
+  animation: favPop .3s ease-out;
+}
+@keyframes favPop { 50% { transform: scale(1.35); } }
 .j-venue { font-size: .95rem; line-height: 1.15; }
 .j-source { display: block; font-size: .8rem; margin-top: 4px; }
 .j-source select { font: inherit; font-size: .8rem; width: 100%; max-width: 100%; text-overflow: ellipsis; background: #fffaf0; border: 1px solid #c9bc9a; border-radius: 3px; }

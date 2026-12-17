@@ -564,6 +564,45 @@
   }
 
   // ---------------------------------------------------------
+  // FAVORITES — tapes (recordings) the visitor starred, kept in localStorage with enough of
+  // their show to fill the Favorites box without asking archive.org again.
+  //   { [recId]: { artist, added, show: { date, venue, location, recordings } } }
+  // ---------------------------------------------------------
+  const FAV_KEY = "gdvault:favs";
+  const favs = {
+    _m: null,
+    version: 0, // bumped on every change, so the Favorites box knows to reload
+    all() {
+      if (!this._m) {
+        try { this._m = JSON.parse(localStorage.getItem(FAV_KEY) || "{}") || {}; } catch { this._m = {}; }
+      }
+      return this._m;
+    },
+    has(id) { return !!this.all()[id]; },
+    count() { return Object.keys(this.all()).length; },
+    toggle(artist, show, rec) {
+      const m = this.all();
+      if (m[rec.id]) delete m[rec.id];
+      else {
+        const { date, venue, location, recordings } = show;
+        m[rec.id] = { artist, added: Date.now(), show: { date, venue, location, recordings } };
+      }
+      this.version++;
+      try { localStorage.setItem(FAV_KEY, JSON.stringify(m)); } catch { /* quota */ }
+      return !!m[rec.id];
+    },
+    // one show per band and date, oldest first, holding every version of it
+    shows() {
+      const byShow = new Map();
+      for (const f of Object.values(this.all())) {
+        const k = `${f.artist}|${f.show.date}`;
+        if (!byShow.has(k)) byShow.set(k, { ...f.show, artist: f.artist });
+      }
+      return [...byShow.values()].sort((a, b) => a.date.localeCompare(b.date));
+    },
+  };
+
+  // ---------------------------------------------------------
   // little mechanical "clunk" for the piano keys (WebAudio, no assets)
   // ---------------------------------------------------------
   let actx;
@@ -703,6 +742,10 @@
       }
       shelves.append(shelf);
     }
+    // the Favorites box goes at the end of the last shelf, or on a shelf of its own if that one's full
+    let last = shelves.lastElementChild;
+    if (!last || last.children.length >= perShelf) shelves.append((last = el("div", "shelf")));
+    last.append(favBox());
     fillCounts(artist);
     updateTodayBanner();
   }
@@ -738,6 +781,20 @@
       if (!$("#wall").classList.contains("hidden") && wallArtist) renderWall(wallArtist);
     }
   });
+
+  function favBox() {
+    const n = favs.count();
+    const b = el("button", "box box-favs");
+    b.style.setProperty("--tilt", `${(hash("favbox") - 0.5) * 5}deg`);
+    b.setAttribute("aria-label", "Open your favorites box");
+    b.append(el("div", "lid"), el("div", "side"));
+    const front = el("div", "front");
+    front.append(el("div", "tape-strip"), el("div", "handle"), el("div", "fav-title", "★ Favorites"),
+      el("div", "count", n ? plural(n, "tape") : "empty"));
+    b.append(front);
+    b.addEventListener("click", () => { location.hash = "#/favs"; });
+    return b;
+  }
 
   function countLabel(n) {
     return n === 0 ? "empty" : `${n} show${n === 1 ? "" : "s"}`;
@@ -846,6 +903,22 @@
     });
   }
 
+  // every starred tape, both bands. Keyed by favs.version so it reloads after a change.
+  function openFavBox() {
+    return loadBox({
+      key: `favs/${favs.version}`, base: "favs/all", back: `#/${lastWall()}`, artist: "favs",
+      title: "★ Favorites",
+      loading: "Pulling out the good stuff…",
+      load: async () => favs.shows(),
+      titleFor: (shows) => {
+        const ids = new Set(Object.keys(favs.all()));
+        const n = shows.reduce((k, s) => k + s.recordings.filter((r) => ids.has(r.id)).length, 0);
+        return n ? `★ Favorites — ${plural(n, "tape")}` : "★ Favorites";
+      },
+      empty: "No favorites yet. Open a tape and tap the ☆ next to its date to keep it here.",
+    });
+  }
+
   // the wall the visitor came from (a band, or both), for the Today box's back button
   function lastWall() {
     let saved = null;
@@ -914,10 +987,12 @@
       const showText = `${show.date} ${fmtDate(show.date)} ${show.venue} ${show.location} ${band}`.toLowerCase();
       const recText = (r) => `${r.project ? ` ${r.project.tag} ${r.project.name}` : ""} ${r.id}`.toLowerCase();
 
-      // if the filter matches a particular recording (e.g. "sbd"), the tape shows the best matching one
+      // if the filter matches a particular recording (e.g. "sbd"), the tape shows the best matching one;
+      // otherwise a starred version, then the most played
+      const top = show.recordings.find((r) => favs.has(r.id)) || show.recordings[0];
       const rec = q
-        ? (showText.includes(q) ? show.recordings[0] : show.recordings.find((r) => (showText + recText(r)).includes(q)))
-        : show.recordings[0];
+        ? (showText.includes(q) ? top : show.recordings.find((r) => (showText + recText(r)).includes(q)))
+        : top;
       if (!rec) continue;
       const n = show.recordings.length;
       shown++;
@@ -927,7 +1002,7 @@
         wrap.append(el("div", "tape-year", lastYear));
       }
       const r = hash(rec.id);
-      const b = el("button", "tape-case");
+      const b = el("button", favs.has(rec.id) ? "tape-case fav" : "tape-case");
       b.style.setProperty("--c", color);
       b.style.setProperty("--tilt", `${(r - 0.5) * 2.4}deg`);
       b.style.setProperty("--delay", `${Math.min(i++ * 10, 600)}ms`);
@@ -952,7 +1027,7 @@
       const spine = el("div", "spine");
       spine.append(head, el("div", "t-venue", venue), foot);
       b.append(spine);
-      b.title = [fmtLongDate(show.date), rec.project && rec.project.name, show.venue, show.location, rec.id,
+      b.title = [favs.has(rec.id) ? "★ Favorite" : "", fmtLongDate(show.date), rec.project && rec.project.name, show.venue, show.location, rec.id,
         rec.rating ? `★ ${rec.rating.toFixed(1)}` : "", `${rec.downloads.toLocaleString()} plays`,
         n > 1 ? `${n} versions — pick another in the player` : ""].filter(Boolean).join("\n");
       b.addEventListener("click", () => {
@@ -1050,6 +1125,7 @@
     $("#archiveLink").href = `https://archive.org/details/${rec.id}`;
     if (!sameShow) fillSourceSelect(show);
     $("#sourceSelect").value = rec.id;
+    updateFavBtn();
     $("#trackList").innerHTML = "";
     $("#trackList").append(el("li", "muted", "Threading the tape…"));
     for (const id of ["#jNotes", "#jReviews"]) { $(id).innerHTML = ""; $(id).append(el("p", "muted", "Threading the tape…")); }
@@ -1107,6 +1183,22 @@
     $("#player").classList.add("hidden");
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = null;
   }
+
+  function updateFavBtn() {
+    const on = !!player.rec && favs.has(player.rec.id);
+    const btn = $("#favBtn");
+    btn.textContent = on ? "★" : "☆";
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", String(on));
+    btn.title = on ? "Remove this tape from favorites" : "Add this tape to favorites";
+  }
+  $("#favBtn").addEventListener("click", () => {
+    if (!player.rec) return;
+    favs.toggle(player.artist, player.show, player.rec);
+    updateFavBtn();
+    // re-tint the tapes behind the player (the Favorites box itself refreshes when the tape is ejected)
+    if (boxState.shows.length && !String(boxState.key).startsWith("favs/")) renderTapes();
+  });
 
   function fillSourceSelect(show) {
     const sel = $("#sourceSelect");
@@ -1527,6 +1619,7 @@
   //          #/gd/1977                       box
   //          #/gd/1977/1977-05-08[/identifier]   player
   //          #/today[/12-31[/1978-12-31/identifier]]   On This Day box and player (#/today = the visitor's today)
+  //          #/favs[/all/1977-05-08/identifier]   Favorites box and player
   // ---------------------------------------------------------
   async function route() {
     let parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
@@ -1536,11 +1629,11 @@
       location.replace(`#/${DEFAULT_ARTIST}/${parts.join("/")}`);
       return;
     }
-    const isTab = (t) => t === "songs" || t === "game" || t === "today" || !!ARTISTS[t];
+    const isTab = (t) => t === "songs" || t === "game" || t === "today" || t === "favs" || !!ARTISTS[t];
     if (!isTab(parts[0])) {
       let saved = null;
       try { saved = localStorage.getItem("gdvault:artist"); } catch { /* ignore */ }
-      location.replace(`#/${isTab(saved) && saved !== "game" && saved !== "today" ? saved : DEFAULT_ARTIST}`);
+      location.replace(`#/${isTab(saved) && saved !== "game" && saved !== "today" && saved !== "favs" ? saved : DEFAULT_ARTIST}`);
       return;
     }
     // #/today (or a bad date) means the visitor's today
@@ -1550,8 +1643,8 @@
     }
     if (parts[0] !== "game") {
       window.JerryGame?.hide();
-      // Today isn't a wall to come back to
-      if (parts[0] !== "today") try { localStorage.setItem("gdvault:artist", parts[0]); } catch { /* ignore */ }
+      // Today and Favorites aren't walls to come back to
+      if (parts[0] !== "today" && parts[0] !== "favs") try { localStorage.setItem("gdvault:artist", parts[0]); } catch { /* ignore */ }
     }
 
     const showWall = () => {
@@ -1599,6 +1692,15 @@
       path = `/today/${md}`;
       label = boxTitle = `On this day · ${mdLabel(md)}`;
       extra = { day: md };
+    } else if (parts[0] === "favs") {
+      // #/favs   #/favs/all/<date>/<identifier>
+      [, , date, recId] = parts;
+      showBox();
+      // keep the box as it is while a tape plays from it, even if its star was just toggled
+      if (!date || !String(boxState.key).startsWith("favs/")) await openFavBox();
+      path = "/favs";
+      label = boxTitle = "Favorites";
+      extra = {};
     } else {
       const [artist, yearStr] = parts;
       [, , date, recId] = parts;
