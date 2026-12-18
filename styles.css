@@ -13,6 +13,26 @@
   --wood-groove: #2a1a0e;
   --cream: #f3e9d2;
   --lcd: #9fe870;
+
+  /* ---- surface textures (SVG noise, fixed tile sizes so the browser rasterises each once) ---- */
+  /* fine dark speckle: paper fibre, kraft flecks, the stipple of moulded plastic */
+  --tex-speckle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .18 0 0 0 0 .12 0 0 0 0 .06 .9 0 0 0 -.42'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* light flecks: the pale fibres that show in kraft board */
+  --tex-flecks: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55 .35' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .93 0 0 0 0 .8 0 1.2 0 0 -.74'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* very faint light stipple: the matte finish of moulded plastic */
+  --tex-stipple: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='1' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 .45 0 0 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* broad, soft blotches: uneven pulp colour, damp spots, handling */
+  --tex-mottle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .18 0 0 0 0 .06 0 0 1.1 0 -.42'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* long wood grain, for the shelf planks */
+  --tex-woodgrain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='80' preserveAspectRatio='none'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.003 .22' numOctaves='4' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .12 0 0 0 0 .06 0 0 0 0 .02 0 0 2.4 0 -1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* corrugated board: the fluting faintly shows through the liner as soft vertical ribs */
+  --flutes: repeating-linear-gradient(90deg,
+    rgba(70,40,10,.07) 0, rgba(70,40,10,.02) 1.2px, rgba(255,238,205,.05) 2.4px, rgba(70,40,10,.02) 3.6px, rgba(70,40,10,.07) 4.8px);
+  /* brown packing tape: glossy, slightly see-through, with fine lengthwise stretch lines */
+  --packing-tape:
+    linear-gradient(rgba(255,240,210,.0) 15%, rgba(255,240,210,.35) 28%, rgba(255,240,210,.05) 45%, rgba(255,240,210,0) 80%, rgba(255,240,210,.15)),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, transparent 1px 3px),
+    rgba(150, 95, 40, .6);
 }
 
 * { box-sizing: border-box; }
@@ -65,14 +85,6 @@ button { font: inherit; cursor: pointer; }
   text-shadow: 2px 2px 0 #b5361d, 3px 3px 0 rgba(0,0,0,.35);
 }
 .wall-header p { margin: 4px 0 0; opacity: .85; }
-/* On This Day line under the tagline */
-.today-banner {
-  display: inline-block; margin-top: 10px; padding: 4px 14px;
-  color: #ffd86b; text-decoration: none;
-  border: 1px dashed rgba(255,216,107,.5); border-radius: 999px;
-  background: rgba(0,0,0,.25);
-}
-.today-banner:hover { background: rgba(255,216,107,.15); border-style: solid; }
 /* Android tester call-out: sits in the page flow above the title, wraps on small screens */
 .tester-banner {
   display: inline-flex; align-items: center; max-width: 100%;
@@ -108,7 +120,7 @@ button { font: inherit; cursor: pointer; }
 .tester-status { min-height: 1.3em; margin: 8px 0; font-weight: 700; }
 .tester-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
 .artist-switch {
-  display: inline-flex; margin-top: 12px;
+  display: inline-flex; flex-wrap: wrap; justify-content: center; margin-top: 12px;
   background: rgba(0,0,0,.35); border-radius: 999px; padding: 4px;
   box-shadow: inset 0 2px 6px rgba(0,0,0,.5);
 }
@@ -121,6 +133,9 @@ button { font: inherit; cursor: pointer; }
 .artist-switch a:hover { opacity: 1; }
 @media (max-width: 480px) { .artist-switch a { padding: 5px 10px; font-size: .9rem; } }
 .artist-switch a.active { background: #ffd86b; color: #2b1c11; opacity: 1; box-shadow: 0 2px 0 #b5361d; }
+/* Random tab: busy while it picks a show */
+.artist-switch a[aria-busy="true"] { opacity: .6; cursor: progress; }
+.wall-hint { text-align: center; margin: 8px 0 0; opacity: .75; }
 .wall-footer { text-align: center; margin-top: 30px; opacity: .7; font-size: .9rem; }
 .wall-footer a { color: #ffd86b; }
 
@@ -247,10 +262,19 @@ button { font: inherit; cursor: pointer; }
   position: absolute;
   left: 0; right: 0; bottom: -20px;
   height: 20px;
-  background: linear-gradient(#8a5a33, #6a4224 55%, #3d2514);
+  background:
+    /* a lit top arris, then the front face falling into shadow underneath */
+    linear-gradient(rgba(255,215,160,.45) 0 1px, rgba(255,215,160,.12) 1px 3px, transparent 3px 55%, rgba(0,0,0,.4)),
+    var(--tex-woodgrain) 0 0 / 800px 100%,
+    var(--tex-speckle) 0 0 / 160px,
+    linear-gradient(#8a5a33, #6a4224 55%, #4a2c17);
   border-radius: 2px;
-  box-shadow: 0 14px 18px rgba(0,0,0,.55);
+  box-shadow: 0 14px 18px rgba(0,0,0,.55), 0 2px 3px rgba(0,0,0,.5);
 }
+/* each shelf's plank is cut from a different stretch of the board */
+.shelf:nth-child(2)::after { background-position: 0 0, -230px 0, 40px 0, 0 0; }
+.shelf:nth-child(3)::after { background-position: 0 0, -470px 0, 90px 0, 0 0; }
+.shelf:nth-child(4)::after { background-position: 0 0, -610px 0, 130px 0, 0 0; }
 .shelf::before { /* bracket shadows */
   content: "";
   position: absolute;
@@ -264,6 +288,10 @@ button { font: inherit; cursor: pointer; }
 /* a cardboard box (front + lid in light perspective) */
 .box {
   --w: clamp(92px, 11vw, 138px);
+  /* the board's colour; the gold Favorites box swaps these */
+  --board: var(--kraft);
+  --board-lid: linear-gradient(var(--kraft-light), #d3a76d);
+  --board-side: linear-gradient(90deg, var(--kraft-dark), #8a6033);
   position: relative;
   width: var(--w);
   height: calc(var(--w) * .78);
@@ -273,90 +301,157 @@ button { font: inherit; cursor: pointer; }
   transform: rotate(var(--tilt, 0deg));
   transition: transform .18s ease;
   z-index: 1;
+  /* no two boxes came from the same batch of board: set per box by boxLook() in app.js */
+  filter: brightness(var(--tone-b, 1)) saturate(var(--tone-s, 1)) hue-rotate(var(--tone-h, 0deg));
 }
+/* contact shadow where the box sits on the plank */
+.box::after {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: -3%; right: -10%; bottom: -5px; height: 12px;
+  background: radial-gradient(ellipse 50% 50% at 50% 35%, rgba(0,0,0,.65), transparent);
+  transition: opacity .18s ease, transform .18s ease;
+}
+.box:hover::after, .box:focus-visible::after { opacity: .45; transform: translateY(8px) scale(.92); }
 .box:hover, .box:focus-visible {
   transform: translateY(-8px) rotate(calc(var(--tilt, 0deg) * -1)) scale(1.04);
   z-index: 2;
   outline: none;
 }
+/* the top: two flaps meeting at a seam, taped shut along it */
 .box .lid {
   position: absolute;
   left: 4%; right: -4%;
   top: -14px; height: 16px;
-  background: linear-gradient(var(--kraft-light), var(--kraft));
+  background:
+    linear-gradient(rgba(255,245,225,.18), transparent 60%, rgba(60,35,10,.12)),
+    var(--tex-speckle) 0 0 / 160px,
+    var(--tex-mottle) var(--tex-at, 0 0) / 300px,
+    var(--board-lid);
   transform: skewX(-35deg);
   transform-origin: bottom;
-  border: 1px solid rgba(0,0,0,.18);
+  border: 1px solid rgba(60,35,10,.22);
+  border-bottom-color: rgba(255,235,200,.35); /* the fold over onto the front catches the light */
+}
+.box .lid::after { /* packing tape along the seam, run on a bit wonky */
+  content: ""; position: absolute;
+  left: -3%; right: -3%; top: 28%; height: 46%;
+  background: var(--packing-tape);
+  transform: rotate(var(--tape-skew, -.6deg));
+  box-shadow: 0 0 0 .5px rgba(90,50,15,.35);
 }
 .box .side {
   position: absolute;
   right: -12px; top: -9px; bottom: 5px; width: 12px;
-  background: linear-gradient(90deg, var(--kraft-dark), #8a6033);
+  background:
+    linear-gradient(rgba(0,0,0,0) 60%, rgba(0,0,0,.18)),
+    var(--tex-speckle) 0 0 / 160px,
+    var(--board-side);
   transform: skewY(-55deg);
   transform-origin: left;
+  box-shadow: inset 1px 0 0 rgba(255,225,180,.18);
+}
+.box .side::after { /* the seam tape folds down over the end of the box */
+  content: ""; position: absolute;
+  left: 28%; width: 46%; top: 0; height: 34%;
+  background: var(--packing-tape);
+  filter: brightness(.7);
+  clip-path: polygon(0 0, 100% 0, 100% 86%, 70% 100%, 35% 90%, 0 97%); /* torn off the roll */
 }
 .box .front {
   position: absolute; inset: 0;
   background:
-    linear-gradient(180deg, rgba(255,255,255,.08), rgba(0,0,0,.12)),
-    repeating-linear-gradient(90deg, rgba(0,0,0,.025) 0 3px, transparent 3px 7px),
-    var(--kraft);
-  border: 1px solid rgba(0,0,0,.25);
-  box-shadow: inset 0 -6px 10px rgba(0,0,0,.12), 0 6px 10px rgba(0,0,0,.4);
+    /* corners crushed pale from being carried and stacked */
+    radial-gradient(circle at 0 0, rgba(255,238,205,.32), transparent 10%),
+    radial-gradient(circle at 100% 0, rgba(255,238,205,.22), transparent 8%),
+    radial-gradient(ellipse 22% 16% at 0 100%, rgba(60,35,10,.28), transparent),
+    radial-gradient(ellipse 22% 16% at 100% 100%, rgba(60,35,10,.28), transparent),
+    /* light from above; grime collects at the bottom */
+    linear-gradient(180deg, rgba(255,248,232,.13), transparent 35%, transparent 70%, rgba(45,25,8,.2)),
+    var(--tex-flecks) var(--tex-at, 0 0) / 200px,
+    var(--tex-speckle) var(--tex-at, 0 0) / 160px,
+    var(--tex-mottle) var(--tex-at, 0 0) / 300px,
+    var(--flutes),
+    var(--board);
+  border: 1px solid rgba(60,35,10,.4);
+  box-shadow:
+    inset 0 1px 0 rgba(255,235,200,.4),   /* folded top edge */
+    inset 1px 0 0 rgba(255,235,200,.14),
+    inset 0 -6px 10px rgba(45,25,8,.14),
+    0 2px 3px rgba(0,0,0,.35);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   overflow: hidden;
 }
+/* die-cut hand hole: dark inside, with the cut edge of the board showing pale along the lip */
 .box .handle {
   position: absolute;
   top: 10%;
   width: 34%; height: 11%;
   border-radius: 99px;
-  background: #2a1a0e;
-  box-shadow: inset 0 3px 3px rgba(0,0,0,.8);
+  background: radial-gradient(ellipse at 50% 80%, #1e130a, #0d0805);
+  box-shadow:
+    inset 0 3px 3px rgba(0,0,0,.85),
+    0 1px 0 rgba(255,236,200,.5),
+    0 -1px 0 rgba(70,40,12,.45),
+    0 0 0 2px rgba(70,40,12,.08);
 }
-.box .tape-strip {
-  position: absolute;
-  left: 0; right: 0; top: 0; height: 10%;
-  background: rgba(214, 190, 140, .75);
-  border-bottom: 1px solid rgba(0,0,0,.1);
-}
+/* markers and pencil soak into board rather than sitting on top of it */
+.box .year, .box .fav-title, .box .count, .box .old { mix-blend-mode: multiply; }
 .box .year {
   font-family: "Permanent Marker", cursive;
-  color: var(--marker);
+  color: #17120d;
   font-size: calc(var(--w) * .27);
   line-height: 1;
   margin-top: 14%;
-  transform: rotate(-3deg);
-  opacity: .92;
+  transform: rotate(var(--hand, -3deg));
+  opacity: .9;
+  text-shadow: 0 0 .7px rgba(23,18,13,.7), .4px .4px 1.2px rgba(23,18,13,.3); /* ink bleeding into the fibres */
 }
+/* the count is in pencil: grey and a little faint */
 .box .count {
   font-size: calc(var(--w) * .1);
-  color: #3a2a18;
-  opacity: .8;
+  color: #4a443c;
+  opacity: .85;
   min-height: 1.2em;
 }
-/* the Favorites box: same box, gold */
-.box-favs .lid { background: linear-gradient(#fae39a, #e6bb4a); }
-.box-favs .side { background: linear-gradient(90deg, #bd8d1e, #8f6915); }
-.box-favs .front {
-  background:
-    linear-gradient(180deg, rgba(255,255,255,.18), rgba(0,0,0,.1)),
-    repeating-linear-gradient(90deg, rgba(0,0,0,.025) 0 3px, transparent 3px 7px),
-    linear-gradient(#f3cf5e, #d9a52a);
-  box-shadow: inset 0 -6px 10px rgba(0,0,0,.12), 0 6px 10px rgba(0,0,0,.4), 0 0 14px rgba(255,200,60,.3);
+/* left over from the box's last life, crossed out */
+.box .old {
+  position: absolute; top: 8%; right: 6%;
+  font-family: "Permanent Marker", cursive; font-size: calc(var(--w) * .068); line-height: 1;
+  color: rgba(30,24,18,.5);
+  text-decoration: line-through 2px rgba(30,24,18,.6);
+  transform: rotate(var(--old-tilt, 4deg));
 }
+/* the box maker's certificate, printed faintly in a lower corner */
+.box .stamp {
+  position: absolute; bottom: 7%; right: 6%;
+  width: 18%; aspect-ratio: 1; border-radius: 50%;
+  border: 1.5px solid rgba(70,25,20,.28);
+  background:
+    linear-gradient(transparent 46%, rgba(70,25,20,.25) 46% 54%, transparent 54%) center / 70% 100% no-repeat,
+    radial-gradient(circle, transparent 58%, rgba(70,25,20,.22) 60% 66%, transparent 68%);
+  mix-blend-mode: multiply;
+  transform: rotate(var(--stamp-rot, 0deg));
+}
+/* the Favorites box: same box, gold */
+.box-favs {
+  --board: linear-gradient(#f3cf5e, #d9a52a);
+  --board-lid: linear-gradient(#fae39a, #e6bb4a);
+  --board-side: linear-gradient(90deg, #bd8d1e, #8f6915);
+}
+.box-favs .front { box-shadow: inset 0 1px 0 rgba(255,245,200,.6), inset 0 -6px 10px rgba(0,0,0,.12), 0 2px 3px rgba(0,0,0,.35), 0 0 14px rgba(255,200,60,.3); }
 .box .fav-title {
   font-family: "Permanent Marker", cursive;
-  color: var(--marker);
+  color: #17120d;
   font-size: calc(var(--w) * .15);
   line-height: 1;
   margin-top: 16%;
   white-space: nowrap;
   transform: rotate(-3deg);
-  opacity: .92;
+  opacity: .9;
+  text-shadow: 0 0 .7px rgba(23,18,13,.7);
 }
 
 /* ---------------- BOX (TOP-DOWN) ---------------- */
@@ -404,27 +499,50 @@ button { font: inherit; cursor: pointer; }
 .crate-wrap { max-width: 1200px; margin: 0 auto; padding: 56px; position: relative; }
 .crate {
   position: relative;
-  background: var(--kraft-dark);
+  /* the top edges of the box walls: cut board, lit from above */
+  background:
+    var(--tex-speckle) 0 0 / 160px,
+    var(--tex-mottle) 40px 90px / 300px,
+    var(--kraft-dark);
   padding: 16px;
-  box-shadow: 0 30px 50px rgba(0,0,0,.55);
+  box-shadow: 0 30px 50px rgba(0,0,0,.55), 0 4px 8px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,230,190,.25);
 }
-/* open flaps folded out, seen from above */
+/* open flaps folded out, seen from above: the crease at the hinge, then flat board */
 .flap { position: absolute; background:
   linear-gradient(rgba(255,255,255,.07), rgba(0,0,0,.1)),
-  repeating-linear-gradient(90deg, rgba(0,0,0,.03) 0 3px, transparent 3px 8px),
+  var(--tex-flecks) 0 0 / 200px,
+  var(--tex-speckle) 0 0 / 160px,
+  var(--tex-mottle) 120px 30px / 300px,
+  var(--flutes),
   var(--kraft); }
+.flap-top    { box-shadow: inset 0 -5px 6px -3px rgba(60,35,10,.35); }
+.flap-bottom { box-shadow: inset 0 5px 6px -3px rgba(60,35,10,.35); }
+.flap-left   { box-shadow: inset -5px 0 6px -3px rgba(60,35,10,.35); }
+.flap-right  { box-shadow: inset 5px 0 6px -3px rgba(60,35,10,.35); }
 .flap-top    { left: 0; right: 0; bottom: 100%; height: 56px; clip-path: polygon(3% 0, 97% 0, 100% 100%, 0 100%); }
 .flap-bottom { left: 0; right: 0; top: 100%;    height: 56px; clip-path: polygon(0 0, 100% 0, 97% 100%, 3% 100%); }
 .flap-left   { top: 0; bottom: 0; right: 100%;  width: 56px;  clip-path: polygon(0 3%, 100% 0, 100% 100%, 0 97%); background-color: var(--kraft-light); }
 .flap-right  { top: 0; bottom: 0; left: 100%;   width: 56px;  clip-path: polygon(0 0, 100% 3%, 100% 97%, 0 100%); background-color: var(--kraft-light); }
+/* what's left of the packing tape after the box was slit open: stuck to each long flap,
+   cut ragged at the seam */
 .flap-top::after, .flap-bottom::after {
-  content: ""; position: absolute; left: 30%; right: 30%; top: 40%; height: 14px;
-  background: rgba(214, 190, 140, .6);
+  content: ""; position: absolute; left: 6%; right: 9%; height: 38%;
+  background: var(--packing-tape);
+  box-shadow: 0 0 0 .5px rgba(90,50,15,.35);
 }
+.flap-top::after { top: 0; transform: rotate(-.4deg); /* folded out, the cut edge is the flap's far edge */
+  clip-path: polygon(0 5%, 34% 0, 71% 6%, 100% 1%, 100% 100%, 0 100%); }
+.flap-bottom::after { bottom: 0; left: 8%; right: 5%; transform: rotate(.5deg);
+  clip-path: polygon(0 0, 100% 0, 100% 92%, 96% 100%, 62% 94%, 30% 100%, 0 95%); }
 
 .crate-inner {
-  background: linear-gradient(#5b3c1f, #6e4a28);
-  box-shadow: inset 0 0 40px rgba(0,0,0,.75), inset 0 0 6px rgba(0,0,0,.9);
+  /* the inside: the far walls fall into shadow; a little board texture survives on the floor */
+  background:
+    var(--tex-speckle) 0 0 / 160px,
+    var(--tex-mottle) 200px 60px / 300px,
+    var(--flutes),
+    linear-gradient(#5b3c1f, #6e4a28);
+  box-shadow: inset 0 0 40px rgba(0,0,0,.75), inset 0 0 6px rgba(0,0,0,.9), inset 0 14px 22px -8px rgba(0,0,0,.6);
   min-height: 60vh;
   padding: 18px;
 }
@@ -444,10 +562,17 @@ button { font: inherit; cursor: pointer; }
   position: relative;
   display: flex; align-items: stretch;
   height: 50px; /* real cases are ~110×17mm, so keep the spine long and thin */
-  border: 0; padding: 0; text-align: left; color: #1d1712;
-  background: linear-gradient(180deg, rgba(255,255,255,.65), rgba(220,230,235,.35) 20%, rgba(255,255,255,.25) 80%, rgba(255,255,255,.55));
+  border: 0; padding: 0; text-align: left; color: var(--ink, #1d1712);
+  /* the clear polystyrene wall, seen edge-on at the rounded long edges, flat in the middle */
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.7), rgba(235,242,246,.28) 10%, rgba(210,225,235,.14) 50%, rgba(235,242,246,.2) 88%, rgba(255,255,255,.5)),
+    rgba(185, 200, 210, .2);
   border-radius: 3px;
-  box-shadow: 0 3px 4px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,255,255,.4);
+  box-shadow:
+    0 1px 1px rgba(0,0,0,.65),          /* contact with the case in front */
+    0 4px 7px rgba(0,0,0,.45),
+    inset 0 0 0 1px rgba(255,255,255,.45),
+    inset 0 -1px 0 1px rgba(0,0,0,.12);
   transform: rotate(var(--tilt, 0deg));
   transition: transform .15s ease, box-shadow .15s ease;
   animation: tapeIn .35s ease-out backwards;
@@ -459,25 +584,51 @@ button { font: inherit; cursor: pointer; }
   box-shadow: 0 12px 16px rgba(0,0,0,.6);
   outline: none; z-index: 2;
 }
-.tape-case .spine {
-  flex: 1; margin: 3px; border-radius: 2px;
+/* Everything that belongs to the plastic sits OVER the J-card: a crisp specular streak
+   along the upper edge, a softer one along the lower, scuffs and scratches (one shared
+   SVG, shifted per case), and the hinge ends. The mask lets the glare come and go along
+   the length, as it does on a real, slightly bowed case. */
+.tape-case::after {
+  content: ""; position: absolute; inset: 0; z-index: 1;
+  border-radius: inherit; pointer-events: none;
   background:
-    linear-gradient(90deg, var(--c) 0 12px, transparent 12px),
-    linear-gradient(#fbf6e8, #efe6cf);
+    var(--case-scratches, none) var(--scuff-pos, 0 0) / 440px 275px,
+    linear-gradient(180deg, transparent 9%, rgba(255,255,255,.6) 12%, rgba(255,255,255,.18) 16%, transparent 24%,
+      transparent 80%, rgba(255,255,255,.14) 86%, transparent 92%),
+    /* the case's ends: thicker plastic around the hinge pins */
+    linear-gradient(90deg, rgba(255,255,255,.35), rgba(255,255,255,.08) 3px, transparent 4px calc(100% - 4px),
+      rgba(255,255,255,.08) calc(100% - 3px), rgba(255,255,255,.35));
+  -webkit-mask: linear-gradient(90deg, rgba(0,0,0,.75), #000 var(--glare-at, 30%), rgba(0,0,0,.55) calc(var(--glare-at, 30%) + 30%), #000);
+          mask: linear-gradient(90deg, rgba(0,0,0,.75), #000 var(--glare-at, 30%), rgba(0,0,0,.55) calc(var(--glare-at, 30%) + 30%), #000);
+}
+/* the J-card's spine panel, read through the plastic: cheap card stock yellowed to its
+   own degree (--age, per tape), darker toward the ends where it's been handled, with a
+   printed colour band that has faded along with it */
+.tape-case .spine {
+  --paper: hsl(44 55% calc(96% - var(--age, .5) * 10%));
+  --paper-2: hsl(42 48% calc(91% - var(--age, .5) * 10%));
+  flex: 1; margin: 3px 4px; border-radius: 1px;
+  background:
+    linear-gradient(90deg, rgba(140,100,45,calc(.06 + var(--age, .5) * .16)), transparent 9% 91%, rgba(140,100,45,calc(.06 + var(--age, .5) * .16))),
+    linear-gradient(90deg, transparent 12px, rgba(0,0,0,.12) 12px 13px, transparent 13px),
+    linear-gradient(90deg, color-mix(in srgb, var(--c), #e9dcc0 calc(var(--age, .5) * 30%)) 0 12px, transparent 12px),
+    linear-gradient(var(--paper), var(--paper-2));
+  box-shadow: 0 0 0 .5px rgba(0,0,0,.18), 0 1px 1px rgba(0,0,0,.12);
   padding: 1px 8px 1px 18px;
   display: flex; flex-direction: column; justify-content: center;
   overflow: hidden;
   border-left: 0;
 }
-/* a favorited tape: gold-tinted case and label */
+/* a favorited tape: amber-tinted case and a goldenrod card */
 .tape-case.fav {
-  background: linear-gradient(180deg, rgba(255,236,160,.9), rgba(242,200,80,.55) 20%, rgba(242,200,80,.45) 80%, rgba(255,230,150,.85));
-  box-shadow: 0 3px 4px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,214,90,.9), 0 0 9px rgba(255,196,40,.35);
+  background:
+    linear-gradient(180deg, rgba(255,240,180,.85), rgba(245,205,95,.4) 12%, rgba(242,200,80,.3) 50%, rgba(245,205,95,.35) 88%, rgba(255,232,160,.75)),
+    rgba(230, 180, 60, .25);
+  box-shadow: 0 1px 1px rgba(0,0,0,.65), 0 4px 7px rgba(0,0,0,.45), inset 0 0 0 1px rgba(255,214,90,.9), 0 0 9px rgba(255,196,40,.35);
 }
 .tape-case.fav .spine {
-  background:
-    linear-gradient(90deg, var(--c) 0 12px, transparent 12px),
-    linear-gradient(#fdf0c2, #f2da90);
+  --paper: hsl(46 85% calc(86% - var(--age, .5) * 6%));
+  --paper-2: hsl(43 75% calc(76% - var(--age, .5) * 6%));
 }
 .tape-case .t-head { display: flex; align-items: center; gap: 6px; min-width: 0; }
 .tape-case .t-date { font-weight: 700; font-size: .9rem; line-height: 1.05; flex-shrink: 0; }
@@ -591,11 +742,20 @@ button { font: inherit; cursor: pointer; }
 }
 .cassette {
   width: 100%; max-width: 440px; aspect-ratio: 1.6;
-  background: linear-gradient(#3a3a3e, #26262a);
+  /* moulded plastic: a faint stipple, lit from the upper left */
+  background:
+    radial-gradient(ellipse 90% 70% at 25% 0%, rgba(255,255,255,.07), transparent 70%),
+    var(--tex-stipple) 0 0 / 160px,
+    linear-gradient(#3a3a3e, #26262a);
   border-radius: 10px;
   padding: 3% 5% 0;
   position: relative;
-  box-shadow: 0 4px 10px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.15);
+  box-shadow:
+    0 6px 14px rgba(0,0,0,.6), 0 1px 2px rgba(0,0,0,.8),
+    inset 0 1px 0 rgba(255,255,255,.2),      /* top edge catches the light */
+    inset 1px 0 0 rgba(255,255,255,.06),
+    inset -1px 0 0 rgba(0,0,0,.35),
+    inset 0 -2px 2px rgba(0,0,0,.45);
   display: flex; flex-direction: column;
   container-type: inline-size; /* reels size themselves from the cassette's width */
 }
@@ -611,6 +771,8 @@ button { font: inherit; cursor: pointer; }
   padding: 1.1cqw var(--label-px) 2.2cqw;
   display: flex; flex-direction: column;
   color: #1d1712;
+  /* stuck down in the shell's shallow recess: a dark seam all round, light catching the lower lip */
+  box-shadow: 0 0 0 1px rgba(0,0,0,.5), 0 1px 0 1px rgba(255,255,255,.07);
 }
 /* date + venue share one strip of tape; the red/yellow stripe runs under the whole row,
    spanning the label's full width */
@@ -647,6 +809,29 @@ button { font: inherit; cursor: pointer; }
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
   background: var(--scratches, none) center / 100% 100% no-repeat;
 }
+/* the moulded ridge that runs round the shell just inside its edge */
+.cassette::after {
+  content: ""; position: absolute; inset: .9cqw; border-radius: 8px; pointer-events: none;
+  box-shadow: inset 0 1px 0 rgba(0,0,0,.5), inset 0 -1px 0 rgba(255,255,255,.05), 0 1px 0 rgba(255,255,255,.07);
+}
+/* Phillips screws, set into countersunk holes; the light stays put while the slots turn */
+.cassette .screw {
+  position: absolute; left: var(--x); top: var(--y); z-index: 3;
+  width: 2.6cqw; height: 2.6cqw; border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle at 35% 30%, #d4d4d8, #8b8b91 45%, #45454a 90%);
+  box-shadow:
+    0 0 0 .4cqw rgba(0,0,0,.5),
+    0 0 0 .55cqw rgba(255,255,255,.06),
+    inset 0 -.25cqw .35cqw rgba(0,0,0,.45);
+}
+.cassette .screw::before {
+  content: ""; position: absolute; inset: 20%;
+  background:
+    linear-gradient(90deg, transparent 40%, rgba(25,25,28,.9) 40% 60%, transparent 60%),
+    linear-gradient(0deg, transparent 40%, rgba(25,25,28,.9) 40% 60%, transparent 60%);
+  transform: rotate(var(--r, 0deg));
+}
 .cass-label-top {
   display: flex; align-items: center; gap: 2.2cqw;
   margin: 0 calc(-1 * var(--label-px)) .8cqw;
@@ -679,6 +864,17 @@ button { font: inherit; cursor: pointer; }
   position: relative;
   box-shadow: inset 0 2px 6px rgba(0,0,0,.9);
   --reel: clamp(52px, 20cqw, 92px);
+}
+/* the window is clear smoked plastic: a soft sheen across the top and a couple of
+   diagonal reflections lying over the reels */
+.cass-window::after {
+  content: ""; position: absolute; inset: 0; z-index: 2;
+  border-radius: inherit; pointer-events: none;
+  background:
+    linear-gradient(175deg, rgba(255,255,255,.13), transparent 35%),
+    linear-gradient(112deg, transparent 18%, rgba(255,255,255,.08) 21%, rgba(255,255,255,.05) 28%, transparent 31%,
+      transparent 62%, rgba(255,255,255,.05) 64% 67%, transparent 69%);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.07), inset 0 -1px 0 rgba(255,255,255,.1);
 }
 /* band name, hand-lettered in the spare label space under the reels
    (flex: 1 takes over the window's auto bottom margin, so the reels don't move) */
@@ -767,8 +963,15 @@ button { font: inherit; cursor: pointer; }
   position: absolute;
   width: calc(var(--reel) * var(--size, .6)); height: calc(var(--reel) * var(--size, .6));
   border-radius: 50%;
-  background: repeating-radial-gradient(circle, #4a2c1a 0 1px, #3a2214 1px 2px);
-  box-shadow: 0 0 0 1px rgba(0,0,0,.6);
+  /* a wound pack of tape has a satin sheen in a bow-tie shape that stays put as the reel
+     turns (it comes from the light, not the tape), and fine growth rings from the winding */
+  background:
+    conic-gradient(from -20deg,
+      rgba(255,215,175,.03), rgba(255,215,175,.22) 40deg, rgba(255,215,175,.03) 85deg, transparent 120deg 180deg,
+      rgba(255,215,175,.03) 160deg, rgba(255,215,175,.16) 220deg, rgba(255,215,175,.03) 265deg, transparent 300deg),
+    radial-gradient(circle, transparent 0 calc(100% - 3px), rgba(150,100,65,.45) calc(100% - 2px), transparent 100%),
+    repeating-radial-gradient(circle, #45291a 0 .7px, #3a2214 .7px 1.5px, #402617 1.5px 2.1px);
+  box-shadow: 0 0 0 1px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5);
   transition: width .4s linear, height .4s linear;
 }
 .reel .hub {
@@ -783,6 +986,7 @@ button { font: inherit; cursor: pointer; }
     radial-gradient(circle, transparent calc(var(--h) * .3), #f4f4f4 calc(var(--h) * .3 + .5px) calc(var(--h) * .5));
   -webkit-mask: radial-gradient(circle, transparent calc(var(--h) * .13), #000 calc(var(--h) * .13 + .5px));
           mask: radial-gradient(circle, transparent calc(var(--h) * .13), #000 calc(var(--h) * .13 + .5px));
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,.7));
   animation: spin 2.6s linear infinite;
   animation-play-state: paused;
 }
@@ -790,14 +994,41 @@ button { font: inherit; cursor: pointer; }
 .seeking-fwd .reel .hub { animation-duration: .35s; animation-play-state: running; }
 @keyframes spin { to { transform: rotate(-360deg); } }
 
+/* the raised lip along the bottom edge, with the openings the deck's heads, capstans and
+   pinch rollers reach in through; the tape itself runs past just inside them */
 .cass-bottom {
   height: 18%;
   margin: 4px 14% 0;
-  background: linear-gradient(#2f2f33, #1f1f22);
+  position: relative;
+  background:
+    linear-gradient(rgba(255,255,255,.12) 0 1px, transparent 1px),
+    var(--tex-stipple) 0 0 / 160px,
+    linear-gradient(#36363a, #1f1f22);
   clip-path: polygon(6% 0, 94% 0, 100% 100%, 0 100%);
-  display: flex; justify-content: space-around; align-items: center;
+  display: flex; justify-content: space-between; align-items: flex-end;
+  padding: 0 7%;
 }
-.cass-bottom i { width: 9px; height: 9px; border-radius: 50%; background: #0c0c0c; box-shadow: inset 0 1px 2px #000; }
+.cass-bottom > i:not(.screw) {
+  display: block; background-color: #070707;
+  /* brown tape crossing the opening */
+  background-image: linear-gradient(transparent 55%, #4b2d1a 55%, #3a2214 75%, transparent 75%);
+  box-shadow: inset 0 2px 3px #000, 0 -1px 0 rgba(255,255,255,.06);
+}
+.cass-bottom .win { width: 7cqw; height: 4.2cqw; border-radius: 2px 2px 0 0; }
+.cass-bottom .cap { /* capstan holes: round, higher up, no tape visible */
+  width: 2.6cqw; height: 2.6cqw; border-radius: 50%; align-self: center; margin-top: 2cqw;
+  background-image: none;
+}
+.cass-bottom .head { /* centre opening: the felt pressure pad on its spring, tape in front of it */
+  width: 14cqw; height: 4.6cqw; border-radius: 2px 2px 0 0;
+  background-image:
+    linear-gradient(transparent 55%, #4b2d1a 55%, #3a2214 75%, transparent 75%),
+    linear-gradient(90deg, transparent 36%, #9a917c 36%, #c9bd9f 50%, #9a917c 64%, transparent 64%),
+    linear-gradient(transparent 30%, #6d6d72 30% 38%, transparent 38%);
+  background-size: 100% 100%, 100% 40%, 100% 100%;
+  background-position: 0 0, 0 35%, 0 0;
+  background-repeat: no-repeat;
+}
 
 /* J-card */
 .jcard {

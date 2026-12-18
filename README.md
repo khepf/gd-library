@@ -2,9 +2,9 @@
 
 A wall of cardboard boxes, one per year, holding live Grateful Dead (1965–1995) and Jerry Garcia (1970–1995) shows streamed from the [Internet Archive](https://archive.org).
 
-- **Wall**: use the switch at the top to choose **Grateful Dead** or **Jerry Garcia**, then click a year's box to open it.
+- **Wall**: the **Grateful Dead** and **Jerry Garcia** tabs at the top switch each band on and off. With both on, each year's box holds both bands' shows; with neither, only the Favorites box is shown. Click a year's box to open it.
 - **Box**: a top-down view of the open box. There's one cassette per show, showing its most-played recording and labelled with the date, venue and source. A "N versions" note means the show has other recordings to pick from in the player. Garcia tapes also carry a project label: JGB (Jerry Garcia Band), LoM (Legion of Mary), Recon (Reconstruction), G/S (Garcia & Saunders), G/K (Garcia & Kahn), OAITW (Old & In the Way), G/G (Garcia & Grisman), JGAB (Jerry Garcia Acoustic Band), Intv (interview), or JG if the project can't be identified. Type in the filter to search by date, venue, city or project.
-- **On this day**: the line under the wall's tagline says how many shows the Dead and Jerry played on today's date in other years (by your own clock). Click it to open a box of them, from both bands, oldest first. In that box, the arrows and the month and day menus go to any other date.
+- **On this day**: the last tab at the top of the wall is today's date (by your own clock), e.g. "Dec 16". Click it to open a box of every show played on that date in other years, from both bands, oldest first. In that box, the arrows and the month and day menus go to any other date.
 - **Deck**: click a tape to load it into the cassette player.
   - EJECT closes the player.
   - REW goes to the previous song. If you're more than 4 seconds into a song, it restarts that song instead.

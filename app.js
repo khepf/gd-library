@@ -13,7 +13,6 @@
       query: "collection:GratefulDead",
       first: 1965,
       last: 1995,
-      tagline: "Grateful Dead live recordings, 1965–1995",
     },
     jg: {
       key: "jg",
@@ -23,7 +22,6 @@
       query: 'creator:"Jerry Garcia" AND collection:taperssection',
       first: 1970,
       last: 1995,
-      tagline: "Jerry Garcia Band, Legion of Mary, Reconstruction & friends, 1970–1995",
     },
     // both of the above on one wall; built from their results, so it has no query of its own
     all: {
@@ -33,7 +31,6 @@
       sources: ["gd", "jg"],
       first: 1965,
       last: 1995,
-      tagline: "The Grateful Dead and Garcia's side projects together, 1965–1995",
     },
   };
   const DEFAULT_ARTIST = "gd";
@@ -124,6 +121,20 @@
       `<g fill="none" stroke="#fff" stroke-linecap="round">${paths.join("")}</g></svg>`;
     return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
   }
+
+  // A cassette case on its edge in the box: how yellowed its J-card is, what it was written
+  // with (felt tip or a blue or black ballpoint), which stretch of the shared scratch texture
+  // its plastic shows, and where along it the light catches.
+  const CASE_INKS = ["#16120e", "#16120e", "#1d2a5a", "#262a33"];
+  function caseLook(b, seed) {
+    const rnd = seededRandom(`${seed}|case`);
+    b.style.setProperty("--age", rnd().toFixed(2));
+    b.style.setProperty("--ink", CASE_INKS[Math.floor(rnd() * CASE_INKS.length)]);
+    b.style.setProperty("--scuff-pos", `${Math.round(rnd() * -440)}px ${Math.round(rnd() * -275)}px`);
+    b.style.setProperty("--glare-at", `${Math.round(10 + rnd() * 55)}%`);
+  }
+  // one scratch texture shared by every case (its own seed, so it's stable between visits)
+  document.documentElement.style.setProperty("--case-scratches", shellScratches(seededRandom("case-plastic")));
 
   function labelArt(seed) {
     const rnd = seededRandom(seed);
@@ -649,21 +660,38 @@
     return years;
   }
 
-  // the wall's tabs: one per artist, plus Songs
-  function setTab(tab, tagline) {
-    $("#wallTagline").textContent = `${tagline}`;
-    document.querySelectorAll(".artist-switch a").forEach((link) =>
+  // Which bands a wall shows. The Grateful Dead and Jerry Garcia tabs switch on and off:
+  // both on is the combined wall ("all"), neither is "none" (just the Favorites box).
+  const isWall = (k) => !!ARTISTS[k] || k === "none";
+  const bandsOf = (k) => ({ gd: k === "gd" || k === "all", jg: k === "jg" || k === "all" });
+  const wallOf = ({ gd, jg }) => (gd && jg ? "all" : gd ? "gd" : jg ? "jg" : "none");
+
+  // the wall's tabs: the two band switches, then Songs, Game, today's date and Random
+  function setTab(tab) {
+    document.querySelectorAll(".artist-switch a[data-artist]").forEach((link) =>
       link.classList.toggle("active", link.dataset.artist === tab));
+    // On a wall, each band tab is lit if it's on and its link flips it. Elsewhere (Songs, Game) none is lit,
+    // and a band tab goes back to the wall you left with that band switched on.
+    const onWall = isWall(tab);
+    const now = bandsOf(onWall ? tab : lastBand);
+    document.querySelectorAll(".artist-switch a[data-band]").forEach((link) => {
+      const band = link.dataset.band, on = onWall && now[band];
+      link.classList.toggle("active", on);
+      link.setAttribute("aria-pressed", String(on));
+      link.href = `#/${wallOf({ ...now, [band]: onWall ? !now[band] : true })}`;
+      link.title = onWall ? `${on ? "Hide" : "Show"} ${ARTISTS[band].name} shows` : `Back to the ${ARTISTS[band].name} wall`;
+    });
     document.body.dataset.artist = tab;
     $("#songPanel").classList.toggle("hidden", tab !== "songs");
     $("#gamePanel").classList.toggle("hidden", tab !== "game");
     $("#shelves").classList.toggle("hidden", tab === "songs" || tab === "game");
-    if (tab === "songs" || tab === "game") $("#todayBanner").classList.add("hidden");
+    updateTodayLink();
+    updateRandomLink();
   }
 
   function renderSongs() {
     wallArtist = null;
-    setTab("songs", "Every time the Dead or Jerry played a song, oldest first");
+    setTab("songs");
     const picks = $("#songPicks");
     if (!picks.children.length) {
       for (const s of SONG_PICKS) {
@@ -715,57 +743,61 @@
 
   function renderWall(artist) {
     wallArtist = artist;
+    lastBand = artist;
     const a = ARTISTS[artist];
-    setTab(artist, a.tagline);
+    setTab(artist);
 
     const shelves = $("#shelves");
     shelves.innerHTML = "";
-    const years = yearsOf(artist);
-    const perShelf = shelfSize();
-    for (let i = 0; i < years.length; i += perShelf) {
+    if (!a) { // neither band switched on: only the Favorites box
       const shelf = el("div", "shelf");
-      for (const y of years.slice(i, i + perShelf)) {
-        const r = hash(artist + "box" + y);
-        const b = el("button", "box");
-        b.style.setProperty("--tilt", `${(r - 0.5) * 5}deg`);
-        b.setAttribute("aria-label", `Open the ${a.name} ${y} box`);
-        b.append(el("div", "lid"), el("div", "side"));
-        const front = el("div", "front");
-        front.append(el("div", "tape-strip"), el("div", "handle"), el("div", "year", String(y)));
-        const n = cachedCount(artist, y);
-        const count = el("div", "count", n == null ? "counting…" : countLabel(n));
-        count.id = `count-${artist}-${y}`;
-        front.append(count);
-        b.append(front);
-        b.addEventListener("click", () => { location.hash = `#/${artist}/${y}`; });
-        shelf.append(b);
-      }
+      shelf.append(favBox());
+      shelves.append(shelf, el("p", "wall-hint", "Switch on Grateful Dead or Jerry Garcia to see the years."));
+      return;
+    }
+    // the Favorites box comes first, then one box per year, filling each shelf in turn
+    const boxes = [favBox()];
+    for (const y of yearsOf(artist)) {
+      const r = hash(artist + "box" + y);
+      const b = el("button", "box");
+      b.style.setProperty("--tilt", `${(r - 0.5) * 5}deg`);
+      b.setAttribute("aria-label", `Open the ${a.name} ${y} box`);
+      b.append(el("div", "lid"), el("div", "side"));
+      const front = el("div", "front");
+      front.append(el("div", "handle"), el("div", "year", String(y)));
+      boxLook(b, front, `${artist}box${y}`);
+      const n = cachedCount(artist, y);
+      const count = el("div", "count", n == null ? "counting…" : countLabel(n));
+      count.id = `count-${artist}-${y}`;
+      front.append(count);
+      b.append(front);
+      b.addEventListener("click", () => { location.hash = `#/${artist}/${y}`; });
+      boxes.push(b);
+    }
+    const perShelf = shelfSize();
+    for (let i = 0; i < boxes.length; i += perShelf) {
+      const shelf = el("div", "shelf");
+      shelf.append(...boxes.slice(i, i + perShelf));
       shelves.append(shelf);
     }
-    // the Favorites box goes at the end of the last shelf, or on a shelf of its own if that one's full
-    let last = shelves.lastElementChild;
-    if (!last || last.children.length >= perShelf) shelves.append((last = el("div", "shelf")));
-    last.append(favBox());
     fillCounts(artist);
-    updateTodayBanner();
   }
 
-  // "On this day" line under the tagline: today's shows from both bands, linking to the Today box.
-  // Stays hidden until they're found, and if the search fails.
-  async function updateTodayBanner() {
+  // the last tab in the nav is today's date ("Dec 16"), opening the On This Day box.
+  // Refreshed whenever the wall is shown, so it rolls over at midnight; its tooltip gets the show count
+  // once that's found (which also makes opening the box instant).
+  async function updateTodayLink() {
     const md = todayMD();
-    const banner = $("#todayBanner");
+    const link = $("#todayLink");
+    link.textContent = mdLabel(md, "short");
+    link.href = `#/today/${md}`;
+    link.title = `Shows played on ${mdLabel(md)}`;
     let shows;
     try { shows = await api.onThisDay(md); } catch { return; }
-    if (!wallArtist || md !== todayMD()) return; // moved to Songs or Game, or midnight passed
-    const label = mdLabel(md);
-    const years = [...new Set(shows.map((s) => s.date.slice(0, 4)))];
-    const when = years.length <= 6 ? years.join(", ") : `${years[0]}–${years[years.length - 1]}`;
-    banner.textContent = shows.length
-      ? `On this day, ${label}: ${plural(shows.length, "show")} (${when}) →`
-      : `No shows on ${label}. Pick another day →`;
-    banner.href = `#/today/${md}`;
-    banner.classList.remove("hidden");
+    if (md !== todayMD()) return; // midnight passed
+    link.title = shows.length
+      ? `On this day, ${mdLabel(md)}: ${plural(shows.length, "show")}`
+      : `No shows on ${mdLabel(md)}. Pick another day`;
   }
 
   // how many boxes fit on one shelf at the current screen width
@@ -782,6 +814,33 @@
     }
   });
 
+  // Every box is a little different: a different batch of board (tone), where the pulp's
+  // blotches fall, how straight the tape went on, how the year was scrawled, and for some,
+  // traces of the box's previous life (a crossed-out word, the maker's printed stamp).
+  const OLD_WORDS = ["BOOKS", "XMAS", "MISC", "LPs", "TOOLS", "TAXES", "TOYS", "PANS"]; // short, to clear the hand hole on small boxes
+  function boxLook(b, front, seed, { plain = false } = {}) {
+    const rnd = seededRandom(`${seed}|look`);
+    const between = (lo, hi) => lo + rnd() * (hi - lo);
+    const set = (k, v) => b.style.setProperty(k, v);
+    set("--tone-b", between(0.9, 1.06).toFixed(3));
+    set("--tone-s", between(0.95, 1.12).toFixed(3));
+    set("--tone-h", `${between(-3, 3).toFixed(1)}deg`);
+    set("--tex-at", `${Math.round(rnd() * 300)}px ${Math.round(rnd() * 300)}px`);
+    set("--tape-skew", `${between(-1.6, 1.2).toFixed(2)}deg`);
+    set("--hand", `${between(-5, 1).toFixed(1)}deg`);
+    if (plain) return;
+    const extra = rnd();
+    if (extra < 0.22) {
+      const old = el("div", "old", OLD_WORDS[Math.floor(rnd() * OLD_WORDS.length)]);
+      old.style.setProperty("--old-tilt", `${between(-6, 8).toFixed(1)}deg`);
+      front.append(old);
+    } else if (extra < 0.42) {
+      const stamp = el("div", "stamp");
+      stamp.style.setProperty("--stamp-rot", `${Math.round(between(-20, 20))}deg`);
+      front.append(stamp);
+    }
+  }
+
   function favBox() {
     const n = favs.count();
     const b = el("button", "box box-favs");
@@ -789,12 +848,68 @@
     b.setAttribute("aria-label", "Open your favorites box");
     b.append(el("div", "lid"), el("div", "side"));
     const front = el("div", "front");
-    front.append(el("div", "tape-strip"), el("div", "handle"), el("div", "fav-title", "★ Favorites"),
+    front.append(el("div", "handle"), el("div", "fav-title", "★ Favorites"),
       el("div", "count", n ? plural(n, "tape") : "empty"));
+    boxLook(b, front, "favbox", { plain: true });
     b.append(front);
     b.addEventListener("click", () => { location.hash = "#/favs"; });
     return b;
   }
+
+  // ---------------------------------------------------------
+  // RANDOM SHOW — pick a year (weighted by how many shows it has, where the wall has counted
+  // them; uncounted years get the average), then a show from it, and open it in the player.
+  // ---------------------------------------------------------
+  async function randomShow(artist) {
+    const years = yearsOf(artist);
+    const counts = years.map((y) => cachedCount(artist, y));
+    const known = counts.filter((n) => n != null);
+    const avg = known.length ? known.reduce((a, b) => a + b, 0) / known.length : 1;
+    const weights = counts.map((n) => (n == null ? avg : n));
+    const pickYear = () => {
+      const total = weights.reduce((a, b) => a + b, 0);
+      if (!total) return null;
+      let r = Math.random() * total;
+      for (let i = 0; i < years.length; i++) if ((r -= weights[i]) < 0) return i;
+      return years.length - 1;
+    };
+    for (let tries = 0; tries < 8; tries++) {
+      const i = pickYear();
+      if (i == null) break;
+      const shows = await api.searchYear(artist, years[i]);
+      if (!shows.length) { weights[i] = 0; continue; } // empty year: never pick it again
+      const show = shows[Math.floor(Math.random() * shows.length)];
+      return `#/${artist}/${years[i]}/${show.date}/${encodeURIComponent(show.recordings[0].id)}`;
+    }
+    throw new Error("no shows found");
+  }
+
+  // The Random tab plays a show from the bands switched on (both, when neither is);
+  // from Songs or Game, from the last wall you visited.
+  let lastBand = lastWall();
+  const randomBand = () => {
+    const k = wallArtist || lastBand;
+    return ARTISTS[k] ? k : "all";
+  };
+  function updateRandomLink() {
+    $("#randomLink").title = `Play a random ${ARTISTS[randomBand()].name} show`;
+  }
+  $("#randomLink").addEventListener("click", async (e) => {
+    e.preventDefault();
+    const link = e.currentTarget;
+    if (link.getAttribute("aria-busy") === "true") return;
+    link.setAttribute("aria-busy", "true");
+    link.textContent = "Shuffling…";
+    try {
+      location.hash = await randomShow(randomBand());
+      link.textContent = "Random";
+    } catch {
+      link.textContent = "Try again";
+      link.title = "Couldn't reach archive.org. Click to try again.";
+    } finally {
+      link.removeAttribute("aria-busy");
+    }
+  });
 
   function countLabel(n) {
     return n === 0 ? "empty" : `${n} show${n === 1 ? "" : "s"}`;
@@ -919,11 +1034,11 @@
     });
   }
 
-  // the wall the visitor came from (a band, or both), for the Today box's back button
+  // the wall the visitor came from (a band, both, or neither), for back buttons and the band switches
   function lastWall() {
     let saved = null;
     try { saved = localStorage.getItem("gdvault:artist"); } catch { /* ignore */ }
-    return ARTISTS[saved] ? saved : DEFAULT_ARTIST;
+    return isWall(saved) ? saved : DEFAULT_ARTIST;
   }
 
   // the Today box's day picker: previous/next day arrows and month and day menus
@@ -1004,6 +1119,7 @@
       const r = hash(rec.id);
       const b = el("button", favs.has(rec.id) ? "tape-case fav" : "tape-case");
       b.style.setProperty("--c", color);
+      caseLook(b, rec.id);
       b.style.setProperty("--tilt", `${(r - 0.5) * 2.4}deg`);
       b.style.setProperty("--delay", `${Math.min(i++ * 10, 600)}ms`);
       const badges = el("span", "t-badges");
@@ -1629,7 +1745,7 @@
       location.replace(`#/${DEFAULT_ARTIST}/${parts.join("/")}`);
       return;
     }
-    const isTab = (t) => t === "songs" || t === "game" || t === "today" || t === "favs" || !!ARTISTS[t];
+    const isTab = (t) => t === "songs" || t === "game" || t === "today" || t === "favs" || isWall(t);
     if (!isTab(parts[0])) {
       let saved = null;
       try { saved = localStorage.getItem("gdvault:artist"); } catch { /* ignore */ }
@@ -1661,7 +1777,7 @@
     if (parts[0] === "game") {
       showWall();
       wallArtist = null;
-      setTab("game", "Hear a song from a random show and guess the year");
+      setTab("game");
       window.JerryGame?.show({ api, ARTISTS, cueTape: (start) => { player.start = start; } });
       trackView("/game", "Guess the Year");
       return;
@@ -1703,6 +1819,12 @@
       extra = {};
     } else {
       const [artist, yearStr] = parts;
+      if (artist === "none") { // both bands switched off: just the Favorites box
+        showWall();
+        renderWall("none");
+        trackView("/none", "Favorites only");
+        return;
+      }
       [, , date, recId] = parts;
       const a = ARTISTS[artist];
       const year = parseInt(yearStr, 10);

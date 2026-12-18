@@ -51,14 +51,13 @@
         </div>
         <h1>Jerry Tapes<span class="tld">.net</span></h1>
         <nav class="artist-switch" aria-label="Choose artist">
-          <a href="#/gd" data-artist="gd">Grateful Dead</a
-          ><a href="#/jg" data-artist="jg">Jerry Garcia</a
-          ><a href="#/all" data-artist="all">Both</a
+          <a href="#/gd" data-band="gd" class="band-toggle">Grateful Dead</a
+          ><a href="#/jg" data-band="jg" class="band-toggle">Jerry Garcia</a
           ><a href="#/songs" data-artist="songs">Songs</a
-          ><a href="#/game" data-artist="game">Game</a>
+          ><a href="#/game" data-artist="game">Game</a
+          ><a id="todayLink" href="#/today" data-artist="today" title="Shows played on today's date">Today</a
+          ><a id="randomLink" href="#" role="button" title="Play a random show">Random</a>
         </nav>
-        <p id="wallTagline"></p>
-        <a id="todayBanner" class="today-banner hidden" href="#/today"></a>
       </header>
       <div id="shelves" class="shelves"></div>
       <div id="songPanel" class="song-panel hidden">
@@ -187,7 +186,16 @@
                 </div>
                 <div class="cass-band"><span class="side">A</span><span id="cassBand" class="label-tape"></span></div>
               </div>
-              <div class="cass-bottom"><i></i><i></i><i></i><i></i></div>
+              <!-- the raised lip along the bottom edge: tape openings with the brown tape running past -->
+              <div class="cass-bottom" aria-hidden="true">
+                <i class="win"></i><i class="cap"></i><i class="head"></i><i class="cap"></i><i class="win"></i>
+                <i class="screw" style="--x: 50%; --y: 30%; --r: 71deg"></i>
+              </div>
+              <!-- the five screws that hold the shell together -->
+              <i class="screw" aria-hidden="true" style="--x: 2.8cqw; --y: 2.8cqw; --r: 12deg"></i>
+              <i class="screw" aria-hidden="true" style="--x: calc(100% - 2.8cqw); --y: 2.8cqw; --r: 58deg"></i>
+              <i class="screw" aria-hidden="true" style="--x: 2.8cqw; --y: calc(100% - 2.8cqw); --r: 33deg"></i>
+              <i class="screw" aria-hidden="true" style="--x: calc(100% - 2.8cqw); --y: calc(100% - 2.8cqw); --r: 81deg"></i>
             </div>
           </div>
 
