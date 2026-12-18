@@ -1,0 +1,35 @@
+{
+"gd": [
+{"identifier":"gd1972-11-26.123022.sbd.flac","date":"1972-11-26","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":5224,"avg_rating":5},
+{"identifier":"gd1972-11-26.127478.sbd.restore.droncit.flac16","date":"1972-11-26","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":13834,"avg_rating":4.67},
+{"identifier":"gd1972-11-26.152827.sbd-remaster.acetboy.flac1644","date":"1972-11-26","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":4401},
+{"identifier":"gd1972-11-26.158749.sbd.menke.miller.fix.flac16","date":"1972-11-26","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":3635},
+{"identifier":"gd72-11-26.sbd.cotsman.9248.sbeok.shnf","date":"1972-11-26","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":48703,"avg_rating":3.92},
+{"identifier":"gd1980-11-26.132221.aud.beyer-m160.flac16","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":3144},
+{"identifier":"gd1980-11-26.132222.aud.beyer-m160.flac24","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":4495},
+{"identifier":"gd1980-11-26.132344.mtx.dusborne.flac16","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":13636,"avg_rating":5},
+{"identifier":"gd1980-11-26.134094.sbd.miller.flac16","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":13582,"avg_rating":4},
+{"identifier":"gd1980-11-26.135530.sbd.miller.fkac16","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":7343},
+{"identifier":"gd1980-11-26.150965.mtx.chappell.sb33a.flac16","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":1771},
+{"identifier":"gd1980-11-26.175073.sbd.miller.phase-repair.flac1644","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":770},
+{"identifier":"gd1980-11-26.beyerm160.wise.miller.101699.flac16","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":27439,"avg_rating":4.67},
+{"identifier":"gd1980-11-26.sbd.clugston-edited.patched.82278.shnf","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":6492,"avg_rating":4},
+{"identifier":"gd80-11-26.sbd.clugston.3380.sbeok.shnf","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":46343,"avg_rating":4.6},
+{"identifier":"gd80-11-26.wise.munder.13065.sbeok.shnf","date":"1980-11-26","venue":"The Sportatorium","coverage":"Pembroke Pines, FL","downloads":30948,"avg_rating":4},
+{"identifier":"gd1982-11-26.sbd.clugston.5647.sbefail.shnf","date":"1982-11-26","venue":"Bob Marley Performing Arts Center","coverage":"Montego Bay, Jamaica","downloads":11468,"avg_rating":4.5},
+{"identifier":"gd1982-11-26.sbd.fried-lai.1419.sbefail.shnf","date":"1982-11-26","venue":"Bob Marley Performing Arts Center","coverage":"Montego Bay, Jamaica","downloads":14363,"avg_rating":4.5},
+{"identifier":"gd1982-11-26.sbd.jakec.34204.sbeok.shnf","date":"1982-11-26","venue":"World Music Festival","coverage":"Montego Bay, Jamaica","downloads":7967,"avg_rating":4},
+{"identifier":"gd82-11-26.sbd.streeter.21065.sbeok.shnf","date":"1982-11-26","venue":"Bob Marley Performing Arts Center","coverage":"Montego Bay, Jamaica","downloads":54390,"avg_rating":4.11}
+],
+"jg": [
+{"identifier":"jg77-11-26.076486.jgb.aud.unknown.cbass.sbeok.t-flac16","date":"1977-11-26","title":"Jerry Garcia live at Capitol Theatre, Passaic, NJ on 1977-11-26","downloads":165},
+{"identifier":"jg77-11-26.085051.jgb.late.akgd200e.anderson.berger.t-flac16","date":"1977-11-26","title":"Jerry Garcia live at Capitol Theatre, Passaic, NJ on 1977-11-26","downloads":84},
+{"identifier":"jg83-11-26.020657.jgb.sbd.misSHN.sbeok.t-flac16","date":"1983-11-26","title":"Jerry Garcia live at Forum, Binghamton, NY on 1983-11-26","downloads":228},
+{"identifier":"jg83-11-26.126144.jgb.shure_pe9.ackerman.flac16","date":"1983-11-26","title":"Jerry Garcia live at Forum, Binghamton, NY on 1983-11-26","downloads":226},
+{"identifier":"jg84-11-26.011602.jgjk.fob-nak300.unknown.tartus.sbeok.t-flac16","date":"1984-11-26","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1984-11-26","downloads":121},
+{"identifier":"jg84-11-26.109348.jgjk.sbd.flac2448","date":"1984-11-26","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1984-11-26","downloads":218},
+{"identifier":"jg84-11-26.jgjk.matrix.loy-too.30608.sbeok.flac16","date":"1984-11-26","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1984-11-26","downloads":189},
+{"identifier":"jg88-11-26.012023.jgb.sbd.angus-ladner.sbeok.t-flac16","date":"1988-11-26","title":"Jerry Garcia live at Wiltern Theatre, Los Angeles, CA on 1988-11-26","downloads":155},
+{"identifier":"jg88-11-26.088955.jgb.sennMKE2002.tdarian-corso.french.sbeok.t-flac16","date":"1988-11-26","title":"Jerry Garcia live at Wiltern Theatre, Los Angeles, CA on 1988-11-26","downloads":144}
+]
+}

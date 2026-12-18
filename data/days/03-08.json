@@ -1,0 +1,29 @@
+{
+"gd": [
+{"identifier":"gd1970-03-08.145951.sbd.knudsen.markson.sirmick.flac1648","date":"1970-03-08","venue":"Star Theatre","coverage":"Phoenix, AZ","downloads":2571},
+{"identifier":"gd1970-03-08.145952.sbd.knudsen.markson.sirmick.flac24","date":"1970-03-08","venue":"Star Theatre","coverage":"Phoenix, AZ","downloads":2857},
+{"identifier":"gd1970-03-08.sbd.miller.113359.flac16","date":"1970-03-08","venue":"Star Theatre","coverage":"Phoenix, AZ","downloads":36071,"avg_rating":3.92},
+{"identifier":"gd1970-03-08.sbd.unk.13191.sbeok.shnf","date":"1970-03-08","venue":"Travelodge Theatre in the Round","coverage":"Phoenix, AZ","downloads":6482,"avg_rating":3.67},
+{"identifier":"gd70-03-08.sbd.9195.sbeok.shnf","date":"1970-03-08","venue":"Star Theatre","coverage":"Phoenix, AZ","downloads":24931,"avg_rating":4.06},
+{"identifier":"gd1992-03-08.141627.sbd.miller.flac2496","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD","downloads":9267,"avg_rating":4.5},
+{"identifier":"gd1992-03-08.141705.sbd.cm.miller.flac1644","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD","downloads":5858},
+{"identifier":"gd1992-03-08.148229.BK4011.ebel.flac16","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD","downloads":1169},
+{"identifier":"gd1992-03-08.148230.nak300CP4.ebel.flac2496","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD","downloads":1031},
+{"identifier":"gd1992-03-08.180044.remaster.141627.sbd.miller.t.flac2496","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD"},
+{"identifier":"gd1992-03-08.180046.remaster.141627.sbd.miller.t.flac1648","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD"},
+{"identifier":"gd1992-03-08.nak300.bleich-sirmick.111091.sbeok.flac16","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD","downloads":4024},
+{"identifier":"gd1992-03-08.Nak300CP4.Floater.Keo.113039.Flac2496","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD","downloads":7731,"avg_rating":4.33},
+{"identifier":"gd1992-03-08.Nak300CP4.Floater.Keo.113040.Flac1644","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD","downloads":3370},
+{"identifier":"gd92-03-08.sbd.fink.14083.sbeok.shnf","date":"1992-03-08","venue":"Capital Centre","coverage":"Landover, MD","downloads":24479,"avg_rating":3.73}
+],
+"jg": [
+{"identifier":"jg74-03-08.032377.gg.partial.kpfa-gans.sbeok.t-flac16","date":"1974-03-08","title":"Jerry Garcia live at Columbia Studios, San Francisco, CA on 1974-03-08","downloads":151},
+{"identifier":"jg75-03-08.017315.lom.late.aud.philips.jupille.sbeok.t-flac16","date":"1975-03-08","title":"Jerry Garcia live at Pitschell Players Cabaret, Los Angeles, CA on 1975-03-08","downloads":118},
+{"identifier":"jg75-03-08.023227.lom.sbd-aud.misSHN.t-flac16","date":"1975-03-08","title":"Jerry Garcia live at Pitschell Players Cabaret, Los Angeles, CA on 1975-03-08","downloads":208},
+{"identifier":"jg75-03-08.141901.lom.aud.knudsen.gems.t-flac1648","date":"1975-03-08","title":"Jerry Garcia live at Pitschell Players Cabaret, Los Angeles, CA on 1975-03-08","downloads":163},
+{"identifier":"jg79-03-08.012589.recon.sbd.jupille.sbeok.t-flac16","date":"1979-03-08","title":"Jerry Garcia live at Cotati Cabaret, Cotati, CA on 1979-03-08","downloads":209},
+{"identifier":"jg80-03-08.004428.jgb.aud.lai-levy.sbeok.t-flac16","date":"1980-03-08","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-03-08","downloads":489},
+{"identifier":"jg80-03-08.jgb.aud.unknown.81246.sbeok.shnf","date":"1980-03-08","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-03-08","downloads":559},
+{"identifier":"jg87-03-08.012634.jgb.nak700.corley.connor.sbeok.t-flac16","date":"1987-03-08","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1987-03-08","downloads":221}
+]
+}

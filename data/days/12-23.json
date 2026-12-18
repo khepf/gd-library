@@ -1,0 +1,11 @@
+{
+"gd": [
+{"identifier":"gd1970-12-23.132343.sbd.miller.flac16","date":"1970-12-23","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":33762,"avg_rating":4.67},
+{"identifier":"gd70-12-23.sbd.unknown.31608.sbeok.flacf","date":"1970-12-23","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":40811,"avg_rating":4.75},
+{"identifier":"gd70-12-23.sbd.vernon.10376.sbeok.shnf","date":"1970-12-23","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":11472,"avg_rating":4.31}
+],
+"jg": [
+{"identifier":"jg76-12-23.110266.jgb.sbd.seaweed.flac16","date":"1976-12-23","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-12-23","downloads":167},
+{"identifier":"jg77-12-23.020475.jgb.fm.bunjes.sbeok.t-flac16","date":"1977-12-23","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1977-12-23","downloads":146}
+]
+}

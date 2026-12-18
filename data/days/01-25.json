@@ -1,0 +1,24 @@
+{
+"gd": [
+{"identifier":"gd1969-01-25.sbd.hollister-sachs.2268.sbeok.shnf","date":"1969-01-25","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":5489,"avg_rating":4},
+{"identifier":"gd1969-01-25.sbd.kaplan.2245.sbeok.shnf","date":"1969-01-25","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":8899,"avg_rating":5},
+{"identifier":"gd1969-01-25.sbd.kaplan.2592.sbefail.shnf","date":"1969-01-25","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":4234,"avg_rating":4},
+{"identifier":"gd1969-01-25.sbd.miller.109641.flac16","date":"1969-01-25","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":35361,"avg_rating":3.79},
+{"identifier":"gd69-01-25.sbd.kaplan.7923.sbeok.shnf","date":"1969-01-25","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":35564,"avg_rating":4.35},
+{"identifier":"gd1993-01-25.116032.NeumannKMF4.daweez.d5scott.flac16","date":"1993-01-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":4867,"avg_rating":4},
+{"identifier":"gd1993-01-25.141064.cmc3-mk4.ebel.flac1644","date":"1993-01-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2129},
+{"identifier":"gd1993-01-25.142994.set2.sbd.miller.flac1644","date":"1993-01-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":1604,"avg_rating":3},
+{"identifier":"gd1993-01-25.142995.sbd.miller.flac2496","date":"1993-01-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":6597,"avg_rating":4},
+{"identifier":"gd1993-01-25.143521.sbd.miller.flac1644","date":"1993-01-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":6757,"avg_rating":4},
+{"identifier":"gd93-01-25.sbd.ladner.9368.sbeok.shnf","date":"1993-01-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":30800,"avg_rating":3.81}
+],
+"jg": [
+{"identifier":"jg73-01-25.007670.jgms.sbd.unknown.sbeok.t-flac16","date":"1973-01-25","title":"Jerry Garcia live at Boarding House, San Francisco, CA on 1973-01-25","downloads":194},
+{"identifier":"jg73-01-25.136776.jgms.late.sbd.mrdat.t-flac16","date":"1973-01-25","title":"Jerry Garcia live at Boarding House, San Francisco, CA on 1973-01-25","downloads":332},
+{"identifier":"jg76-01-25.012504.jgb.rehearsal.sbd.jupille.sbeok.t-flac16","date":"1976-01-25","title":"Jerry Garcia live at Club Front, San Rafael, CA on 1976-01-25","downloads":282},
+{"identifier":"jg86-01-25.09491.jgjk.aud.ackerman.9491.sbeok.shnf","date":"1986-01-25","title":"Jerry Garcia live at Tower Theater, Upper Darby, PA on 1986-01-25","downloads":155},
+{"identifier":"jg86-01-25.126711.jgjk.at835.akgD12e.ackerman.flac16","date":"1986-01-25","title":"Jerry Garcia live at Tower Theater, Upper Darby, PA on 1986-01-25","downloads":215},
+{"identifier":"jg87-01-25.019810.jgb.nak700.corley.ladner.sbeok.t-flac16","date":"1987-01-25","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1987-01-25","downloads":113},
+{"identifier":"jg87-01-25.095724.jgb.nak700.ty.minches.t-flac16","date":"1987-01-25","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1987-01-25","downloads":128}
+]
+}

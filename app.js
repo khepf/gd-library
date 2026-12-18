@@ -192,6 +192,32 @@
   // ---------------------------------------------------------
   const cacheKey = (artist, year) => `gdvault:${artist}:year:${year}`;
 
+  // Static snapshot of every year and day (data/), rebuilt weekly by scripts/snapshot.mjs.
+  // Read first; archive.org is only asked when it's missing (opened from file://, or not deployed).
+  // Its files hold archive.org search docs; groupByShow turns them into shows as with a live search.
+  const snapshot = {
+    counts: null, // { gd: { 1977: 64, … }, jg: { … } } once the index has loaded
+    _index: null,
+    index() {
+      // revalidated on every visit (it's tiny); the data files carry its version, so they can be cached for good
+      this._index ||= fetch("data/index.json", { cache: "no-cache" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((idx) => { this.counts = (idx && idx.counts) || null; return idx && idx.version ? idx : null; })
+        .catch(() => null);
+      return this._index;
+    },
+    _files: new Map(),
+    get(path) { // resolves to the parsed file, or null to mean "ask archive.org"
+      if (!this._files.has(path)) {
+        this._files.set(path, this.index().then((idx) => idx && fetch(`data/${path}?v=${idx.version}`)
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null)));
+      }
+      return this._files.get(path);
+    },
+  };
+  snapshot.index();
+
   const api = {
     _inflight: new Map(),
     searchYear(artist, year) {
@@ -214,6 +240,9 @@
         // stable sort keeps source order (GD before JG) for a shared date
         return parts.flat().sort((a, b) => a.date.localeCompare(b.date));
       }
+
+      const snap = await snapshot.get(`${artist}/${year}.json`);
+      if (snap) return groupByShow(snap, artist);
 
       const key = cacheKey(artist, year);
       try {
@@ -275,6 +304,11 @@
     },
 
     async _onThisDay(md) {
+      const snap = await snapshot.get(`days/${md}.json`);
+      // stable sort keeps GD before JG for a shared date
+      if (snap) return ["gd", "jg"].flatMap((artist) => groupByShow(snap[artist] || [], artist).map((show) => ({ ...show, artist })))
+        .sort((a, b) => a.date.localeCompare(b.date));
+
       const key = `gdvault:day:${md}`;
       try {
         const cached = JSON.parse(localStorage.getItem(key) || "null");
@@ -648,6 +682,8 @@
       }
       return total;
     }
+    const snap = snapshot.counts && snapshot.counts[artist] && snapshot.counts[artist][year];
+    if (snap != null) return snap;
     try {
       const c = JSON.parse(localStorage.getItem(cacheKey(artist, year)) || "null");
       return c && Date.now() - c.t < CACHE_TTL_MS ? c.shows.length : null;
@@ -915,21 +951,29 @@
     return n === 0 ? "empty" : `${n} show${n === 1 ? "" : "s"}`;
   }
 
-  // Look up every year in the background, 4 at a time, and label each box as it comes in.
+  // Label each box with its year's show count. The snapshot's index has them all; without it,
+  // look up every year in the background, 4 at a time, and label each box as it comes in.
   // Results land in the same cache the boxes use, so opening a box afterwards is instant.
   const countsRunning = new Set();
   async function fillCounts(artist) {
     if (countsRunning.has(artist)) return;
     countsRunning.add(artist);
-    const queue = yearsOf(artist).filter((y) => cachedCount(artist, y) == null);
+    await snapshot.index();
+    const label = (y, text) => {
+      const node = document.getElementById(`count-${artist}-${y}`);
+      if (node) node.textContent = text;
+    };
+    const queue = [];
+    for (const y of yearsOf(artist)) {
+      const n = cachedCount(artist, y);
+      if (n == null) queue.push(y);
+      else label(y, countLabel(n));
+    }
     const worker = async () => {
       while (queue.length) {
         const y = queue.shift();
-        let label;
-        try { label = countLabel((await api.searchYear(artist, y)).length); }
-        catch { label = "?"; }
-        const node = document.getElementById(`count-${artist}-${y}`);
-        if (node) node.textContent = label;
+        try { label(y, countLabel((await api.searchYear(artist, y)).length)); }
+        catch { label(y, "?"); }
       }
     };
     await Promise.all([worker(), worker(), worker(), worker()]);

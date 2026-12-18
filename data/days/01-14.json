@@ -1,0 +1,25 @@
+{
+"gd": [
+{"identifier":"gd1967-01-14.sbd.vernon.9108.sbeok.shnf","date":"1967-01-14","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":9311,"avg_rating":4.25},
+{"identifier":"gd67-01-14.sbd.vernon.9108.sbeok.shnf","date":"1967-01-14","venue":"Polo Field, Golden Gate Park","coverage":"San Francisco, CA","downloads":55215,"avg_rating":4.05},
+{"identifier":"gd1978-01-14.135521.sbd.miller.flac16","date":"1978-01-14","venue":"Bakersfield Memorial Auditorium","coverage":"Bakersfield, CA","downloads":7095,"avg_rating":4},
+{"identifier":"gd1978-01-14.135522.sbd.miller.flac24","date":"1978-01-14","venue":"Bakersfield Memorial Auditorium","coverage":"Bakersfield, CA","downloads":10352},
+{"identifier":"gd1978-01-14.aud.sirmick.88091.sbeok.flac16","date":"1978-01-14","venue":"Bakersfield Civic Auditorium","coverage":"Bakersfield, CA","downloads":13657,"avg_rating":5},
+{"identifier":"gd1978-01-14.aud.unknown.lmpp.99092.sbeok.flac16","date":"1978-01-14","venue":"Bakersfield Civic Auditorium","coverage":"Bakersfield, CA","downloads":4897},
+{"identifier":"gd1978-01-14.fob.akgd224e.holwein.motb-0117.105758.flac16","date":"1978-01-14","venue":"Bakersfield Memorial Auditorium","coverage":"Bakersfield, CA","downloads":7081,"avg_rating":3.75},
+{"identifier":"gd1978-01-14.mtx.holwein.motb-0121.105811.flac16","date":"1978-01-14","venue":"Bakersfield Memorial Auditorium","coverage":"Bakersfield, CA","downloads":16021,"avg_rating":4.25},
+{"identifier":"gd78-01-14.sbd.vernon.16114.sbeok.shnf","date":"1978-01-14","venue":"Bakersfield Memorial Auditorium","coverage":"Bakersfield, CA","downloads":29586,"avg_rating":3.6},
+{"identifier":"gd1979-01-14.166209.set2.nakcm300-cp1.seaweed.andrewf.flac2448","date":"1979-01-14","venue":"Utica Memorial Coliseum","coverage":"Utica, NY","downloads":1105},
+{"identifier":"gd1979-01-14.166917.akg220e.lamarre.miller.clugston.flac1648","date":"1979-01-14","venue":"Utica Memorial Coliseum","coverage":"Utica, NY","downloads":900},
+{"identifier":"gd1979-01-14.166918.akg220e.lamarre.miller.clugston.flac2496","date":"1979-01-14","venue":"Utica Memorial Coliseum","coverage":"Utica, NY","downloads":1397},
+{"identifier":"gd1979-01-14.167287.set1.nakcm300.seaweed-andrewf.flac2448","date":"1979-01-14","venue":"Utica Memorial Coliseum","coverage":"Utica, NY","downloads":987},
+{"identifier":"gd79-01-14.nak300.wiley-miller.18460.sbeok.shnf","date":"1979-01-14","venue":"Utica Memorial Coliseum","coverage":"Utica, NY","downloads":43462,"avg_rating":3.08}
+],
+"jg": [
+{"identifier":"jg84-01-14.032333.jgb.sonyECM99a.andrewf.t-flac16","date":"1984-01-14","title":"Jerry Garcia live at Portland Civic Auditorium, Portland, OR on 1984-01-14","downloads":88},
+{"identifier":"jg84-01-14.101128.jgb.parital.sbd.russjcan.sbeok.t-flac16","date":"1984-01-14","title":"Jerry Garcia live at Portland Civic Auditorium, Portland, OR on 1984-01-14","downloads":118},
+{"identifier":"jg95-01-14.015798.jgb.aud.unknown.ladner.sbeok.t-flac16","date":"1995-01-14","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-01-14","downloads":144},
+{"identifier":"jg95-01-14.021744.jgb.neumannKM54.vasseur.ladner.t-flac16","date":"1995-01-14","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-01-14","downloads":84},
+{"identifier":"jg95-01-14.079731.jgb.set2.schoepsMK4.sisler.goodbear.t-flac1648","date":"1995-01-14","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-01-14","downloads":141}
+]
+}

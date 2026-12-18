@@ -1,0 +1,37 @@
+{
+"gd": [
+{"identifier":"gd1984-10-05.109982.beyer-senn-daweez.D5scott.flac16","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":3219},
+{"identifier":"gd1984-10-05.124130.chasingwilma.flac24","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":2597},
+{"identifier":"gd1984-10-05.127551.set1.schoeps.oade.BCE.flac1648","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":1708,"avg_rating":3},
+{"identifier":"gd1984-10-05.132574.Nak100CP4.Hill.Keo.Flac1644","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":1984},
+{"identifier":"gd1984-10-05.132575.Nak100CP4.Hill.Keo.Flac2496","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":2354},
+{"identifier":"gd1984-10-05.133026.mtx.dusborne.flac16","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":19340,"avg_rating":4},
+{"identifier":"gd1984-10-05.148395.fob.senn.me80.hessberg.miller.clugston.flac1648","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":1372},
+{"identifier":"gd1984-10-05.148396.fob.senn.me80.hessberg.miller.clugston.flac2496","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":1245},
+{"identifier":"gd1984-10-05.158245.FOB.NAK100-SG.Anon-Noel.t-flac16","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":1240},
+{"identifier":"gd1984-10-05.158246.FOB.NAK100-SG.Anon-Noel.t-flac2448","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":1223},
+{"identifier":"gd1984-10-05.163562.nak304.thomas.miller.clugston.flac1648","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":721},
+{"identifier":"gd1984-10-05.163563.nak304.thomas.miller.clugston.flac2496","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":619},
+{"identifier":"gd1984-10-05.167672.beyer.m160.vita.miller.clugston.flac1648","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":703},
+{"identifier":"gd1984-10-05.167673.beyer.m160.vita.miller.clugston.flac2496","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":732},
+{"identifier":"gd1984-10-05.175441.nak.cm300.Sony.TCD5.kline.mattes.carbonetta.sirmick.flac1644","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":580},
+{"identifier":"gd1984-10-05.175442.nak.cm300.Sony.TCD5.kline.mattes.carbonetta.sirmick.flac2496","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":581},
+{"identifier":"gd1984-10-05.beyerm88.suraci.77703.flac16","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":5019,"avg_rating":3.5},
+{"identifier":"gd1984-10-05.nak100.holtz.townshend.fix-83161.83188.sbeok.flac16","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":13751,"avg_rating":4.13},
+{"identifier":"gd1984-10-05.nak300.holtz.gems.87757.sbeok.flac16","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":7228,"avg_rating":3.83},
+{"identifier":"gd1984-10-05.sonyecm23f.cohen.103309.sbeok.flac16","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":6229,"avg_rating":5},
+{"identifier":"gd84-10-05.nak.grace-cole.15528.sbeok.shnf","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":18098,"avg_rating":3.89},
+{"identifier":"gd84-10-05.sbd.sacks.2591.sbeok.shnf","date":"1984-10-05","venue":"Charlotte Coliseum","coverage":"Charlotte, NC","downloads":31538,"avg_rating":3.67},
+{"identifier":"gd1994-10-05.124410.C38B.roberts.flac16","date":"1994-10-05","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":4036,"avg_rating":3},
+{"identifier":"gd1994-10-05.151083.dsbd.miller.flac1644","date":"1994-10-05","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":6687,"avg_rating":4.67},
+{"identifier":"gd1994-10-05.aud.bleich.sirmick.79258.flac16","date":"1994-10-05","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":11517,"avg_rating":5},
+{"identifier":"gd1994-10-05.schoeps.wklitz-jones.85225.flac1648","date":"1994-10-05","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":4978,"avg_rating":4},
+{"identifier":"gd94-10-05.sbd.unknown.6483.sbeok.shnf","date":"1994-10-05","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":41610,"avg_rating":4.58},
+{"identifier":"gd94-10-05.sbd.unknown.8030.sbeok.shnf","date":"1994-10-05","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":80719,"avg_rating":4.71}
+],
+"jg": [
+{"identifier":"jg74-10-05.008665.jgms.sonyECM250.falanga.warner.jjoops.t-flac16","date":"1974-10-05","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1974-10-05","downloads":217},
+{"identifier":"jg86-10-05.020923.jgb.nak700.corley.ladner.sbeok.t-flac16","date":"1986-10-05","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1986-10-05","downloads":184},
+{"identifier":"jg93-10-05.017887.jgb.neumannKM54.porter.ladner.sbeok.t-flac16","date":"1993-10-05","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1993-10-05","downloads":224}
+]
+}

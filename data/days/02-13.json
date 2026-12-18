@@ -1,0 +1,29 @@
+{
+"gd": [
+{"identifier":"gd1970-02-13.123814.aud.cooper.flac16","date":"1970-02-13","venue":"Fillmore East (Late Show)","coverage":"New York, NY","downloads":19363,"avg_rating":4.75},
+{"identifier":"gd1970-02-13.144856.early-late.aud.recorder2.Mk1.flac24","date":"1970-02-13","venue":"Fillmore East","coverage":"New York City, NY","downloads":1178},
+{"identifier":"gd1970-02-13.176321.sbd.miller.flac1644","date":"1970-02-13","venue":"Fillmore East","coverage":"New York, NY","downloads":1276},
+{"identifier":"gd1970-02-13.early.aud.unknown.holmes-Oleynick.109535.sbeok.flac16","date":"1970-02-13","venue":"Fillmore East (Early Show)","coverage":"New York, NY","downloads":8246,"avg_rating":2},
+{"identifier":"gd1970-02-13.early.sbd.gans.2208.sbeok.shnf","date":"1970-02-13","venue":"Fillmore East","coverage":"New York City, NY","downloads":8525,"avg_rating":5},
+{"identifier":"gd1970-02-13.early.sbd.murphy.31636.sbeok.flac16","date":"1970-02-13","venue":"Fillmore East","coverage":"New York City, NY","downloads":6060},
+{"identifier":"gd1970-02-13.lateshow.mtx.131678.nicksmix.flac16","date":"1970-02-13","venue":"Fillmore East (Late Show)","coverage":"New York, NY","downloads":16215,"avg_rating":4.57},
+{"identifier":"gd1970-02-13.sbd.miller.97613.sbeok.flac16","date":"1970-02-13","venue":"Fillmore East","coverage":"New York, NY","downloads":77580,"avg_rating":5},
+{"identifier":"gd1970-02-13.sbd.miller.fix-97613.97639.sbeok.flac16","date":"1970-02-13","venue":"Fillmore East","coverage":"New York , NY","downloads":106386,"avg_rating":4.86},
+{"identifier":"gd70-02-13.early-late.sbd.cotsman.18114.sbeok.shnf","date":"1970-02-13","venue":"Fillmore East","coverage":"New York, NY","downloads":43616,"avg_rating":4.52},
+{"identifier":"gd1988-02-13.163694.fob.schoeps.unknown.ebel.flac16","date":"1988-02-13","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":705},
+{"identifier":"gd1988-02-13.168627.SuperscopeEC-7.ont.flac1644","date":"1988-02-13","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":776},
+{"identifier":"gd1988-02-13.aud.schoepsCMC3.miller.14952.shnf","date":"1988-02-13","venue":"Henry J. Kaiser Auditorium","coverage":"Oakland, CA","downloads":5774,"avg_rating":4},
+{"identifier":"gd1988-02-13.sbd.walker-scotton.miller.102929.flac16","date":"1988-02-13","venue":"Henry J Kaiser Convention Center","coverage":"Oakland, CA","downloads":11028,"avg_rating":3},
+{"identifier":"gd1988-02-13.sbd.walker-scotton.miller.85908.sbeok.flac16","date":"1988-02-13","venue":"Henry J. Kaiser Auditorium","coverage":"Oakland, CA","downloads":17197,"avg_rating":4},
+{"identifier":"gd1988-02-13.sen441.andrewf.96634.flac16","date":"1988-02-13","venue":"Henry J. Kaiser Auditorium","coverage":"Oakland, CA","downloads":4608,"avg_rating":3},
+{"identifier":"gd88-02-13.aud.wiley.15126.sbeok.shnf","date":"1988-02-13","venue":"Henry J Kaiser Convention Center","coverage":"Oakland, CA","downloads":17257,"avg_rating":3},
+{"identifier":"gd88-02-13.sbd.hinko.24292.sbeok.shnf","date":"1988-02-13","venue":"Henry J Kaiser Convention Center","coverage":"Oakland, CA","downloads":16307,"avg_rating":3.33},
+{"identifier":"gd92-02-13.sbd.rehearsal.samaritano.17404.sbeok.shnf","date":"1992-02-13","venue":"Club Front","coverage":", San Rafael, CA","downloads":11071,"avg_rating":3.43}
+],
+"jg": [
+{"identifier":"jg76-02-13.083947.jgb.aud.most.sbeok.t-flac16","date":"1976-02-13","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-02-13","downloads":137},
+{"identifier":"jg76-02-13.137467.jgb.sbd.smith.sirmick.sbeok.t-flac16","date":"1976-02-13","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-02-13","downloads":184},
+{"identifier":"jg80-02-13.082400.jgb.aud.unknown.andrewf.sbeok.t-flac16","date":"1980-02-13","title":"Jerry Garcia live at Palace Theatre, Albany, NY on 1980-02-13","downloads":195},
+{"identifier":"jg81-02-13.009019.jgb.sonyecm23F.weinberg.t-flac16","date":"1981-02-13","title":"Jerry Garcia live at Capitol Theatre, Passaic, NJ on 1981-02-13","downloads":223}
+]
+}

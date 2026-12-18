@@ -1,0 +1,13 @@
+{
+"gd": [
+{"identifier":"gd1979-01-12.132217.aud.wise-claridge.fob.sony.ecm-280.flac16","date":"1979-01-12","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":28514,"avg_rating":4.5},
+{"identifier":"gd1979-01-12.152537.s2-unknown-onemoreshot.shnf","date":"1979-01-12","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":1549},
+{"identifier":"gd1979-01-12.163410.aud.Spectrum.howie.fulton.flac1644","date":"1979-01-12","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":1015},
+{"identifier":"gd1979-01-12.167729.ShureSM57.Sublette.Noel.Goldey.t-flac2496","date":"1979-01-12","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":1804},
+{"identifier":"gd79-01-12.claridge.kempka.309.sbeok.shnf","date":"1979-01-12","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":52776,"avg_rating":4.19}
+],
+"jg": [
+{"identifier":"jg94-01-12.011169.jgdg.aud.jupille.sbeok.shnf","date":"1994-01-12","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-01-12","downloads":331},
+{"identifier":"jg94-01-12.30691.jgdg.aud.jupille.loy.sbeok.flac16","date":"1994-01-12","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-01-12","downloads":102}
+]
+}

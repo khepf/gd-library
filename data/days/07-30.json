@@ -1,0 +1,30 @@
+{
+"gd": [
+{"identifier":"gd1966-07-30.sbd.GEMS.94631.flac16","date":"1966-07-30","venue":"P.N.E. Garden Auditorium","coverage":"Vancouver, British Columbia","downloads":36206,"avg_rating":4.25},
+{"identifier":"gd66-07-30.sbd.vernon.9387.sbeok.shnf","date":"1966-07-30","venue":"P.N.E. Garden Auditorium","coverage":"Vancouver B.C., CA","downloads":20203,"avg_rating":3.8},
+{"identifier":"gd1970-07-30.sbd.boswell.smith.114020.flac16","date":"1970-07-30","venue":"The Matrix","coverage":"San Francisco, CA","downloads":8808,"avg_rating":3},
+{"identifier":"gd70-07-30.sbd.cotsman.17077.sbeok.shnf","date":"1970-07-30","venue":"The Matrix","coverage":"San Francisco, CA","downloads":27978,"avg_rating":4},
+{"identifier":"gd1983-07-30.140317.sbd.eaton.miller.clugston.flac1648","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":17908,"avg_rating":5},
+{"identifier":"gd1983-07-30.150283.nak100-oconnor.flac1644","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":2147,"avg_rating":4.5},
+{"identifier":"gd1983-07-30.150939.fob.nak700.wagner.miller.clugston.flac1648","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":1410},
+{"identifier":"gd1983-07-30.150940.fob.nak700.wagner.miller.clugston.flac2496","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":1444},
+{"identifier":"gd1983-07-30.161878.nak300-cp4.shields-hughes.flac2496","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":1505},
+{"identifier":"gd1983-07-30.167230.nak100.kelley.miller.clugston.flac1648","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":456},
+{"identifier":"gd1983-07-30.167231.nak100.kelley.miller.clugston.flac2496","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":564},
+{"identifier":"gd1983-07-30.169187.pnp.140317.sbd.eaton.miller.clugston.flac1648","date":"1983-07-30","venue":"Ventura County Fairgrounds, Ventura, CA","coverage":"Ventura, CA","downloads":1304},
+{"identifier":"gd1983-07-30.179163.neumann.km84i.bradt.miller.clugston.flac1648","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":237},
+{"identifier":"gd1983-07-30.179164.neumann.km84i.bradt.miller.clugston.flac2496","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":375},
+{"identifier":"gd1983-07-30.fob.sony220t.keshavan.miller.96401.sbeok.flac16","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":17940,"avg_rating":4.33},
+{"identifier":"gd83-07-30.aud.dodd.11932.sbeok.shnf","date":"1983-07-30","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":45799,"avg_rating":3.58},
+{"identifier":"gd1988-07-30.beyer.connor.82207.sbeok.flac16","date":"1988-07-30","venue":"Laguna Seca Raceway","coverage":"Monterey, CA","downloads":13147,"avg_rating":4.5},
+{"identifier":"gd1988-07-30.fob.nak100.holtz.jaz.102904.flac16","date":"1988-07-30","venue":"Laguna Seca Recreation Area","coverage":"Monterey, CA","downloads":4117,"avg_rating":2},
+{"identifier":"gd1988-07-30.pzm.russjcan.94495.flac16","date":"1988-07-30","venue":"Laguna Seca Raceway","coverage":"Monterey , CA","downloads":5177},
+{"identifier":"gd1988-07-30.set2.sbd.cansler.131102.flac16","date":"1988-07-30","venue":"Laguna Seca Recreation Area","coverage":"Monterey, CA","downloads":5503},
+{"identifier":"gd88-07-30.nak700-reutelhuber.miller.21092.sbeok.shnf","date":"1988-07-30","venue":"Laguna Seca Recreation Area","coverage":"Monterey, CA","downloads":39905,"avg_rating":4.38},
+{"identifier":"gd88-07-30.sbd-aud.goetz.19585.sbeok.shnf","date":"1988-07-30","venue":"Laguna Seca Recreation Area","coverage":"Monterey, CA","downloads":15911,"avg_rating":1}
+],
+"jg": [
+{"identifier":"jg77-07-30.017218.jgb.aud.menke.jupille.sbeok.t-flac16","date":"1977-07-30","title":"Jerry Garcia live at Theatre 1839, San Francisco, CA on 1977-07-30","downloads":181},
+{"identifier":"jg77-07-30.121534.jgb.sbd.tc3.t-flac16","date":"1977-07-30","title":"Jerry Garcia live at Theatre 1839, San Francisco, CA on 1977-07-30"}
+]
+}

@@ -1,0 +1,20 @@
+{
+"gd": [
+{"identifier":"gd1978-01-11.135498.sbd.miller.flac16","date":"1978-01-11","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":13586,"avg_rating":4.67},
+{"identifier":"gd1978-01-11.135499.sbd.miller.flac24","date":"1978-01-11","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":9883,"avg_rating":4},
+{"identifier":"gd1978-01-11.aud.unknown.89475.sbeok.flac16","date":"1978-01-11","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":7964,"avg_rating":3},
+{"identifier":"gd1978-01-11.mtx.mccabe.motb0152.110959.flac16","date":"1978-01-11","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":5682,"avg_rating":4},
+{"identifier":"gd1978-01-11.mtx.sirmick.92086.sbeok.flac16","date":"1978-01-11","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":33239,"avg_rating":4.75},
+{"identifier":"gd1978-01-11.sbd.unknown.12894.sbefail.shnf","date":"1978-01-11","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":14588,"avg_rating":5},
+{"identifier":"gd78-01-11.sbd.cotsman.13190.sbeok.shnf","date":"1978-01-11","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":58388,"avg_rating":4.43},
+{"identifier":"gd1979-01-11.125492.aud.cooper.berger.flac16","date":"1979-01-11","venue":"Nassau Veterans Memorial Coliseum","coverage":"Uniondale, NY","downloads":4885},
+{"identifier":"gd1979-01-11.125493.aud.cooper.berger.flac24","date":"1979-01-11","venue":"Nassau Veterans Memorial Coliseum","coverage":"Uniondale, NY","downloads":14089,"avg_rating":5},
+{"identifier":"gd1979-01-11.132250.aud.fob.nak-300.flac16","date":"1979-01-11","venue":"Nassau Veterans Memorial Coliseum","coverage":"Uniondale, NY","downloads":9414},
+{"identifier":"gd1979-01-11.sbd.miller.102430.flac16","date":"1979-01-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":26631,"avg_rating":3.75},
+{"identifier":"gd1979-01-11.sbd.miller.fix-102430.102446.flac16","date":"1979-01-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":65294,"avg_rating":3.86},
+{"identifier":"gd79-01-11.gatto.kempka.308.sbeok.shnf","date":"1979-01-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":434838,"avg_rating":4.22}
+],
+"jg": [
+{"identifier":"jg82-01-11.084012.jgb.sbd.gmb.sbeok.t-flac16","date":"1982-01-11","title":"Jerry Garcia live at Old Waldorf, San Francisco, CA on 1982-01-11","downloads":165}
+]
+}

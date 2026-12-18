@@ -1,0 +1,40 @@
+{
+"gd": [
+{"identifier":"gd1973-05-20.124567.mtx.dusborne.flac16","date":"1973-05-20","venue":"Stadium, U.C Santa Barbara","coverage":"Santa Barbara, CA","downloads":30358,"avg_rating":5},
+{"identifier":"gd1973-05-20.sbd-set3.wow.16158.shnf","date":"1973-05-20","venue":"Campus Stadium - University Of California","coverage":"Santa Barbara, CA","downloads":4439},
+{"identifier":"gd1973-05-20.sbd.miller.86905.sbeok.flac16","date":"1973-05-20","venue":"Campus Stadium - University Of California","coverage":"Santa Barbara, CA","downloads":60287,"avg_rating":4.69},
+{"identifier":"gd73-05-20.aud.weiner.gdADT.5915.sbefail.shnf","date":"1973-05-20","venue":"Stadium, U.C Santa Barbara","coverage":"Santa Barbara, CA","downloads":58769,"avg_rating":4.75},
+{"identifier":"gd73-05-20.sbd-patched.schlissel.24495.sbeok.shnf","date":"1973-05-20","venue":"Stadium, U.C Santa Barbara","coverage":"Santa Barbara, CA","downloads":107721,"avg_rating":4.74},
+{"identifier":"gd73-05-20.sbd.weiner-warner.19564.sbeok.shnf","date":"1973-05-20","venue":"Stadium, U.C Santa Barbara","coverage":"Santa Barbara, CA","downloads":72991,"avg_rating":4.31},
+{"identifier":"gd73-05-20.set3-sbd.cribbs.16531.sbeok.shnf","date":"1973-05-20","venue":"Stadium, U.C Santa Barbara","coverage":"Santa Barbara, CA","downloads":4207,"avg_rating":3},
+{"identifier":"gd1992-05-20.140700.ultramatrix.sbd.miller.flac2496","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":2379},
+{"identifier":"gd1992-05-20.140816.UltraMatrixSBD.cm.miller.flac1644","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":3121},
+{"identifier":"gd1992-05-20.149280.set1AKG568.set2choepsMK4.ebel.flac16","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":684},
+{"identifier":"gd1992-05-20.151063.aud.lohr.vernon.flac1648","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":723},
+{"identifier":"gd1992-05-20.151064.aud.lohr.vernon.flac2496","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":1014,"avg_rating":5},
+{"identifier":"gd1992-05-20.akg.swayne.86454.sbeok.flac16","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":4003},
+{"identifier":"gd1992-05-20.AKG451.Darby.119827.Flac2448","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":2242},
+{"identifier":"gd1992-05-20.AKG451.Darby.119829.Flac1644","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":2560},
+{"identifier":"gd1992-05-20.akg460.swayne.86455.flac1648","date":"1992-05-20","venue":"Cal Expo Amphitheatre","coverage":"Sacramento, CA","downloads":5917,"avg_rating":5},
+{"identifier":"gd1992-05-20.sbd.miller.92387.sbeok.flac16","date":"1992-05-20","venue":"Cal Expo Amphitheatre","coverage":"Sacramento, CA","downloads":9864,"avg_rating":4.25},
+{"identifier":"gd92-05-20.sbd.wiley.16580.sbeok.shnf","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":10754,"avg_rating":2.86},
+{"identifier":"gd92-05-20.set2.schoeps.wiley.8040.sbefail.shnf","date":"1992-05-20","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":7890,"avg_rating":5},
+{"identifier":"gd1995-05-20.141346.FOB-mk4v.ebel.flac1644","date":"1995-05-20","venue":"Sam Boyd Silver Bowl, U.N.L.V.","coverage":"Las Vegas, NV","downloads":3920,"avg_rating":3},
+{"identifier":"gd1995-05-20.153190.sony.bregman.miller.vernon.f1648","date":"1995-05-20","venue":"Sam Boyd Silver Bowl, U.N.L.V.","coverage":"Las Vegas, NV","downloads":2096},
+{"identifier":"gd1995-05-20.aud.unknown.8875.shnf","date":"1995-05-20","venue":"Sam Boyd Silver Bowl","coverage":"Las Vegas, NV","downloads":6121,"avg_rating":3},
+{"identifier":"gd95-05-20.akg.18798.sbeok.shnf","date":"1995-05-20","venue":"Sam Boyd Silver Bowl, U.N.L.V.","coverage":"Las Vegas, NV","downloads":30384,"avg_rating":4},
+{"identifier":"gd95-05-20.nak.12101.wankleswurth.sbeok.shnf","date":"1995-05-20","venue":"Sam Boyd Silver Bowl, U.N.L.V.","coverage":"Las Vegas, NV","downloads":11987,"avg_rating":3.31}
+],
+"jg": [
+{"identifier":"jg71-05-20.100855.GEMS.debbiestash.smith.flac24","date":"1971-05-20","title":"Jerry Garcia live at Keystone Korner, San Francisco, CA on 1971-05-20","downloads":147},
+{"identifier":"jg71-05-20.126365.jgms.boswell-smith.flac24","date":"1971-05-20","title":"Jerry Garcia live at Keystone Korner, San Francisco, CA on 1971-05-20","downloads":282},
+{"identifier":"jg71-05-20.126389.jgms.boswell-smith.flac16","date":"1971-05-20","title":"Jerry Garcia live at Keystone Korner, San Francisco, CA on 1971-05-20","downloads":194},
+{"identifier":"jg76-05-20.017382.jgb.sonyECMs.falanga-menke.jjoops.sbeok.t-flac16","date":"1976-05-20","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-05-20","downloads":291},
+{"identifier":"jg76-05-20.101352.jgb.fob.menke-hohlwein.motb.0094.flac16","date":"1976-05-20","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-05-20","downloads":279},
+{"identifier":"jg83-05-20.091122.jgb.sennK403.white.minches.t-flac16","date":"1983-05-20","title":"Jerry Garcia live at Rainbow Music Hall, Denver, CO on 1983-05-20","downloads":245},
+{"identifier":"jg83-05-20.30140.jgb.aud.unknown.sbeok.shnf","date":"1983-05-20","title":"Jerry Garcia live at Rainbow Music Hall, Denver, CO on 1983-05-20","downloads":201},
+{"identifier":"jg84-05-20.079553.jgb.nak300.unknown.sbeok.t-flac16","date":"1984-05-20","title":"Jerry Garcia live at The Country Club, Reseda, CA on 1984-05-20","downloads":240,"avg_rating":5},
+{"identifier":"jg89-05-20.020679.jgb.sbd.miller.sbeok.t-flac16","date":"1989-05-20","title":"Jerry Garcia live at Open Air Theatre, San Diego State University, San Diego, CA on 1989-05-20","downloads":259},
+{"identifier":"jg90-05-20.087671.jgb.fob-neumannKM86.trip.gems.sbeok.t-flac16","date":"1990-05-20","title":"Jerry Garcia live at Afook-Chinen Civic Auditorium, Hilo, HI on 1990-05-20","downloads":332}
+]
+}

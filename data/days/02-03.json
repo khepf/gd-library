@@ -1,0 +1,30 @@
+{
+"gd": [
+{"identifier":"gd1968-02-03.sbd.abe.4989.sbeok.shnf","date":"1968-02-03","venue":"Crystal Ballroom","coverage":"Portland, OR","downloads":7855,"avg_rating":4},
+{"identifier":"gd1968-02-03.sbd.miller.97346.sbeok.flac16","date":"1968-02-03","venue":"Crystal Ballroom","coverage":"Portland, OR","downloads":25436,"avg_rating":4.45},
+{"identifier":"gd68-02-03.sbd.jools.14987.sbeok.shnf","date":"1968-02-03","venue":"The Crystal Ballroom","coverage":"Portland, OR","downloads":29551,"avg_rating":4.6},
+{"identifier":"gd1978-02-03.132731.sbd.betty-latvala-bertrando.reel.flac16","date":"1978-02-03","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":18308,"avg_rating":4.6},
+{"identifier":"gd1978-02-03.139370.sbd.miller.flac1644","date":"1978-02-03","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":50113,"avg_rating":4.75},
+{"identifier":"gd1978-02-03.164048.akg.mckenzie.miller.clugston.flac1648","date":"1978-02-03","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":2116,"avg_rating":4.5},
+{"identifier":"gd1978-02-03.164049.akg.mckenzie.miller.clugston.flac2496","date":"1978-02-03","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":1395},
+{"identifier":"gd1978-02-03.164050.aud.mckenzie.miller.clugston.flac16","date":"1978-02-03","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":1345,"avg_rating":5},
+{"identifier":"gd78-02-03.aud.warner.19465.sbeok.shnf","date":"1978-02-03","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":126867,"avg_rating":4.46},
+{"identifier":"gd78-02-03.sbd.set2.samaritano.19464.sbeok.shnf","date":"1978-02-03","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":12655,"avg_rating":4.75},
+{"identifier":"gd1979-02-03.154522.aud.clugston.flac16","date":"1979-02-03","venue":"Market Square Arena","coverage":"Indianapolis, IN","downloads":7752,"avg_rating":5},
+{"identifier":"gd1979-02-03.set1.sbd.fixed-102851.miller.102876.flac16","date":"1979-02-03","venue":"Market Square Arena","coverage":"Indianapolis, IN","downloads":16761,"avg_rating":3.67},
+{"identifier":"gd1979-02-03.set1.sbd.miller.102445.flac16","date":"1979-02-03","venue":"Market Square Arena","coverage":"Indianapolis, IN","downloads":6669,"avg_rating":3},
+{"identifier":"gd1979-02-03.set1.sbd.miller.102851.flac16","date":"1979-02-03","venue":"Market Square Arena","coverage":"Indianapolis, IN","downloads":8952,"avg_rating":3},
+{"identifier":"gd79-02-03.aud.set1.warner.19414.sbeok.shnf","date":"1979-02-03","venue":"Market Square Arena","coverage":"Indianapolis, IN","downloads":19896,"avg_rating":3.11},
+{"identifier":"gd79-02-03.set2-nak.clugston.7116.sbeok.shnf","date":"1979-02-03","venue":"Market Square Arena","coverage":"Indianapolis, IN","downloads":74244,"avg_rating":4.77}
+],
+"jg": [
+{"identifier":"jg82-02-03.017015.jgb.nak300.hoey.misshn.sbeok.t-flac16","date":"1982-02-03","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1982-02-03","downloads":85},
+{"identifier":"jg82-02-03.110534.jgb.nak300.hoey.t-flac16","date":"1982-02-03","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1982-02-03","downloads":69},
+{"identifier":"jg82-02-03.nak300.hoey.126226.flac24","date":"1982-02-03","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1982-02-03","downloads":238},
+{"identifier":"jg90-02-03.012843.jgb.sbd.s1.ladner.12843.sbeok.shnf","date":"1990-02-03","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-02-03","downloads":130},
+{"identifier":"jg90-02-03.081174.jgb.set1.josephsonKD200.katzeff-hughes-buick.minches.sbeok.t-flac16","date":"1990-02-03","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-02-03","downloads":88},
+{"identifier":"jg90-02-03.114060.jgb.sbd.seaweed.flac16","date":"1990-02-03","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-02-03","downloads":255},
+{"identifier":"jg91-02-03.021788.jgdg.sbd.miller.sbeok.t-flac16","date":"1991-02-03","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-02-03","downloads":228},
+{"identifier":"jg91-02-03.097321.jgdg.set2.aud.unknown.minches.t-flac16","date":"1991-02-03","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-02-03","downloads":112}
+]
+}

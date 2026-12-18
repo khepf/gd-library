@@ -1,0 +1,27 @@
+{
+"gd": [
+{"identifier":"gd1966-06-01.136642.watts.sbd.mr.dat48k.sirmick.flac16","date":"1966-06-01","venue":"Unknown Location (possibly Owsley’s house in Watts)","coverage":"Unknown","downloads":5759},
+{"identifier":"gd1966-06-01.136657.sbd.sirmick.flac1648","date":"1966-06-01","venue":"Unknown","coverage":"Unknown","downloads":3743,"avg_rating":4},
+{"identifier":"gd1966-06-01.136658.sbd.sirmick.flac1648","date":"1966-06-01","venue":"Unknown","coverage":"Unknown","downloads":3368},
+{"identifier":"gd66-06-xx.sbd.vernon.9513.sbeok.shnf","date":"1966-06-01","venue":"Scorpio Studio Outtakes","coverage":"San Francisco, CA","downloads":29220,"avg_rating":3.75},
+{"identifier":"gd1969-06-01.136665.sbd.sirmick.flac16","date":"1969-06-01","venue":"Avalon Ballroom","coverage":"San Framcisco, CA","downloads":9507},
+{"identifier":"gd1980-06-01.136477.interviews.harrison.unknown.phillips.flac16","date":"1980-06-01","venue":"Unknown","coverage":"Unknown","downloads":5058,"avg_rating":4},
+{"identifier":"gd1987-06-01.147314.sbd.flac1648","date":"1987-06-01","venue":"Club Front","coverage":"San Rafael, CA","downloads":5987},
+{"identifier":"gd1987-06-01.sbd-rehearsals.fraser.97489.shnf","date":"1987-06-01","venue":"Club Front","coverage":"San Rafael, CA","downloads":174205,"avg_rating":4.64},
+{"identifier":"gd88-06-01.sbd.munder.20606.sbeok.shnf","date":"1988-06-01","venue":"Unknown","coverage":"Unknown, Unknown","downloads":24282,"avg_rating":4.08},
+{"identifier":"gd1991-06-01.139357.nak300-OTS.ebel.flac1644","date":"1991-06-01","venue":"Los Angeles Coliseum","coverage":"Los Angeles, CA","downloads":1782},
+{"identifier":"gd1991-06-01.140453.sbd.miller.flac2496","date":"1991-06-01","venue":"Los Angeles Coliseum","coverage":"Los Angeles, CA","downloads":6362,"avg_rating":4},
+{"identifier":"gd1991-06-01.140459.sbd.cm.miller.flac1644","date":"1991-06-01","venue":"Los Angeles Coliseum","coverage":"Los Angeles, CA","downloads":15645,"avg_rating":3.5},
+{"identifier":"gd1991-06-01.151055.aud.lohr.vernon.flac1648","date":"1991-06-01","venue":"Los Angeles Coliseum","coverage":"Los Angeles, CA","downloads":915},
+{"identifier":"gd1991-06-01.151056.aud.lohr.vernon.flac2496","date":"1991-06-01","venue":"Los Angeles Coliseum","coverage":"Los Angeles, CA","downloads":1037},
+{"identifier":"gd1991-06-01.151504.millard.JEMS.vol69.flac1644","date":"1991-06-01","venue":"Los Angeles Coliseum","coverage":"Los Angeles, CA","downloads":2982},
+{"identifier":"gd1991-06-01.151505.millard.JEMS.vol69.flac2496","date":"1991-06-01","venue":"Los Angeles Coliseum","coverage":"Los Angeles, CA","downloads":4233,"avg_rating":5},
+{"identifier":"gd91-06-01.sbd.barbella.6020.sbeok.shnf","date":"1991-06-01","venue":"Los Angeles Coliseum","coverage":"Los Angeles, CA","downloads":59835,"avg_rating":3.17}
+],
+"jg": [
+{"identifier":"jg83-06-01.010962.jgb.nak701.beach.sbeok.t-flac16","date":"1983-06-01","title":"Jerry Garcia live at Roseland Ballroom, New York, NY on 1983-06-01","downloads":145},
+{"identifier":"jg83-06-01.015618.jgb.fob-nak700.cohen.minches.sbeok.t-flac16","date":"1983-06-01","title":"Jerry Garcia live at Roseland Ballroom, New York, NY on 1983-06-01","downloads":230},
+{"identifier":"jg83-06-01.senn.421.flac16","date":"1983-06-01","title":"Jerry Garcia live at Roseland Ballroom, New York, NY on 1983-06-01","downloads":137},
+{"identifier":"jg85-06-01.020921.jgb.nak700.corley.ladner.sbeok.t-flac16","date":"1985-06-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1985-06-01","downloads":276}
+]
+}

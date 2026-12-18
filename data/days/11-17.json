@@ -1,0 +1,42 @@
+{
+"gd": [
+{"identifier":"gd71-11-17.fm.cotsman.10285.sbeok.shnf","date":"1971-11-17","venue":"Albuquerque Civic Auditorium","coverage":"Albuquerque, NM","downloads":72864,"avg_rating":4},
+{"identifier":"gd1972-11-17.sbd.lai.1185.shnf","date":"1972-11-17","venue":"Century II Convention Hall","coverage":"Wichita, KS","downloads":35356,"avg_rating":5},
+{"identifier":"gd72-11-17.sbd.warner.15982.sbeok.shnf","date":"1972-11-17","venue":"Century II Convention Hall","coverage":"Wichita, KS","downloads":69528,"avg_rating":4.42},
+{"identifier":"gd1973-11-17.166357.aud.Conner.gems.flac2496","date":"1973-11-17","venue":"Pauley Pavilion, UCLA","coverage":"Los Angeles, CA","downloads":1751},
+{"identifier":"gd1973-11-17.166358.aud.Conner.gems.flac1648","date":"1973-11-17","venue":"Pauley Pavilion, UCLA","coverage":"Los Angeles, CA","downloads":1496},
+{"identifier":"gd1973-11-17.sbd.ashley.23472.sbefail.shnf","date":"1973-11-17","venue":"Pauley Pavilion - University of California","coverage":"Los Angeles, CA","downloads":69685,"avg_rating":5},
+{"identifier":"gd1973-11-17.sbd.ashley.fixed.23731.sbeok.shnf","date":"1973-11-17","venue":"Pauley Pavilion - University of California","coverage":"Los Angeles, CA","downloads":14166,"avg_rating":4.44},
+{"identifier":"gd1973-11-17.sbd.patched.bec.22799.flac16","date":"1973-11-17","venue":"Pauley Pavilion - University of California","coverage":"Los Angeles, CA","downloads":14051,"avg_rating":5},
+{"identifier":"gd1973-11-17.sbd.sirmick.79548.sbeok.flac16","date":"1973-11-17","venue":"Pauley Pavilion - University of California","coverage":"Los Angeles, CA","downloads":24959,"avg_rating":5},
+{"identifier":"gd73-11-17.sbd.gardner.4749.sbeok.shnf","date":"1973-11-17","venue":"Pauley Pavilion, UCLA","coverage":"Los Angeles, CA","downloads":161612,"avg_rating":4.88},
+{"identifier":"gd1978-11-17.135718.sbd.partial.schley.andrewf.flac1644","date":"1978-11-17","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":4638},
+{"identifier":"gd1978-11-17.157671.aud.lamarre.vernon.sirmick.flac16","date":"1978-11-17","venue":"Rambler Room, Loyola College","coverage":"Chicago, IL","downloads":1036},
+{"identifier":"gd1978-11-17.157672.aud.lamarre.vernon.sirmick.flac24","date":"1978-11-17","venue":"Rambler Room, Loyola College","coverage":"Chicago, IL","downloads":1249},
+{"identifier":"gd1978-11-17.acoustic.sbd.samaritano.32879.sbeok.flac16","date":"1978-11-17","venue":"Rambler Room, Loyola College","coverage":"Chicago, IL","downloads":12128,"avg_rating":4.5},
+{"identifier":"gd1978-11-17.sbd.dodd.audiohead22.remaster-7687.90110.sbefail.flac16","date":"1978-11-17","venue":"Rambler Room, Loyola College","coverage":"Chicago, IL","downloads":60243,"avg_rating":4.67},
+{"identifier":"gd78-11-17.acoustic.sbd.dodd.7687.sbeok.shnf","date":"1978-11-17","venue":"Rambler Room, Loyola College","coverage":"Chicago, IL","downloads":72620,"avg_rating":4.87},
+{"identifier":"gd78-11-17.paud.wiley.11488.sbeok.shnf","date":"1978-11-17","venue":"Uptown Theatre","coverage":"Chicago, IL","downloads":15754,"avg_rating":3.4},
+{"identifier":"gd1985-11-17.134588.aud.bernstein.flac2448","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":2945},
+{"identifier":"gd1985-11-17.134589.aud.bernstein.flac1644","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":1673},
+{"identifier":"gd1985-11-17.148830.fob.neumann.km84i.hecht.miller.clugston.flac1648","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":3887,"avg_rating":5},
+{"identifier":"gd1985-11-17.148831.fob.neumann.km84i.hecht.miller.clugston.flac2496","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":1761},
+{"identifier":"gd1985-11-17.172965.nak700.menke.miller.clugston.flac1648","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":594},
+{"identifier":"gd1985-11-17.172966.nak700.menke.miller.clugston.flac2496","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":728},
+{"identifier":"gd1985-11-17.178710.nak700.bradt.miller.clugston.flac1648","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":345},
+{"identifier":"gd1985-11-17.178711.nak700.bradt.miller.clugston.flac2496","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":316},
+{"identifier":"gd85-11-17.sbd.barbella.12360.sbeok.shnf","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":17417,"avg_rating":4.2},
+{"identifier":"gd85-11-17.schoeps.barbella.12361.sbeok.shnf","date":"1985-11-17","venue":"Long Beach Arena","coverage":"Long Beach, CA","downloads":26298,"avg_rating":5}
+],
+"jg": [
+{"identifier":"jg75-11-17.094376.jgb.fob.rhinotrocity4.motb.0078.flac16","date":"1975-11-17","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1975-11-17","downloads":652},
+{"identifier":"jg78-11-17.080703.bwf.sbd.gans.sbeok.t-flac16","date":"1978-11-17","title":"Jerry Garcia live at Rambler Room, Loyola University, Chicago, IL on 1978-11-17","downloads":202},
+{"identifier":"jg81-11-17.079043.jgb.aud.unknown.minches.t-flac16","date":"1981-11-17","title":"Jerry Garcia live at Uptown Theatre, Chicago, IL on 1981-11-17","downloads":149},
+{"identifier":"jg84-11-17.110537.jgjk.aud.unknown.drew-seaweed-andrewf.flac16","date":"1984-11-17","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1984-11-17","downloads":125},
+{"identifier":"jg84-11-17.113549.jgjk.aud.unknown.t-flac16","date":"1984-11-17","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1984-11-17","downloads":134},
+{"identifier":"jg84-11-17.135213.jgjk.senn441.lamarre-berger.flac16","date":"1984-11-17","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1984-11-17","downloads":63},
+{"identifier":"jg91-11-17.007321.jgb.fob-schoeps.unknown.greider-eD.sbeok.t-flac16","date":"1991-11-17","title":"Jerry Garcia live at Hartford Civic Center, Hartford, CT on 1991-11-17","downloads":124},
+{"identifier":"jg91-11-17.081014.jgb.fob-scheops.mutterperl.gmb.sbeok.t-flac16","date":"1991-11-17","title":"Jerry Garcia live at Hartford Civic Center, Hartford, CT on 1991-11-17","downloads":148},
+{"identifier":"jg91-11-17.123067.jgb.fob-schoeps.richg.johnm.t-flac16","date":"1991-11-17","title":"Jerry Garcia live at Hartford Civic Center, Hartford, CT on 1991-11-17","downloads":134}
+]
+}

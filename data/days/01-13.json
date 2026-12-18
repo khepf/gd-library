@@ -1,0 +1,31 @@
+{
+"gd": [
+{"identifier":"gd1978-01-13.135500.sbd.miller.flac16","date":"1978-01-13","venue":"Arlington Theater","coverage":"Santa Barbara, CA","downloads":9216,"avg_rating":4},
+{"identifier":"gd1978-01-13.135501.sbd.miller.flac24","date":"1978-01-13","venue":"Arlington Theater","coverage":"Santa Barbara, CA","downloads":22627,"avg_rating":4.5},
+{"identifier":"gd1978-01-13.fob.akgd224e.holwein.menke.motb-0111.105208.flac16","date":"1978-01-13","venue":"Arlington Theater","coverage":"Santa Barbara, CA","downloads":8037,"avg_rating":4},
+{"identifier":"gd78-01-13.sbd.clugston.4629.sbeok.shnf","date":"1978-01-13","venue":"Arlington Theater","coverage":"Santa Barbara, CA","downloads":32309,"avg_rating":3.79},
+{"identifier":"gd1980-01-13.158145.gems.flac2496","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":1655},
+{"identifier":"gd1980-01-13.158146.gems.flac1648","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2201},
+{"identifier":"gd1980-01-13.170737.fm.master.cassette.miller.flac16","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":484},
+{"identifier":"gd1980-01-13.170738.fm.master.reel.menke.miller.flac24","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum,","coverage":"Oakland, CA","downloads":869,"avg_rating":5},
+{"identifier":"gd1980-01-13.170773.fm.master.reel.menke.miller.flac1648","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":548},
+{"identifier":"gd1980-01-13.173552.aud.bfoq.andrewf.flac2448","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":460},
+{"identifier":"gd1980-01-13.BEAR.gems.110680.flac16","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":9727,"avg_rating":4},
+{"identifier":"gd1980-01-13.sbd.miller.106517.flac16","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":80830,"avg_rating":4.64},
+{"identifier":"gd80-01-13.sbd.popi.6145.sbeok.shnf","date":"1980-01-13","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":40946,"avg_rating":4.2}
+],
+"jg": [
+{"identifier":"jg82-01-13.095067.jgb.aud.GEMS.sbeok.flac16","date":"1982-01-13","title":"Jerry Garcia live at Old Waldorf, San Francisco, CA on 1982-01-13","downloads":87},
+{"identifier":"jg82-01-13.098706.jgb.aud..knudsen.gems.flac16","date":"1982-01-13","title":"Jerry Garcia live at Old Waldorf, San Francisco, CA on 1982-01-13","downloads":217},
+{"identifier":"jg83-01-13.084227.jgb.sbd.gmb.sbeok.t-flac16","date":"1983-01-13","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1983-01-13","downloads":177},
+{"identifier":"jg84-01-13.032037.jgb.ecm270.lee.minches.t-flac16","date":"1984-01-13","title":"Jerry Garcia live at Paramount Northwest Theatre, Seattle, WA on 1984-01-13","downloads":62},
+{"identifier":"jg84-01-13.089196.jgb.nak700.severson.minches.t-flac16","date":"1984-01-13","title":"Jerry Garcia live at Paramount Northwest Theatre, Seattle, WA on 1984-01-13","downloads":105},
+{"identifier":"jg84-01-13.120024.jgb.sbd.marks.russjcan.t-flac16","date":"1984-01-13","title":"Jerry Garcia live at Paramount Northwest Theatre, Seattle, WA on 1984-01-13","downloads":95},
+{"identifier":"jg94-01-13.030962.daud.unknown.minches-jupille-loy.sbeok.flac16","date":"1994-01-13","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-01-13","downloads":82,"avg_rating":5},
+{"identifier":"jg94-01-13.032833.jgdg.neumannKM54.evans.braveman.t-flac1648","date":"1994-01-13","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-01-13","downloads":107},
+{"identifier":"jg94-01-13.082760.jgdg.fob-neumannKM54.koucky.sbeok.t-flac16","date":"1994-01-13","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-01-13","downloads":81},
+{"identifier":"jg94-01-13.094690.jgdg.schoepsMK4.litzenberger.t-flac16","date":"1994-01-13","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-01-13","downloads":172},
+{"identifier":"jg95-01-13.021484.jgb.neuKM54.vasseur.ladner.t-flac16","date":"1995-01-13","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-01-13","downloads":141},
+{"identifier":"jg95-01-13.079638.jgb.set2.schoepsMK4.sisler.goodbear.t-flac1648","date":"1995-01-13","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-01-13","downloads":88}
+]
+}

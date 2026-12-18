@@ -1,0 +1,21 @@
+{
+"gd": [
+{"identifier":"gd1968-12-21.sbd.miller.89718.sbeok.flac16","date":"1968-12-21","venue":"Shrine Exhibition Hall","coverage":"Los Angeles, CA","downloads":29561,"avg_rating":4.55},
+{"identifier":"gd68-12-21.sbd.tiedrich.9533.sbeok.shnf","date":"1968-12-21","venue":"Shrine Exhibition Hall","coverage":"Los Angeles, CA","downloads":27014,"avg_rating":4.2},
+{"identifier":"gd69-12-21.sbd.vernon.12927.sbeok.shnf","date":"1969-12-21","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":24593,"avg_rating":4.11},
+{"identifier":"gd1978-12-21.152899.s2.lamarre.vernon.sirmick.flac16","date":"1978-12-21","venue":"The Summit","coverage":"Houston, TX","downloads":4155,"avg_rating":4},
+{"identifier":"gd1978-12-21.152900.s2.lamarre.vernon.sirmick.flac24","date":"1978-12-21","venue":"The Summit","coverage":"Houston, TX","downloads":2640},
+{"identifier":"gd1978-12-21.170411.sbd.miller.flac2496","date":"1978-12-21","venue":"The Summit","coverage":"Houston, TX","downloads":902},
+{"identifier":"gd1978-12-21.170803.sbd.miller.flac1648","date":"1978-12-21","venue":"The Summit","coverage":"Houston, TX","downloads":1368},
+{"identifier":"gd78-12-21.aud.cotsman.15209.sbeok.shnf","date":"1978-12-21","venue":"The Summit","coverage":"Houston, TX","downloads":34110,"avg_rating":3.71}
+],
+"jg": [
+{"identifier":"jg76-12-21.020474.jgb.aud.hanno.t-flac16","date":"1976-12-21","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-12-21","downloads":85},
+{"identifier":"jg79-12-21.013232.jgb.sbd.sbefail.t-flac16","date":"1979-12-21","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1979-12-21","downloads":645},
+{"identifier":"jg79-12-21.024642.jgb.sbd.bertha-ashley.sbeok.t-flac16","date":"1979-12-21","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1979-12-21","downloads":251},
+{"identifier":"jg85-12-21.014980.jgb.sonyECM939LT.gale.sbeok.t-flac16","date":"1985-12-21","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1985-12-21","downloads":136},
+{"identifier":"jg1986-12-21strizak.corley.nak700s.fob.flac24","date":"1986-12-21","title":"Jerry Garcia LIVE at The Stone in San Franscisco, CA on 1986-12-21","downloads":408},
+{"identifier":"jg86-12-21.016206.jgb.fob-nak700.corley.jupille.sbeok.t-flac16","date":"1986-12-21","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1986-12-21","downloads":213},
+{"identifier":"jg92-12-21.008914.jgb.fob-schoeps.wiley.sbeok.t-flac16","date":"1992-12-21","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1992-12-21","downloads":202}
+]
+}

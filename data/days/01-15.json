@@ -1,0 +1,27 @@
+{
+"gd": [
+{"identifier":"gd1978-01-15.167748.sbd.lamarre.vernon.sirmick.flac1644","date":"1978-01-15","venue":"Selland Arena","coverage":"Fresno, CA","downloads":754},
+{"identifier":"gd1978-01-15.167749.sbd.lamarre.vernon.sirmick.flac2496","date":"1978-01-15","venue":"Selland Arena","coverage":"Fresno, CA","downloads":1015},
+{"identifier":"gd1978-01-15.aud.augments-citsman.80954.sbeok.flac16","date":"1978-01-15","venue":"Selland Arena","coverage":"Fresno, CA","downloads":3944,"avg_rating":5},
+{"identifier":"gd1978-01-15.fob.holwein.motb-0132.106182.flac16","date":"1978-01-15","venue":"Selland Arena","coverage":"Fresno, CA","downloads":12821,"avg_rating":4.33},
+{"identifier":"gd78-01-15.sbd-aud.citsman.13252.sbeok.shnf","date":"1978-01-15","venue":"Selland Arena","coverage":"Fresno, CA","downloads":35999,"avg_rating":4},
+{"identifier":"gd1979-01-15.111592.mtx.chappell.sb32.flac16","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":34954,"avg_rating":4.4},
+{"identifier":"gd1979-01-15.147805.1st.set.2partial.fob.shure.sm57.sublette.miller.clugston.flac1648","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":1558},
+{"identifier":"gd1979-01-15.147806.1st.set.2partial.fob.shure.sm57.sublette.miller.clugston.flac2496","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":1662},
+{"identifier":"gd1979-01-15.167728.ShureSM57.Sublette.noel.goldey.t-flac2496","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":1483},
+{"identifier":"gd1979-01-15.all.aud-rolfe.127556.flac1644","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":5046,"avg_rating":5},
+{"identifier":"gd1979-01-15.all.aud-rolfe.127570.flac2496","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":5769,"avg_rating":5},
+{"identifier":"gd1979-01-15.nak300-rolfe.keshevan-wise.4669.shnf","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":18607,"avg_rating":4.67},
+{"identifier":"gd1979-01-15.nak300.rolfe.miller.90095.sbeok.flac16","date":"1979-01-15","venue":"Springfield Civic Center Arena","coverage":"Springfield, MA","downloads":15259,"avg_rating":4.17},
+{"identifier":"gd1979-01-15.nak300.rolfe.miller.90100.flac24","date":"1979-01-15","venue":"Springfield Civic Center Arena","coverage":"Springfield, MA","downloads":10954,"avg_rating":4.33},
+{"identifier":"gd1979-01-15.sbd.miller.102389.flac16","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":36887,"avg_rating":4.2},
+{"identifier":"gd79-01-15.rolfe.wise-cohen.310.sbeok.shnf","date":"1979-01-15","venue":"Springfield Civic Center","coverage":"Springfield, MA","downloads":75520,"avg_rating":4.23}
+],
+"jg": [
+{"identifier":"jg72-01-15.008644.jgms.aud.jupille.t-flac16","date":"1972-01-15","title":"Jerry Garcia live at Keystone Korner, San Francisco, CA on 1972-01-15","downloads":220},
+{"identifier":"jg73-01-15.009573.jgms.sbd.kmiller.sbeok.t-flac16","date":"1973-01-15","title":"Jerry Garcia live at Inn of the Beginning, Cotati, CA on 1973-01-15","downloads":235},
+{"identifier":"jg83-01-15.102434.jgb.aud.unknown.tenner.t-flac16","date":"1983-01-15","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1983-01-15","downloads":132},
+{"identifier":"jg95-01-15.021745.jgb.neuKM54.vasseur.ladner.t-flac16","date":"1995-01-15","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-01-15","downloads":157},
+{"identifier":"jg95-01-15.079665.jgb.set2.schoepsMK4.sisler.goodbear.t-flac1648","date":"1995-01-15","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-01-15","downloads":75}
+]
+}

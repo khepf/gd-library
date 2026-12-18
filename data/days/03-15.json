@@ -1,0 +1,26 @@
+{
+"gd": [
+{"identifier":"gd1969-03-15.140931.sbd.miller.sirmick.flac1644","date":"1969-03-15","venue":"Hilton Hotel","coverage":"San Francisco, CA","downloads":8490,"avg_rating":4},
+{"identifier":"gd1969-03-15.176592.sbd.spc.bear.miller.sirmick.daniel.flac1644","date":"1969-03-15","venue":"Hilton Hotel","coverage":"San Francisco, CA","downloads":586,"avg_rating":5},
+{"identifier":"gd69-03-15.sbd.cotsman.4280.sbeok.shnf","date":"1969-03-15","venue":"Hilton Hotel","coverage":"San Francisco, CA","downloads":19609,"avg_rating":3.78},
+{"identifier":"gd69-03-15.sbd.kaplan.28798.sbeok.flacf","date":"1969-03-15","venue":"Hilton Hotel","coverage":"San Franciso, CA","downloads":15372,"avg_rating":3.6},
+{"identifier":"gd1973-03-15.136652.sbd.reelmaster.cassette.dat.sirmick.flac16","date":"1973-03-15","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":23044,"avg_rating":3},
+{"identifier":"gd1973-03-15.151902.SonyStereo.ECM.Moskal.t.flac16","date":"1973-03-15","venue":"Nassau Veterans Memorial Coliseum","coverage":"Uniondale, NY","downloads":4389,"avg_rating":4},
+{"identifier":"gd73-03-15.aud.vernon.13468.sbeok.shnf","date":"1973-03-15","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":21703,"avg_rating":3},
+{"identifier":"gd73-03-15.sbd.cotsman.14035.sbeok.shnf","date":"1973-03-15","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":40284,"avg_rating":3.87},
+{"identifier":"gd1990-03-15.109251.aud.vamarty.shnf","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":7205,"avg_rating":4},
+{"identifier":"gd1990-03-15.140983.sbd.miller.flac2496","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":9769},
+{"identifier":"gd1990-03-15.140985.UltraMatrix.sbd.cm.miller.flac1644","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":15096,"avg_rating":4},
+{"identifier":"gd1990-03-15.142545.OTS.Schoeps.Mattes.Miller.Noel.t-flac1648","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":3584,"avg_rating":5},
+{"identifier":"gd1990-03-15.149325.OTS.Schoeps.Mattes.Miller.Noel.reMaster.142545.t-flac1648","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":3217},
+{"identifier":"gd1990-03-15.28293.sbeok.shnf","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":91360,"avg_rating":4.48},
+{"identifier":"gd1990-03-15.AUD.LaPorte.115935.Flac16","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":7152,"avg_rating":5},
+{"identifier":"gd1990-03-15.Nak300CP4.Fitzy.Keo.125871.Flac2496","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":3866},
+{"identifier":"gd1990-03-15.Nak300CP4.Fitzy.Keo.125872.Flac1644","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":4384,"avg_rating":5},
+{"identifier":"gd1990-03-15.sbd.miller.105690.flac16","date":"1990-03-15","venue":"Capital Centre","coverage":"Landover, MD","downloads":77414,"avg_rating":4.67},
+{"identifier":"gd1990-03-15.senn-hubbard.cpb.83675.flac16","date":"1990-03-15","venue":"The Capitol Centre","coverage":"Landover, MD","downloads":15276,"avg_rating":4.33}
+],
+"jg": [
+{"identifier":"jg75-03-15.017372.lom.aud-sbd.jupille.t-flac16","date":"1975-03-15","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1975-03-15","downloads":221}
+]
+}

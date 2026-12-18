@@ -1,0 +1,32 @@
+{
+"gd": [
+{"identifier":"gd1968-12-07.sbd.lai.20007.shnf","date":"1968-12-07","venue":"Bellarmine College","coverage":"Louisville, KY","downloads":10302,"avg_rating":4.25},
+{"identifier":"gd1968-12-07.sbd.miller.88674.sbeok.flac16","date":"1968-12-07","venue":"Bellarmine College","coverage":"Louisville, KY","downloads":27105,"avg_rating":4.1},
+{"identifier":"gd68-12-07.sbd.naines.16944.sbeok.shnf","date":"1968-12-07","venue":"Bellarmine College","coverage":"Louisville, KY","downloads":51895,"avg_rating":4.46},
+{"identifier":"gd1969-12-07.141743.sbd.dalton.miller.sirmick.flac1644","date":"1969-12-07","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":6774,"avg_rating":4.5},
+{"identifier":"gd69-12-07.sbd.owen.6958.sbeok.shnf","date":"1969-12-07","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":18184,"avg_rating":4},
+{"identifier":"gd71-12-07.sbd.miller.3375.sbeok.shnf","date":"1971-12-07","venue":"Felt Forum, Madison Square Garden","coverage":"New York, NY","downloads":108026,"avg_rating":4.78},
+{"identifier":"gd1979-12-07.aud.miller.14842.shnf","date":"1979-12-07","venue":"Indiana Convention Center","coverage":"Indianapolis, IN","downloads":7472},
+{"identifier":"gd1979-12-07.sbd.miller.108853.flac16","date":"1979-12-07","venue":"Indiana Convention Center","coverage":"Indianapolis, IN","downloads":13203,"avg_rating":4.5},
+{"identifier":"gd1979-12-07.sbd.miller.23682.sbeok.shnf","date":"1979-12-07","venue":"Indiana Convention Center","coverage":"Indianapolis, IN","downloads":38218,"avg_rating":4.63},
+{"identifier":"gd79-12-07.naks.chase.9114.sbeok.shnf","date":"1979-12-07","venue":"Indiana Convention Center","coverage":"Indianapolis, IN","downloads":9131,"avg_rating":3},
+{"identifier":"gd1981-12-07.141707.sbd.miller.flac2496","date":"1981-12-07","venue":"Des Moines Civic Center","coverage":"Des Moines, IA","downloads":5716,"avg_rating":4},
+{"identifier":"gd1981-12-07.141898.sbd.cm.miller.flac1644","date":"1981-12-07","venue":"Des Moines Civic Center","coverage":"Des Moines, IA","downloads":4806},
+{"identifier":"gd1981-12-07.143938.set2.fob.senn421.streeter.miller.clugston.flac1648","date":"1981-12-07","venue":"Des Moines Civic Center","coverage":"Des Moines, IA","downloads":1173},
+{"identifier":"gd1981-12-07.143939.set2.fob.senn421.streeter.miller.clugston.flac2496","date":"1981-12-07","venue":"Des Moines Civic Center","coverage":"Des Moines, IA","downloads":1394},
+{"identifier":"gd1981-12-07.158878.mtx.seamons.ht151.flac16","date":"1981-12-07","venue":"Des Moines Civic Center","coverage":"Des Moines, IA","downloads":4767},
+{"identifier":"gd1981-12-07.aud.unknown.sirmick.repitch-8448.79857.sbeok.flac16","date":"1981-12-07","venue":"Des Moines Civic Center","coverage":"Des Moines, IA","downloads":11668,"avg_rating":4.2},
+{"identifier":"gd81-12-07.aud.munder.8448.sbeok.shnf","date":"1981-12-07","venue":"Des Moines Civic Center","coverage":"Des Moines, IA","downloads":19134,"avg_rating":4.13},
+{"identifier":"gd81-12-07.set2-sbd.miller.12970.sbeok.shnf","date":"1981-12-07","venue":"Des Moines Civic Center","coverage":"Des Moines, IA","downloads":9853,"avg_rating":4}
+],
+"jg": [
+{"identifier":"jg71-12-07.006609.gc.sbd.sbeok.t-flac16","date":"1971-12-07","title":"Jerry Garcia live at Unknown Venue on 1971-12-07","downloads":127},
+{"identifier":"jg74-12-07.1100683.jgms.fob.castelli.menke.motb.0160.flac16","date":"1974-12-07","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1974-12-07","downloads":188},
+{"identifier":"jg81-12-07.030372.jgb.sbd.rehearsal.wally.t-flac16","date":"1981-12-07","title":"Jerry Garcia live at Club Front, San Rafael, CA on 1981-12-07","downloads":112},
+{"identifier":"jg83-12-07.006625.jgb.set1.atm11.horvath.sbeok.t-flac16","date":"1983-12-07","title":"Jerry Garcia live at The Cage, Amherst College, Amherst, MA on 1983-12-07","downloads":112},
+{"identifier":"jg83-12-07.016869.jgb.aud.unknown.ladner.sbeok.t-flac16","date":"1983-12-07","title":"Jerry Garcia live at The Cage, Amherst College, Amherst, MA on 1983-12-07","downloads":173},
+{"identifier":"jg83-12-07.118342.jgb.fob-atm11.chasingwilma.sbeok.t-flac16","date":"1983-12-07","title":"Jerry Garcia live at The Cage, Amherst College, Amherst, MA on 1983-12-07","downloads":237},
+{"identifier":"jg84-12-07.089197.jgb.nak700.severson.minches.t-flac16","date":"1984-12-07","title":"Jerry Garcia live at Starry Night, Portland, OR on 1984-12-07","downloads":172},
+{"identifier":"jg91-12-07.023118.jgdg.neumannKM54.vasseur.powell-ladner.sbeok.t-flac16","date":"1991-12-07","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-12-07","downloads":270}
+]
+}

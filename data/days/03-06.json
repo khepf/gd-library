@@ -1,0 +1,40 @@
+{
+"gd": [
+{"identifier":"gd1981-03-06.128579.senn421.wise.minches.flac16","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":3499},
+{"identifier":"gd1981-03-06.128664.senn421.wise.minches.flac2496","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":4252,"avg_rating":4},
+{"identifier":"gd1981-03-06.139741.fob.beyer.m160.streeter.miller.clugston.flac1644","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":12196,"avg_rating":5},
+{"identifier":"gd1981-03-06.139742.fob.beyer.m160.streeter.miller.clugston.flac2496","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":6383},
+{"identifier":"gd1981-03-06.166099.s2.sbd.seaweed.flac2448","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":2405,"avg_rating":5},
+{"identifier":"gd1981-03-06.168633.set2.sbd.miller.flac1644","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":2385},
+{"identifier":"gd1981-03-06.169228.nak700.wagner.miller.clugston.flac1648","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":571},
+{"identifier":"gd1981-03-06.169229.nak700.wagner.miller.clugston.flac2496","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":705},
+{"identifier":"gd1981-03-06.169387.nak300.cm.ismokeweed.flac2448","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":765},
+{"identifier":"gd1981-03-06.174922.Bernstein.MasterCassettes.t-flac2496","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":618,"avg_rating":4},
+{"identifier":"gd1981-03-06.175137.set2.sbd.miller.phase-repair.flac1644","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":435},
+{"identifier":"gd1981-03-06.nak700.taylor-radnor.gross.gems.83827.flac16","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":9653,"avg_rating":4},
+{"identifier":"gd1981-03-06.naks.mason.129552.flac16","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":3422},
+{"identifier":"gd81-03-06.set2-sbd.fink.14019.sbeok.shnf","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":17468,"avg_rating":4.5},
+{"identifier":"gd81-03-06.wise.lutch.3921.sbeok.shnf","date":"1981-03-06","venue":"Stanley Theater","coverage":"Pittsburgh, PA","downloads":45121,"avg_rating":4.25},
+{"identifier":"gd1992-03-06.131577.sbd.healy.wise.flac1648","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA","downloads":20455,"avg_rating":4},
+{"identifier":"gd1992-03-06.140254.sbd.miller.flac2496","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA","downloads":3792},
+{"identifier":"gd1992-03-06.140300.sbd.cm.miller.flac1644","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA","downloads":4926},
+{"identifier":"gd1992-03-06.148536.fob.BK4011.ebel.flac1648","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA","downloads":1258},
+{"identifier":"gd1992-03-06.155827.FOB.SchoepsMasterDAT.BrotmanMetchickAnonNoel.t-flac1648","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA","downloads":1483},
+{"identifier":"gd1992-03-06.180042.remaster.140254.sbd.miller.t.flac2496","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA"},
+{"identifier":"gd1992-03-06.180043.remaster.140254.sbd.miller.t.flac1648","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA"},
+{"identifier":"gd1992-03-06.fob.schoeps.andrewf.85420.sbeok.flac16","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA","downloads":5736},
+{"identifier":"gd1992-03-06.schoeps.andrewf.85418.flac1648","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA","downloads":5021,"avg_rating":3},
+{"identifier":"gd92-03-06.nak700.gardner.9472.sbeok.shnf","date":"1992-03-06","venue":"Hampton Coliseum","coverage":"Hampton, VA","downloads":15841,"avg_rating":2.63},
+{"identifier":"gd1994-03-06.152013.sbd.latvala.flac16","date":"1994-03-06","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":3439},
+{"identifier":"gd1994-03-06.AKG451.Darby.119559.Flac1644","date":"1994-03-06","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":3747},
+{"identifier":"gd1994-03-06.AKG451.Darby.119560.Flac1648-2448","date":"1994-03-06","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":3270},
+{"identifier":"gd1994-03-06.sbd.sailorsaint.33613.flac16","date":"1994-03-06","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":5851,"avg_rating":3},
+{"identifier":"gd1994-03-06.schoepsMK4.litzenberger.89190.sbeok.flac16","date":"1994-03-06","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":6873,"avg_rating":3},
+{"identifier":"gd94-03-06.sbd.kidder.8332.sbeok.shnf","date":"1994-03-06","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":21868,"avg_rating":3.55}
+],
+"jg": [
+{"identifier":"jg76-03-06.004462.jgb.aud.unknown.sbeok.t-flac16","date":"1976-03-06","title":"Jerry Garcia live at Moore's Egyptian Theater, Seattle, WA on 1976-03-06","downloads":609},
+{"identifier":"jg76-03-06.107734.jgb.fob.lee.smith.motb.0142.flac16","date":"1976-03-06","title":"Jerry Garcia live at Moore's Egyptian Theater, Seattle, WA on 1976-03-06","downloads":546,"avg_rating":5},
+{"identifier":"jg87-03-06.026179.jgb.aud.unknown.sbeok.t-flac16","date":"1987-03-06","title":"Jerry Garcia live at U.S.S. Carl Vinson, Alameda, CA on 1987-03-06","downloads":266,"avg_rating":4}
+]
+}

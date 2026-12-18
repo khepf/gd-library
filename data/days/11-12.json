@@ -1,0 +1,26 @@
+{
+"gd": [
+{"identifier":"gd1970-11-12.136653.aud.weinberg.flac16","date":"1970-11-12","venue":"46th Street Rock Palace","coverage":"Brooklyn, NY","downloads":8545},
+{"identifier":"gd1971-11-12.120716.d190e.weinberg-moore-berger.flac16","date":"1971-11-12","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":4155},
+{"identifier":"gd1971-11-12.137396.sbd.miller.sirmick.sbeok.flac16","date":"1971-11-12","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":8997,"avg_rating":2.5},
+{"identifier":"gd1971-11-12.142439.partial.sbd.easton.miller.sirmick.flac1644","date":"1971-11-12","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":2426,"avg_rating":5},
+{"identifier":"gd1971-11-12.sbd-set2.miller.14916.sbeok.shnf","date":"1971-11-12","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":13160,"avg_rating":5},
+{"identifier":"gd1971-11-12.sbd.lai.3347.sbefail.shnf","date":"1971-11-12","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":5027,"avg_rating":3},
+{"identifier":"gd71-11-12.sbd.clugston.4759.sbeok.shnf","date":"1971-11-12","venue":"San Antonio Civic Auditorium","coverage":"San Antonio, TX","downloads":41038,"avg_rating":4.55},
+{"identifier":"gd72-11-12.sbd.cotsman.9771.sbeok.shnf","date":"1972-11-12","venue":"Soldiers' and Sailors' Memorial Hall","coverage":"Kansas City, KS","downloads":49785,"avg_rating":3.3}
+],
+"jg": [
+{"identifier":"jg76-11-12.015850.jgb.psbd.unknown.sbeok.t-flac16","date":"1976-11-12","title":"Jerry Garcia live at Freeborn Hall, UC Davis, Davis, CA on 1976-11-12","downloads":94},
+{"identifier":"jg76-11-12.132401.jgb.psbd.betty.wise.flac16","date":"1976-11-12","title":"Jerry Garcia live at Freeborn Hall, UC Davis, Davis, CA on 1976-11-12","downloads":186},
+{"identifier":"jg81-11-12.008079.jgb.nak300.stone.jjoops.t-flac16","date":"1981-11-12","title":"Jerry Garcia live at Springfield Symphony Hall, Springfield, MA on 1981-11-12","downloads":139},
+{"identifier":"jg83-11-12.022512.jgb.sbd.ladner.sbeok.t-flac16","date":"1983-11-12","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1983-11-12","downloads":146},
+{"identifier":"jg83-11-12.025629.jgb.sbd.braveman.sbeok.t-flac16","date":"1983-11-12","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1983-11-12","downloads":169},
+{"identifier":"jg90-11-12.jgb.fob.102652.flac16","date":"1990-11-12","title":"Jerry Garcia live at Wiltern Theatre, Los Angeles, CA on 1990-11-12","downloads":247},
+{"identifier":"jg91-11-12.013604.jgb.fob-nak700.unknown.misSHN.sbeok.t-flac16","date":"1991-11-12","title":"Jerry Garcia live at Spectrum, Philadelphia, PA on 1991-11-12","downloads":146},
+{"identifier":"jg91-11-12.097072.jgb.schoepsMK4.travitz.minches.t-flac16","date":"1991-11-12","title":"Jerry Garcia live at Spectrum, Philadelphia, PA on 1991-11-12","downloads":258},
+{"identifier":"jg93-11-12.004348.jgb.aud.unknown.sbeok.t-flac16","date":"1993-11-12","title":"Jerry Garcia live at Madison Square Garden, New York, NY on 1993-11-12","downloads":189},
+{"identifier":"jg93-11-12.013414.jgb.fob-schoepsMK4.brennecke-litzenberger.sacks.sbeok.t-flac16","date":"1993-11-12","title":"Jerry Garcia live at Madison Square Garden, New York, NY on 1993-11-12","downloads":131},
+{"identifier":"jg93-11-12.089073.jgb.fob-schoepsMK4.brennecke-litzenberger.sbeok.t-flac16","date":"1993-11-12","title":"Jerry Garcia live at Madison Square Garden, New York, NY on 1993-11-12","downloads":139},
+{"identifier":"jg93-11-12.091812.jgb.fob.GEMS.sbeok.flac16","date":"1993-11-12","title":"Jerry Garcia live at Madison Square Garden, New York, NY on 1993-11-12","downloads":510}
+]
+}

@@ -1,0 +1,10 @@
+{
+"gd": [
+{"identifier":"gd1970-01-03.137559.sbd.miller.flac1648","date":"1970-01-03","venue":"Fillmore East (Early Show)","coverage":"New York, NY","downloads":16428,"avg_rating":4},
+{"identifier":"gd1970-01-03.138811.late.sbd.gastwirt.miller.sirmick.sbeok.flac16","date":"1970-01-03","venue":"Fillmore East (Late Show)","coverage":"New York, NY","downloads":9763},
+{"identifier":"gd1970-01-03.sbd.gmb.97743.flac16","date":"1970-01-03","venue":"Fillmore East","coverage":"New York , NY","downloads":19292,"avg_rating":4.33},
+{"identifier":"gd1970-01-03.sbd.lai.6642.sbefail.shnf","date":"1970-01-03","venue":"Fillmore East","coverage":"New York City, NY","downloads":32159,"avg_rating":4.6},
+{"identifier":"gd70-01-03.sbd.ret.19440.sbeok.shnf","date":"1970-01-03","venue":"Fillmore East (Early and partial Late Show)","coverage":"New York, NY","downloads":136183,"avg_rating":4.94}
+],
+"jg": []
+}

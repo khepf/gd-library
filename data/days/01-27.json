@@ -1,0 +1,17 @@
+{
+"gd": [
+{"identifier":"gd1967-01-27.sbd.8762.shnf","date":"1967-01-27","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":30586,"avg_rating":3},
+{"identifier":"gd67-01-27.aud.hanno.16744.sbeok.shnf","date":"1967-01-27","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":50318,"avg_rating":3.37},
+{"identifier":"gd1968-01-27.sbd.miller.97344.sbeok.flac16","date":"1968-01-27","venue":"Eagles Auditorium","coverage":"Seattle, WA","downloads":13176,"avg_rating":4.5},
+{"identifier":"gd68-01-27.sbd.jools.14736.sbeok.shnf","date":"1968-01-27","venue":"Eagle's Auditorium","coverage":"Seattle, WA","downloads":8372,"avg_rating":3.29}
+],
+"jg": [
+{"identifier":"jg76-01-27.017120.jgb.sbd.jjoops.sbeok.t-flac16","date":"1976-01-27","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-01-27","downloads":327},
+{"identifier":"jg80-01-27.108049.jgb.pset2.aud.unknown.t-flac16","date":"1980-01-27","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1980-01-27","downloads":119},
+{"identifier":"jg81-01-27.031284.jgb.aud.unknown.t-flac16","date":"1981-01-27","title":"Jerry Garcia live at Old Waldorf, San Francisco, CA on 1981-01-27","downloads":123},
+{"identifier":"jg86-01-27.004386.jgjk.sbd.cole.sbeok.t-flac16","date":"1986-01-27","title":"Jerry Garcia live at The Ritz, New York, NY on 1986-01-27","downloads":193},
+{"identifier":"jg86-01-27.132179.jgjk.aud.unknown.JB-Keo.flac16","date":"1986-01-27","title":"Jerry Garcia live at The Ritz, New York, NY on 1986-01-27","downloads":227},
+{"identifier":"jg89-01-27.016577.jgb.fob-sonyECM77b.cole.sbeok.t-flac16","date":"1989-01-27","title":"Jerry Garcia live at Orpheum Theatre, San Francisco, CA on 1989-01-27","downloads":212},
+{"identifier":"jg89-01-27.084866.jgb.sbd.moses.sbeok.t-flac16","date":"1989-01-27","title":"Jerry Garcia live at Orpheum Theatre, San Francisco, CA on 1989-01-27","downloads":172}
+]
+}

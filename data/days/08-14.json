@@ -1,0 +1,36 @@
+{
+"gd": [
+{"identifier":"gd1971-08-14.sbd.130871.MrBill.flac16","date":"1971-08-14","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":25047,"avg_rating":4.67},
+{"identifier":"gd1971-08-14.sbd.trip.1451.sbeok.shnf","date":"1971-08-14","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":9803,"avg_rating":4},
+{"identifier":"gd71-08-14.sbd.ladner.21268.sbeok.shnf","date":"1971-08-14","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":123047,"avg_rating":4.75},
+{"identifier":"gd1979-08-14.152251.senn.blend.eaton.miller.clugston.flac1648","date":"1979-08-14","venue":"McNichols Sports Arena","coverage":"Denver, CO","downloads":2241},
+{"identifier":"gd1979-08-14.152252.senn.blend.eaton.miller.clugston.flac2496","date":"1979-08-14","venue":"McNichols Sports Arena","coverage":"Denver, CO","downloads":2798},
+{"identifier":"gd1979-08-14.178978.sony.ecm270.severson.miller.clugston.flac1648","date":"1979-08-14","venue":"McNichols Sports Arena","coverage":"Denver, CO","downloads":156},
+{"identifier":"gd1979-08-14.178979.sony.ecm270.severson.miller.clugston.flac2496","date":"1979-08-14","venue":"McNichols Sports Arena","coverage":"Denver, CO","downloads":197},
+{"identifier":"gd1979-08-14.s2.sbd.walker.scotton.miller.119949.flac16","date":"1979-08-14","venue":"McNichols Sports Arena","coverage":"Denver, CO","downloads":5811},
+{"identifier":"gd1979-08-14.sbd.walker-scotton-miller.32500.flac16","date":"1979-08-14","venue":"McNichols Arena","coverage":"Denver, CO","downloads":19041,"avg_rating":4.67},
+{"identifier":"gd1979-08-14.senn.eaton.miller.93047.sbeok.flac16","date":"1979-08-14","venue":"McNichols Arena","coverage":"Denver, CO","downloads":18846,"avg_rating":4.2},
+{"identifier":"gd79-08-14.aud.munder.9563.sbeok.shnf","date":"1979-08-14","venue":"McNichols Sports Arena","coverage":"Denver, CO","downloads":33760,"avg_rating":4.67},
+{"identifier":"gd1981-08-14.134817.set2.aud.schley.flac1644","date":"1981-08-14","venue":"Seattle Center Coliseum","coverage":"Seattle, WA","downloads":3225,"avg_rating":4},
+{"identifier":"gd1981-08-14.152262.fob.nak700.blend.severson.miller.clugston.flac1648","date":"1981-08-14","venue":"Seattle Center Coliseum","coverage":"Seattle, WA","downloads":2196},
+{"identifier":"gd1981-08-14.152263.fob.nak700.blend.severson.miller.clugston.flac2496","date":"1981-08-14","venue":"Seattle Center Coliseum","coverage":"Seattle, WA","downloads":5086,"avg_rating":4.5},
+{"identifier":"gd1981-08-14.aud.severson.91768.flac1644","date":"1981-08-14","venue":"Seattle Center Coliseum","coverage":"Seattle, WA","downloads":15789,"avg_rating":3.67},
+{"identifier":"gd81-08-14.nak700.gardner.8213.sbeok.shnf","date":"1981-08-14","venue":"Seattle Center Coliseum","coverage":"Seattle, WA","downloads":30584,"avg_rating":4.33},
+{"identifier":"gd1991-08-14.113427.NeumannKMF4.daweez.d5scott.flac16","date":"1991-08-14","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":2493,"avg_rating":3},
+{"identifier":"gd1991-08-14.119121.akg451.darby.flac24","date":"1991-08-14","venue":"Cal Expo Amphitheatre","coverage":"Sacramento, CA","downloads":1660},
+{"identifier":"gd1991-08-14.119122.akg451.darby.flac16","date":"1991-08-14","venue":"Cal Expo Amphitheatre","coverage":"Sacramento, CA","downloads":1916},
+{"identifier":"gd1991-08-14.137920.sbd.flac16","date":"1991-08-14","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":2625,"avg_rating":3},
+{"identifier":"gd1991-08-14.143089.FOB.s2.Schoeps.unknown.Dalton.Miller.Noel.t-flac1644","date":"1991-08-14","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":1466},
+{"identifier":"gd1991-08-14.148407.fob.BK4011.ebel.flac16","date":"1991-08-14","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":1346},
+{"identifier":"gd1991-08-14.150320.sbd.miller.flac2496","date":"1991-08-14","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":3508,"avg_rating":5},
+{"identifier":"gd1991-08-14.150332.sbd.cm.miller.flac16","date":"1991-08-14","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":2827},
+{"identifier":"gd1991-08-14.sbd.hinko.30073.sbeok.flacf","date":"1991-08-14","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":22508,"avg_rating":3.86},
+{"identifier":"gd91-08-14.sbd.oconnor.9798.sbeok.shnf","date":"1991-08-14","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":5859,"avg_rating":2.91}
+],
+"jg": [
+{"identifier":"jg71-08-14.096440.nrps.sbd.berger.sbeok.t-flac16","date":"1971-08-14","title":"Jerry Garcia Live at Berkeley Community Theater on 1971-08-14","downloads":226},
+{"identifier":"jg93-08-14.012632.jgb.nak700.gindoff.ladner.sbeok.t-flac16","date":"1993-08-14","title":"Jerry Garcia live at Shoreline Amphitheatre, Mountain View, CA on 1993-08-14","downloads":418},
+{"identifier":"jg94-08-14.004306.jgb.sbd.unknown.sbeok.t-flac16","date":"1994-08-14","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-08-14","downloads":143},
+{"identifier":"jg94-08-14.012022.jgb.sbd.mercatoris.sbeok.t-flac16","date":"1994-08-14","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-08-14","downloads":145}
+]
+}

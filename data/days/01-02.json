@@ -1,0 +1,15 @@
+{
+"gd": [
+{"identifier":"gd1970-01-02.137375.sbd.wise.sirmick.sbeok.flac16","date":"1970-01-02","venue":"Fillmore East (show b- Late?)","coverage":"New York, NY","downloads":27489,"avg_rating":4.29},
+{"identifier":"gd70-01-02.early-late.sbd.cotsman.18120.sbeok.shnf","date":"1970-01-02","venue":"Fillmore East (Early and Late Shows)","coverage":"New York City, NY","downloads":146916,"avg_rating":4.5},
+{"identifier":"gd70-01-02.late.sbd.hanno.12624.sbefail.shnf","date":"1970-01-02","venue":"Fillmore East (Late Show)","coverage":"New York City, NY","downloads":19555,"avg_rating":4},
+{"identifier":"gd70-01-02.partial-early.sbd.86.sbefail.shnf","date":"1970-01-02","venue":"Fillmore East (Late Show)","coverage":"New York City, NY","downloads":25656,"avg_rating":4.71},
+{"identifier":"gd1972-01-02.161838.sbd.anon.gems.flac16","date":"1972-01-02","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":10814,"avg_rating":4.5},
+{"identifier":"gd72-01-02.sbd.eD.8709.sbeok.shnf","date":"1972-01-02","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":178752,"avg_rating":4.65},
+{"identifier":"gd1978-01-02.151653.shakedown-demo.bershaw.flac16","date":"1978-01-02","venue":"unknown","coverage":"unknown","downloads":913}
+],
+"jg": [
+{"identifier":"jg71-01-02.081260.perro.sbd.barncard.sbeok.t-flac16","date":"1971-01-02","title":"Jerry Garcia live at Wally Heider's, San Francisco, CA on 1971-01-02","downloads":456},
+{"identifier":"jg71-01-02.117066.perro.barncard-jcannon.t-flac16","date":"1971-01-02","title":"Jerry Garcia live at Wally Heider's, San Francisco, CA on 1971-01-02","downloads":1001}
+]
+}

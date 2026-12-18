@@ -1,0 +1,31 @@
+{
+"gd": [
+{"identifier":"gd1970-01-10.127227.sbd.miller.flac24","date":"1970-01-10","venue":"Golden Hall","coverage":"San Diego, CA","downloads":6965,"avg_rating":4.33},
+{"identifier":"gd1970-01-10.127228.sbd.miller.flac16","date":"1970-01-10","venue":"Golden Hall","coverage":"San Diego, CA","downloads":7597,"avg_rating":4},
+{"identifier":"gd1970-01-10.sbd.hollister.17345.shnf","date":"1970-01-10","venue":"Golden Hall - San Diego Community Concourse","coverage":"San Diego, CA","downloads":4965,"avg_rating":4},
+{"identifier":"gd1970-01-10.sbd.miller.89281.sbeok.flac16","date":"1970-01-10","venue":"Golden Hall - San Diego Community Concourse","coverage":"San Diego, CA","downloads":7784,"avg_rating":4.33},
+{"identifier":"gd1970-01-10.sbd.miller.pitch-corrected.89862.sbeok.flac16","date":"1970-01-10","venue":"Golden Hall - San Diego Community Concourse","coverage":"San Diego, CA","downloads":14070,"avg_rating":5},
+{"identifier":"gd1970-01-10.sbd.sirmick.89175.sbeok.flac16","date":"1970-01-10","venue":"Community Concourse","coverage":"San Diego, CA","downloads":11847,"avg_rating":4.67},
+{"identifier":"gd1970-01-10.sbd.sirmick.89614.flac24","date":"1970-01-10","venue":"Community Concourse","coverage":"San Diego, CA","downloads":3816,"avg_rating":4},
+{"identifier":"gd70-01-10.sbd.clugston.6663.sbeok.shnf","date":"1970-01-10","venue":"Golden Hall","coverage":"San Diego, CA","downloads":39144,"avg_rating":4.55},
+{"identifier":"gd1978-01-10.133618.sbd.miller.flac16","date":"1978-01-10","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":11759},
+{"identifier":"gd1978-01-10.133619.sbd.miller.flac24","date":"1978-01-10","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":16272},
+{"identifier":"gd1978-01-10.aud.Rhinotrocity7.motb-0026.95068.flac16","date":"1978-01-10","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":9451,"avg_rating":4.43},
+{"identifier":"gd1978-01-10.aud.Rhinotrocity7.motb-0026.95069.flac24","date":"1978-01-10","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":13582,"avg_rating":5},
+{"identifier":"gd1978-01-10.mtx.Rhinotrocity7.motb.95134.flac16","date":"1978-01-10","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":45345,"avg_rating":4.78},
+{"identifier":"gd78-01-10.sbd.cotsman.14523.sbeok.shnf","date":"1978-01-10","venue":"Shrine Auditorium","coverage":"Los Angeles, CA","downloads":32773,"avg_rating":3.8},
+{"identifier":"gd1979-01-10.125490.aud.cooper.berger.flac16","date":"1979-01-10","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":4311},
+{"identifier":"gd1979-01-10.125491.aud.cooper.berger.flac24","date":"1979-01-10","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":5273},
+{"identifier":"gd1979-01-10.132236.aud.fob.nak.cm-300.gatto-wise.flac16","date":"1979-01-10","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":12884,"avg_rating":4.67},
+{"identifier":"gd1979-01-10.157156.fob.3MicMix.wagner.miller.flac2496","date":"1979-01-10","venue":"Nassau Veterans Memorial Coliseum","coverage":"Uniondale, NY","downloads":5325},
+{"identifier":"gd1979-01-10.157175.fob.3MicMix.wagner.miller.t.flac1644","date":"1979-01-10","venue":"Nassau Veterans Memorial Coliseum","coverage":"Uniondale, NY","downloads":2254},
+{"identifier":"gd1979-01-10.sony-senn.wagner.miller.113114.flac16","date":"1979-01-10","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":39787,"avg_rating":5},
+{"identifier":"gd1979-01-10.sony-senn.wagner.minches.35023.shnf","date":"1979-01-10","venue":"Nassau Veterans Memorial Coliseum","coverage":"Uniondale, NY","downloads":8888},
+{"identifier":"gd1979-01-10.sony.senn.wagner.miller.113446.flac24","date":"1979-01-10","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":28037,"avg_rating":4.67},
+{"identifier":"gd1979-01-10.sonyecm-wagner.minches.77328.flac16","date":"1979-01-10","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":12410,"avg_rating":3.8},
+{"identifier":"gd79-01-10.gatto.kempka.307.sbeok.shnf","date":"1979-01-10","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":95969,"avg_rating":4.56}
+],
+"jg": [
+{"identifier":"jg76-01-10.008077.jgjb.aud.cook.sbeok.t-flac16","date":"1976-01-10","title":"Jerry Garcia live at Sophie's, Palo Alto, CA on 1976-01-10","downloads":277}
+]
+}

@@ -1,0 +1,25 @@
+{
+"gd": [
+{"identifier":"gd1969-05-31.167820.sbd.anon.gems.flac16","date":"1969-05-31","venue":"McArthur Court, University of Oregon","coverage":"Eugene, OR","downloads":2746,"avg_rating":4.67},
+{"identifier":"gd69-05-31.sbd.oleynick.76.sbeok.shnf","date":"1969-05-31","venue":"McArthur Court, University of Oregon","coverage":"Eugene, OR","downloads":85314,"avg_rating":4.77},
+{"identifier":"gd1980-05-31.set2.sbd.miller.91763.sbeok.flac16","date":"1980-05-31","venue":"Metropolitan Sports Center","coverage":"Bloomington, MN","downloads":40207,"avg_rating":4.57},
+{"identifier":"gd80-05-31.aud.munder.11927.sbeok.shnf","date":"1980-05-31","venue":"Metropolitan Sports Center","coverage":"Bloomington, MN","downloads":22104,"avg_rating":4.5},
+{"identifier":"gd1992-05-31.116420.josephsonc-640.chuckm.flac16","date":"1992-05-31","venue":"Sam Boyd Silver Bowl","coverage":"Las Vegas, NV","downloads":6011,"avg_rating":4},
+{"identifier":"gd1992-05-31.118794.NeumannKMF4.daweez.d5scott.flac16","date":"1992-05-31","venue":"Sam Boyd Silver Bowl","coverage":"Las Vegas, NV","downloads":3244},
+{"identifier":"gd1992-05-31.150039.sbd.miller.flac2496","date":"1992-05-31","venue":"Sam Boyd Silver Bowl, U.N.L.V","coverage":"Las Vegas, NV","downloads":2547},
+{"identifier":"gd1992-05-31.150298.sbd.cm.miller.flac16","date":"1992-05-31","venue":"Sam Boyd Silver Bowl, U.N.L.V.","coverage":"Las Vegas, NV","downloads":4660,"avg_rating":5},
+{"identifier":"gd1992-05-31.151086.aud.lohr-vernon.flac1648","date":"1992-05-31","venue":"Sam Boyd Silver Bowl, U.N.L.V","coverage":"Las Vegas, NV","downloads":797},
+{"identifier":"gd1992-05-31.151087.aud.lohr.vernon.flac2496","date":"1992-05-31","venue":"Sam Boyd Silver Bowl, U.N.L.V.","coverage":"Las Vegas, NV","downloads":961},
+{"identifier":"gd1992-05-31.sbd.miller.87281.sbeok.flac16","date":"1992-05-31","venue":"Sam Boyd Silver Bowl","coverage":"Las Vegas, NV","downloads":15991,"avg_rating":4.14},
+{"identifier":"gd1992-05-31.sbd.miller.92388.sbeok.flac16","date":"1992-05-31","venue":"Sam Boyd Silver Bowl","coverage":"Las Vegas, NV","downloads":7483,"avg_rating":3.5},
+{"identifier":"gd1992-05-31.sbd.paino.tetzeli.fix-544.34692.reflac.flac16","date":"1992-05-31","venue":"Sam Boyd Silver Bowl","coverage":"Las Vegas, NV","downloads":13681,"avg_rating":5},
+{"identifier":"gd92-05-31.sbd.paino.544.sbefail.shnf","date":"1992-05-31","venue":"Sam Boyd Silver Bowl, U.N.L.V.","coverage":"Las Vegas, NV","downloads":99938,"avg_rating":4.32}
+],
+"jg": [
+{"identifier":"jg82-05-31.jgb.aud.GEMS.95427.flac16","date":"1982-05-31","title":"Jerry Garcia live at River Theatre, Guerneville, CA on 1982-05-31","downloads":169},
+{"identifier":"jg83-05-31.015617.jgb.fob-nak700.cohen.minches.sbeok.t-flac16","date":"1983-05-31","title":"Jerry Garcia live at Roseland Ballroom, New York, NY on 1983-05-31","downloads":384},
+{"identifier":"jg83-05-31.076578.jgb.senn421.vita.minches.sbeok.t-flac16","date":"1983-05-31","title":"Jerry Garcia live at Roseland Ballroom, New York, NY on 1983-05-31","downloads":295},
+{"identifier":"jg85-05-31.032007.jgjk.early.sony939.pinedo.mandel.sbeok.t-flac16","date":"1985-05-31","title":"Jerry Garcia live at Beverly Theatre, Beverly Hills, CA on 1985-05-31","downloads":159},
+{"identifier":"jg86-05-31.004383.jgb.fob-nak300.cole.tobin.sbeok.t-flac16","date":"1986-05-31","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1986-05-31","downloads":163}
+]
+}

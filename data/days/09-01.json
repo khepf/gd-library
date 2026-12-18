@@ -1,0 +1,25 @@
+{
+"gd": [
+{"identifier":"gd1969-09-01.157433.sbd.grner1.goody.1644","date":"1969-09-01","venue":"Baton Rouge International Speedway","coverage":"Prairieville, LA","downloads":1981,"avg_rating":1},
+{"identifier":"gd1969-09-01.171656.BatonRougeLA.sbd.anon.gems.flac1644","date":"1969-09-01","venue":"Baton Rouge International Speedway","coverage":"Prairieville, LA","downloads":1902,"avg_rating":4.75},
+{"identifier":"gd1969-09-01.sbd.kaplan.5216.shnf","date":"1969-09-01","venue":"Baton Rouge International Speedway","coverage":"Baton Rouge, LA","downloads":11826,"avg_rating":4.5},
+{"identifier":"gd1969-09-01.sbd.unknown.5042.shnf","date":"1969-09-01","venue":"Baton Rouge International Speedway","coverage":"Baton Rouge, LA","downloads":4880},
+{"identifier":"gd69-09-01.sbd.vernon.19963.sbeok.shnf","date":"1969-09-01","venue":"Baton Rouge Int. Speedway","coverage":"Prairieville, LA","downloads":41208,"avg_rating":4.54},
+{"identifier":"gd1975-09-01.140813.studio.bershaw.flac1644","date":"1975-09-01","venue":"Club Front Studio","coverage":"San Rafael, CA","downloads":5339,"avg_rating":4},
+{"identifier":"gd1979-09-01.139488.fob-nak700.wagner.miller.sirmick.flac24","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":5055},
+{"identifier":"gd1979-09-01.145174.fob.nak700.wagner.miller.sirmick.flac1644","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":2989,"avg_rating":5},
+{"identifier":"gd1979-09-01.akg.stankiewicz.125463.flac2496","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":11482,"avg_rating":5},
+{"identifier":"gd1979-09-01.akg.stankiewicz.125464.flac1644","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":3615,"avg_rating":5},
+{"identifier":"gd1979-09-01.nak700.wagner.miller.119964.flac24","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":4425},
+{"identifier":"gd1979-09-01.nak700.wagner.miller.119965.flac16","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":7764,"avg_rating":4},
+{"identifier":"gd1979-09-01.sbd.123742.miller.flac16","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":33992,"avg_rating":4.38},
+{"identifier":"gd79-09-01.aud.10363.sbeok.shnf","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":42292,"avg_rating":4.39},
+{"identifier":"gd79-09-01.sbd.dodd.18898.sbeok.shnf","date":"1979-09-01","venue":"Holleder Memorial Stadium","coverage":"Rochester, NY","downloads":59218,"avg_rating":4.17}
+],
+"jg": [
+{"identifier":"jg72-09-01.097294.jgms.sbd.smith.t-flac16","date":"1972-09-01","title":"Jerry Garcia live at Unknown Venue on 1972-09-01","downloads":132},
+{"identifier":"jg89-09-01.015062.jgb.fob-schoeps.unknown.ladner.sbeok.t-flac16","date":"1989-09-01","title":"Jerry Garcia live at Merriweather Post Pavilion, Columbia, MD on 1989-09-01","downloads":297},
+{"identifier":"jg90-09-01.22085.jgb.fob-reutelhuber.miller.sbeok.shnf","date":"1990-09-01","title":"Jerry Garcia live at Shoreline Amphitheatre, Mountain View, CA on 1990-09-01","downloads":611},
+{"identifier":"jg94-09-01.012024.jgb.fob-neumannKM140.unknown.ladner.sbeok.t-flac16","date":"1994-09-01","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1994-09-01","downloads":197}
+]
+}

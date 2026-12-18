@@ -1,0 +1,23 @@
+{
+"gd": [
+{"identifier":"gd1972-08-24.156469.sbd.anon.gems.flac16","date":"1972-08-24","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":6740,"avg_rating":4},
+{"identifier":"gd1972-08-24.sbd.unknown.151.shnf","date":"1972-08-24","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":11908,"avg_rating":3.5},
+{"identifier":"gd72-08-24.sbd.miller.18093.sbeok.shnf","date":"1972-08-24","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":110560,"avg_rating":4.69},
+{"identifier":"gd1980-08-24.128391.naks.mason.flac16","date":"1980-08-24","venue":"Grand Center","coverage":"Grand Rapids, MI","downloads":15358,"avg_rating":4.5},
+{"identifier":"gd80-08-24.naks-eaton.jim.10531.sbeok.shnf","date":"1980-08-24","venue":"Grand Center","coverage":"Grand Rapids, MI","downloads":43019,"avg_rating":4.47},
+{"identifier":"gd1985-08-24.178708.nak700.bradt.miller.clugston.flac1648","date":"1985-08-24","venue":"Boreal Ridge Ski Resort","coverage":"Donner's Summit, CA","downloads":395},
+{"identifier":"gd1985-08-24.178709.nak700.bradt.miller.clugston.flac2496","date":"1985-08-24","venue":"Boreal Ridge Ski Resort","coverage":"Donner's Summit, CA","downloads":442},
+{"identifier":"gd1985-08-24.akg.connor.77079.sbeok.flac16","date":"1985-08-24","venue":"Boreal Ridge Ski Resort","coverage":"Donner's Summit, CA","downloads":10951,"avg_rating":3.1},
+{"identifier":"gd1985-08-24.nak100.holtz.jaz.99010.flac16","date":"1985-08-24","venue":"Boreal Ridge Ski Resort","coverage":"Donner's Summit, CA","downloads":4302,"avg_rating":4},
+{"identifier":"gd1985-08-24.sbd.walker-scotton.miller.106195.flac16","date":"1985-08-24","venue":"Boreal Ridge Ski Resort","coverage":"Donner's Summit, CA","downloads":18715,"avg_rating":3.57},
+{"identifier":"gd1985-08-24.sbd.walker-scotton.miller.106196.flac24","date":"1985-08-24","venue":"Boreal Ridge Ski Resort","coverage":"Donner's Summit, CA","downloads":15683,"avg_rating":4.25},
+{"identifier":"gd85-08-24.sbd.vernon.13991.sbeok.shnf","date":"1985-08-24","venue":"Boreal Ridge Ski Resort","coverage":"Donner's Summit, CA","downloads":37785,"avg_rating":2.42}
+],
+"jg": [
+{"identifier":"jg74-08-24.010612.jgms.sbd.jjoops.sbeok.t-flac16","date":"1974-08-24","title":"Jerry Garcia live at Great American Music Hall, San Francisco, CA on 1974-08-24","downloads":240},
+{"identifier":"jg84-08-24.124940.jgb.set1.aud.unknown.jjoops.t-flac16","date":"1984-08-24","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1984-08-24","downloads":56},
+{"identifier":"jg91-08-24.004371.jgb.sbd.unknown.sbeok.t-flac16","date":"1991-08-24","title":"Jerry Garcia live at Goldcoast Concert Bowl, Olympic Valley, CA on 1991-08-24","downloads":155},
+{"identifier":"jg91-08-24.026497.jgb.mtx.reutelhuber.sbeok.t-flac16","date":"1991-08-24","title":"Jerry Garcia live at Goldcoast Concert Bowl, Olympic Valley, CA on 1991-08-24","downloads":208},
+{"identifier":"jg91-08-24.jgb.35269.sbd.unknown.sbeok.shnf","date":"1991-08-24","title":"Jerry Garcia live at Goldcoast Concert Bowl, Olympic Valley, CA on 1991-08-24","downloads":335}
+]
+}

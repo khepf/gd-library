@@ -33,6 +33,13 @@ python -m http.server 8000     # then open http://localhost:8000
   - Jerry Garcia: `creator:"Jerry Garcia" AND collection:taperssection AND year:YYYY`. These items have no venue field, so the venue is read from the title. The project label is guessed from the recording's identifier.
   - Recordings are grouped by date into shows, and results are cached in `localStorage` for 24 hours.
   - On this day: one search per band that asks for that month and day in each year it was active (`date:[1977-12-12 TO 1977-12-12] OR …`). February 29 asks only for leap years. Cached the same way, per day.
+  - These searches are only a fallback. The app reads a static snapshot of them first (see below).
+- Snapshot (`data/`): `scripts/snapshot.mjs` runs the year searches above and saves the results, so the wall, year boxes, On This Day and Random need no archive.org searches.
+  - `data/index.json` holds every year's show count, which labels the wall, and a `version` (a hash of the data).
+  - `data/<band>/<year>.json` holds a year's search results, and `data/days/<MM-DD>.json` holds each band's results for that day in every year. The app groups them into shows just as it does live results.
+  - `index.json` is revalidated on each visit. The other files are fetched with `?v=<version>`, so a browser never mixes old and new data.
+  - If the snapshot can't be loaded (when `index.html` is opened from disk, for example), the app asks archive.org as before.
+  - The GitHub Action `.github/workflows/snapshot.yml` rebuilds it every Monday and commits any changes, and Netlify deploys that commit. Run it from the Actions tab to refresh it sooner, or run `node scripts/snapshot.mjs` locally (Node 18+).
 - Track list: `https://archive.org/metadata/<identifier>`. The app uses the VBR MP3 files, sorted by track number.
 - Audio: streamed from `https://archive.org/download/<identifier>/<file>`.
 - Gapless playback (`gapless.js`): songs run straight into each other with no pause, so segues like Scarlet > Fire play as on the tape. The whole show is fed into one `<audio>` element through Media Source Extensions: each MP3 is fetched in byte ranges about a minute ahead of the playhead, cut on frame boundaries and appended back to back. The encoder's silent padding at the start and end of each file (from its LAME header) is trimmed off, so songs join sample for sample. On iOS, in browsers without MP3 support in Media Source Extensions, and for recordings that only have Ogg files, the player falls back to playing one file at a time, with a short pause between songs.

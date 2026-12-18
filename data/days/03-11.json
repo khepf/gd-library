@@ -1,0 +1,32 @@
+{
+"gd": [
+{"identifier":"gd1992-03-11.127219.sony.aud.flac24","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":2343},
+{"identifier":"gd1992-03-11.127220.sony.aud.flac16","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":1803},
+{"identifier":"gd1992-03-11.135166.bltz.flac2496","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":3193,"avg_rating":4},
+{"identifier":"gd1992-03-11.138278.schoeps-cmc4-mk21.gastwirt.miller.sirmick.sbeok.flac16","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":1824},
+{"identifier":"gd1992-03-11.138279.mtx.sirmick.sbeok.flac16","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":4006,"avg_rating":4},
+{"identifier":"gd1992-03-11.141616.sbd.miller.flac2496","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":3887,"avg_rating":5},
+{"identifier":"gd1992-03-11.141717.sbd.cm.miller.flac1644","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":3936,"avg_rating":3},
+{"identifier":"gd1992-03-11.148349.fob.BK4011.ebel.flac16","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":1273},
+{"identifier":"gd1992-03-11.155829.Set1.FOBSchoepsMasterDAT.BrotmanMetchickAnonNoel.t-flac1648","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":705},
+{"identifier":"gd1992-03-11.180128.sbd.remaster.miller.flac2496","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY"},
+{"identifier":"gd1992-03-11.180129.sbd.remaster.miller.flac1648","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY"},
+{"identifier":"gd1992-03-11.Nak300-baker.keo.109265.flac1644","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":4874,"avg_rating":4},
+{"identifier":"gd1992-03-11.Nak300-baker.keo.109266.flac2496","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":2436},
+{"identifier":"gd92-03-11.sbd.gardner.9398.sbeok.shnf","date":"1992-03-11","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":20033,"avg_rating":3.44},
+{"identifier":"gd1993-03-11.AKG451.Darby.119636.Flac2448","date":"1993-03-11","venue":"Rosemont Horizon","coverage":"Rosemont, IL","downloads":2983},
+{"identifier":"gd1993-03-11.AKG451.Darby.119637.Flac1644","date":"1993-03-11","venue":"Rosemont Horizon","coverage":"Rosemont, IL","downloads":2897},
+{"identifier":"gd1993-03-11.mtx.seamons.120865.flac16","date":"1993-03-11","venue":"Rosemont Horizon","coverage":"Rosemont, IL","downloads":19037,"avg_rating":4.5},
+{"identifier":"gd1993-03-11.sbd.miller.120726.flac16","date":"1993-03-11","venue":"Rosemont Horizon","coverage":"Rosemont, IL","downloads":28487,"avg_rating":4},
+{"identifier":"gd1993-03-11.sennME80.wklitz.96384.flac16","date":"1993-03-11","venue":"Rosemont Horizon Arena","coverage":"Rosemont, IL","downloads":8860,"avg_rating":5},
+{"identifier":"gd93-03-11.aud.gardner.10538.sbeok.shnf","date":"1993-03-11","venue":"Rosemont Horizon","coverage":"Rosemont, IL","downloads":31541,"avg_rating":5},
+{"identifier":"gd93-03-11.sbd.wharfrat.10383.sbeok.shnf","date":"1993-03-11","venue":"Rosemont Horizon","coverage":"Rosemont, IL","downloads":33503,"avg_rating":3.62}
+],
+"jg": [
+{"identifier":"jg78-03-11.014931.jgb.sonyECM99.dalti.ladner.sbeok.t-flac16","date":"1978-03-11","title":"Jerry Garcia live at Leroy Concert Theatre, Pawtucket, RI on 1978-03-11","downloads":229},
+{"identifier":"jg78-03-11.097682.jgb.akg.friend.andrewf.t-flac16","date":"1978-03-11","title":"Jerry Garcia live at Leroy Concert Theatre, Pawtucket, RI on 1978-03-11","downloads":132},
+{"identifier":"jg78-03-11.135199.jgb.setII.msc.flac16","date":"1978-03-11","title":"Jerry Garcia live at Leroy Concert Theatre, Pawtucket, RI on 1978-03-11","downloads":136},
+{"identifier":"jg78-03-11.jgb.unknown.goodbear.76444.sbeok.flac16","date":"1978-03-11","title":"Jerry Garcia live at Leroy Concert Theatre, Pawtucket, RI on 1978-03-11","downloads":244},
+{"identifier":"jg83-03-11.020710.jgb.psbd.ladner.sbeok.t-flac16","date":"1983-03-11","title":"Jerry Garcia live at Arlington Theatre, Santa Barbara, CA on 1983-03-11","downloads":187}
+]
+}

@@ -1,0 +1,30 @@
+{
+"gd": [
+{"identifier":"gd1973-02-09.134398.sbd.menke-lee-smith.flac16","date":"1973-02-09","venue":"Roscoe Maples Pavilion, Stanford","coverage":"Palo Alto, CA","downloads":12071,"avg_rating":4},
+{"identifier":"gd1973-02-09.134399.sbd.menke-lee-smith.flac24","date":"1973-02-09","venue":"Roscoe Maples Pavilion, Stanford","coverage":"Palo Alto, CA","downloads":10547,"avg_rating":4},
+{"identifier":"gd1973-02-09.141001.sbd.14939-spdcor.flac1644","date":"1973-02-09","venue":"Roscoe Maples Pavilion, Stanford","coverage":"Palo Alto, CA","downloads":13980,"avg_rating":4},
+{"identifier":"gd1973-02-09.150166.sbd.miller.flac1644","date":"1973-02-09","venue":"Roscoe Maples Pavilion","coverage":"Palo Alto, CA","downloads":37586,"avg_rating":4.33},
+{"identifier":"gd1973-02-09.sbd.ashley.12571.shnf","date":"1973-02-09","venue":"Roscoe Maples Pavilion - Stanford University","coverage":"Palo Alto, CA","downloads":83177,"avg_rating":4.78},
+{"identifier":"gd1973-02-09.sbd.finney.10361.shnf","date":"1973-02-09","venue":"Roscoe Maples Pavilion - Stanford University","coverage":"Palo Alto, CA","downloads":21152,"avg_rating":4.2},
+{"identifier":"gd73-02-09.sbd.allred.9888.sbeok.shnf","date":"1973-02-09","venue":"Roscoe Maples Pavilion, Stanford U.","coverage":"Palo Alto, CA","downloads":198266,"avg_rating":4.65},
+{"identifier":"gd73-02-09.sbd.bertha-fink.14939.sbeok.shnf","date":"1973-02-09","venue":"Roscoe Maples Pavilion, Stanford U.","coverage":"Palo Alto, CA","downloads":296673,"avg_rating":4.76},
+{"identifier":"gd1979-02-09.144050.aud.unknown.gagne.smith.miller.clugston.flac1648","date":"1979-02-09","venue":"Soldiers & Sailors Memorial Hall","coverage":"Kansas City, KS","downloads":4592,"avg_rating":5},
+{"identifier":"gd1979-02-09.144051.aud.unknown.gagne.smith.miller.clugston.flac2496","date":"1979-02-09","venue":"Soldiers & Sailors Memorial Hall","coverage":"Kansas City, KS","downloads":5968,"avg_rating":4},
+{"identifier":"gd79-02-09.aud-nak.glyde.13848.sbeok.shnf","date":"1979-02-09","venue":"Soldiers' and Sailors' Memorial Hall","coverage":"Kansas City, KS","downloads":37097,"avg_rating":3.5},
+{"identifier":"gd1986-02-09.138522.mtx.tobin.flac16","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2233},
+{"identifier":"gd1986-02-09.138523.dts.tobin.flac16","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":932},
+{"identifier":"gd1986-02-09.138525.5-1.tobin.flac1648","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":3783},
+{"identifier":"gd1986-02-09.140206.fob.schoeps.cmc4.mk41.oade.wise.miller.clugston.flac1644","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2360,"avg_rating":5},
+{"identifier":"gd1986-02-09.sbd.walker-scotton.miller.106119.flac16","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":12897,"avg_rating":4},
+{"identifier":"gd1986-02-09.schoeps.oade.gems.74135.flac16","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":5426,"avg_rating":3.5},
+{"identifier":"gd1986-02-09.Set2.Senn421.Darby.119375.Flac2448","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2369},
+{"identifier":"gd1986-02-09.Set2.Senn421.Darby.119376.Flac1644","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":1796},
+{"identifier":"gd86-02-09.sbd.clugston.7543.sbeok.shnf","date":"1986-02-09","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":24886,"avg_rating":4.14}
+],
+"jg": [
+{"identifier":"jg74-02-09.126304.jgms.sbd.boswell-smith.flac16","date":"1974-02-09","title":"Jerry Garcia live at Rheem Theater, Moraga, CA on 1974-02-09","downloads":205},
+{"identifier":"jg81-02-09.098866.jgb.nak-akg.friend.t-flac16","date":"1981-02-09","title":"Jerry Garcia live at Palace Theater (Ocean State Performing Arts Center), Providence, RI on 1981-02-09","downloads":142},
+{"identifier":"jg81-02-09.102008.jgb.nak300.morris.t-flac16","date":"1981-02-09","title":"Jerry Garcia live at Palace Theater (Ocean State Performing Arts Center), Providence, RI on 1981-02-09","downloads":139},
+{"identifier":"jg81-02-09.123532.jgb.akgd330.streeter.t-flac16","date":"1981-02-09","title":"Jerry Garcia live at Palace Theater (Ocean State Performing Arts Center), Providence, RI on 1981-02-09","downloads":91}
+]
+}

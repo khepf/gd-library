@@ -1,0 +1,23 @@
+{
+"gd": [
+{"identifier":"gd1970-01-31.sbd.cotsman.fixed.24028.sbeok.shnf","date":"1970-01-31","venue":"The Warehouse","coverage":"New Orleans, LA","downloads":50919,"avg_rating":4.83},
+{"identifier":"gd70-01-31.sbd.cotsman.7045.sbefail.shnf","date":"1970-01-31","venue":"The Warehouse","coverage":"New Orleans, LA","downloads":69172,"avg_rating":4.35},
+{"identifier":"gd1978-01-31.123059.sbd.miller.flac16","date":"1978-01-31","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":45068,"avg_rating":4.89},
+{"identifier":"gd1978-01-31.158700.sony.ecm99.mckenzie.miller.clugston.flac16","date":"1978-01-31","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":1634,"avg_rating":4},
+{"identifier":"gd1978-01-31.164231.sony.ecm99.mckenzie.miller.clugston.fixed.flac16","date":"1978-01-31","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":1397},
+{"identifier":"gd1978-01-31.mtx.sirmick.101556.sbeok.flac16","date":"1978-01-31","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":7240,"avg_rating":3.67},
+{"identifier":"gd1978-01-31.sbd.miller.32256.sbeok.flac16","date":"1978-01-31","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":40346,"avg_rating":4.47},
+{"identifier":"gd1978-01-31.sbd.unknown.1807.sbeok.shnf","date":"1978-01-31","venue":"Uptown Theatre","coverage":"Chicago, IL","downloads":5413,"avg_rating":3},
+{"identifier":"gd78-01-31.aud.cotsman.17807.sbeok.shnf","date":"1978-01-31","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":12327,"avg_rating":4.4},
+{"identifier":"gd78-01-31.sbd-aud.cotsman.17074.sbeok.shnf","date":"1978-01-31","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":17162,"avg_rating":4.25},
+{"identifier":"gd83-01-31.sbd.miller.21265.sbeok.shnf","date":"1983-01-31","venue":"Stone House Studio - Rehearsals","coverage":"Novato, CA","downloads":19439,"avg_rating":4}
+],
+"jg": [
+{"identifier":"jg76-01-31.122025.interview.14mins.unk-harrison.t-flac16","date":"1976-01-31","title":"Jerry Garcia live at Ace's (Bob Weir's Studio), Mill Valley, CA on 1976-01-31","downloads":212},
+{"identifier":"jg81-01-31.019831.sbd.ladner.t-flac16","date":"1981-01-31","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1981-01-31","downloads":119},
+{"identifier":"jg81-01-31.031055.jgb.sbd.s2.braveman.t-flac16","date":"1981-01-31","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1981-01-31","downloads":93},
+{"identifier":"jg86-01-31.017901.jgjk.nak300.johnson.minches.sbeok.t-flac16","date":"1986-01-31","title":"Jerry Garcia live at Capitol Theatre, Passaic, NJ on 1986-01-31","downloads":176,"avg_rating":5},
+{"identifier":"jg91-01-31.022159.jgb.schoeps.unknown.powell-ladner.sbeok.t-flac16","date":"1991-01-31","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-01-31","downloads":380},
+{"identifier":"jg91-01-31.112138.jgb.set2.neumannKMF4.daweez.d5scott.sbeok.t-flac16","date":"1991-01-31","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-01-31","downloads":86}
+]
+}

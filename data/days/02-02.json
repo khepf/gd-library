@@ -1,0 +1,35 @@
+{
+"gd": [
+{"identifier":"gd1968-02-02.sbd.jools.20299.sbeok.shnf","date":"1968-02-02","venue":"Crystal Ballroom","coverage":"Portland, OR","downloads":10595,"avg_rating":5},
+{"identifier":"gd1968-02-02.sbd.miller.97345.sbeok.flac16","date":"1968-02-02","venue":"Crystal Ballroom","coverage":"Portland, OR","downloads":28595,"avg_rating":4.58},
+{"identifier":"gd68-02-02.sbd.jools.15801.sbeok.shnf","date":"1968-02-02","venue":"Crystal Ballroom","coverage":"Portland, OR","downloads":85837,"avg_rating":4.89},
+{"identifier":"gd1969-02-02.123283.sbd.miller.flac16","date":"1969-02-02","venue":"Labor Temple","coverage":"Minneapolis, MN","downloads":17447,"avg_rating":4.67},
+{"identifier":"gd69-02-02.sbd.cotsman.9758.sbeok.shnf","date":"1969-02-02","venue":"Labor Temple","coverage":"Minneapolis, MN","downloads":31042,"avg_rating":4.38},
+{"identifier":"gd1970-02-02.121042.sbd.miller.gans.flac24","date":"1970-02-02","venue":"The Fabulous Fox Theatre","coverage":"St. Louis, MO","downloads":20618,"avg_rating":4},
+{"identifier":"gd1970-02-02.partial.sbd.unknown.33334.sbeok.shnf","date":"1970-02-02","venue":"Fox Theatre","coverage":"St. Louis, MO","downloads":8998,"avg_rating":4.5},
+{"identifier":"gd1970-02-02.sbd.miller.gans.121041.flac16","date":"1970-02-02","venue":"The Fabulous Fox Theatre","coverage":"St. Louis, MO","downloads":9186,"avg_rating":4.25},
+{"identifier":"gd70-02-02.psbd.cousinit.18122.sbeok.shnf","date":"1970-02-02","venue":"Fox Theatre","coverage":"St. Louis, MO","downloads":6952,"avg_rating":3.43},
+{"identifier":"gd70-02-02.sbd.cotsman.17809.sbeok.shnf","date":"1970-02-02","venue":"Fox Theatre","coverage":"St. Louis, MO","downloads":29362,"avg_rating":4.64},
+{"identifier":"gd70-02-02.sbd.vernon.10374.sbeok.shnf","date":"1970-02-02","venue":"Fox Theatre","coverage":"St. Louis, MO","downloads":13645,"avg_rating":4.8}
+],
+"jg": [
+{"identifier":"jg74-02-02.116002.nrps.aud.falanga.moore.berger.t-flac16","date":"1974-02-02","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1974-02-02","downloads":261},
+{"identifier":"jg75-02-02.141813.bc.studio.gans.bershaw.t-flac16","date":"1975-02-02","title":"Jerry Garcia live at Wally Heider's, San Francisco, CA on 1975-02-02","downloads":75},
+{"identifier":"jg80-02-02.004432.jgb.aud.metz.sbeok.t-flac16","date":"1980-02-02","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-02","downloads":93},
+{"identifier":"jg80-02-02.016681.jgb.nak700.porray.sbeok.t-flac16","date":"1980-02-02","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-02","downloads":133},
+{"identifier":"jg80-02-02.085532.jgb.set2.partial.sbd.moses.sbeok.t-flac16","date":"1980-02-02","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-02","downloads":158},
+{"identifier":"jg80-02-02.092369.jgb.fob-nak700.porray.t-flac16","date":"1980-02-02","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-02","downloads":159},
+{"identifier":"jg80-02-02.092432.jgb.aud.angus-hart.t-flac16","date":"1980-02-02","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-02","downloads":176},
+{"identifier":"jg80-02-02.jgb.fob.menke.motb.0038.flac16","date":"1980-02-02","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-02","downloads":226},
+{"identifier":"jg82-02-02.110350.jgb.nak300.hoey.t-flac16","date":"1982-02-02","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1982-02-02","downloads":76},
+{"identifier":"jg82-02-02.nak300.hoey.126225.flac24","date":"1982-02-02","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1982-02-02","downloads":139},
+{"identifier":"jg82-02-02s2.110294.jgb.sbd.seaweed.flac16","date":"1982-02-02","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1982-02-02","downloads":75},
+{"identifier":"jg86-02-02.015881.jgjk.aud.unknown.misSHN.sbeok.t-flac16","date":"1986-02-02","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1986-02-02","downloads":140},
+{"identifier":"jg86-02-02.079935.jgjk.senn441.koucky.gmb.sbeok.t-flac16","date":"1986-02-02","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1986-02-02","downloads":184},
+{"identifier":"jg90-02-02.086658.jgb.neumannKM140.darroch-paul.buick.sbeok.t-flac16","date":"1990-02-02","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-02-02","downloads":222},
+{"identifier":"jg91-02-02.007323.jgdg.aud.unknown.sbeok.t-flac16","date":"1991-02-02","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-02-02","downloads":193},
+{"identifier":"jg91-02-02.011168.jgdg.dsbd.unknown.sbeok.t-flac16","date":"1991-02-02","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-02-02","downloads":146},
+{"identifier":"jg91-02-02.030812.jgdg.bk4011.darroch-team.buick.t-flac16","date":"1991-02-02","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-02-02","downloads":157},
+{"identifier":"jg91-02-02.081804.jgdg.rehearsal.dvd-soundtrack.goodbear.t-flac1648","date":"1991-02-02","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-02-02","downloads":798}
+]
+}

@@ -1,0 +1,26 @@
+{
+"gd": [
+{"identifier":"gd1966-01-29.sbd.berger.99527.flac16","date":"1966-01-29","venue":"Sound City Recording Studios","coverage":"San Francisco, CA","downloads":16610,"avg_rating":3.27},
+{"identifier":"gd1966-01-29.sbd.bershaw.5411.shnf","date":"1966-01-29","venue":"363 6th Street","coverage":"San Francisco, CA","downloads":28618,"avg_rating":3.88},
+{"identifier":"gd1987-01-29.140690.ultramatrix.sbd.miller.flac2496","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":18431,"avg_rating":4.5},
+{"identifier":"gd1987-01-29.140788.UltraMatrixSBD.cm.miller.flac1644","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":5239},
+{"identifier":"gd1987-01-29.141938.fob.oade.schoeps.cmc4.mk41.jacobs.miller.clugston.flac1644","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":3702,"avg_rating":5},
+{"identifier":"gd1987-01-29.142028.mtx.tobin.flac1644","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":967},
+{"identifier":"gd1987-01-29.142029.dts.tobin.flac1644","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":509},
+{"identifier":"gd1987-01-29.142030.5-1.tobin.flac1648","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":1363},
+{"identifier":"gd1987-01-29.167913.EC-7.OldNeumanntapr.flac1644","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":989,"avg_rating":4.5},
+{"identifier":"gd1987-01-29.177924.neumann.bradt.miller.clugston.flac1648","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":434},
+{"identifier":"gd1987-01-29.177925.neumann.bradt.miller.clugston.flac2496","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":526},
+{"identifier":"gd1987-01-29.ec7.bowen-foster.116280.flac","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":6050},
+{"identifier":"gd1987-01-29.nak100.koucky.gmb.79467.sbeok.flac16","date":"1987-01-29","venue":"San Francisco Civic Center","coverage":"San Francisco, CA","downloads":8718,"avg_rating":5},
+{"identifier":"gd1987-01-29.sbd.walker-scotton.miller.83284.sbeok.flac16","date":"1987-01-29","venue":"San Francisco Civic Center","coverage":"San Francisco, CA","downloads":24168,"avg_rating":3},
+{"identifier":"gd87-01-29.sbd.bobh.10535.sbeok.shnf","date":"1987-01-29","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":28239,"avg_rating":2.45}
+],
+"jg": [
+{"identifier":"jg77-01-29.097083.fob.menke.motb.0089.flac16","date":"1977-01-29","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1977-01-29","downloads":118},
+{"identifier":"jg81-01-29.017145.jgb.nak700.martin.jjoops.sbeok.t-flac16","date":"1981-01-29","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1981-01-29","downloads":88},
+{"identifier":"jg81-01-29.021137.jgb.aud-sbd.misSHN.t-flac16","date":"1981-01-29","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1981-01-29","downloads":106},
+{"identifier":"jg91-01-29.028844.jgb.aud.unknown-geer.ladner.sbeok.t-flac16","date":"1991-01-29","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1991-01-29","downloads":228},
+{"identifier":"jg93-01-29.021133.jgb.neumannKM54.vasseur.ladner.sbeok.t-flac16","date":"1993-01-29","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1993-01-29","downloads":126}
+]
+}

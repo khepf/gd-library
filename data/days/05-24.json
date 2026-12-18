@@ -1,0 +1,35 @@
+{
+"gd": [
+{"identifier":"gd1969-05-24.sbd.unknown.10737.sbeok.shnf","date":"1969-05-24","venue":"Seminole Indian Village","coverage":"West Hollywood, FL","downloads":7584,"avg_rating":4.25},
+{"identifier":"gd69-05-24.sbd.kpfa.16177.sbeok.shnf","date":"1969-05-24","venue":"Seminole Indian Village","coverage":"Hollywood, FL","downloads":42108,"avg_rating":4.73},
+{"identifier":"gd1970-05-24.135716.sbd.phillips.flac16","date":"1970-05-24","venue":"Newcastle-Under-Lyme","coverage":"Newcastle, England","downloads":10823,"avg_rating":5},
+{"identifier":"gd1970-05-24.135803.sbd.phillips.flac16","date":"1970-05-24","venue":"Newcastle-Under-Lyme","coverage":"Newcastle, England","downloads":5282,"avg_rating":4.5},
+{"identifier":"gd1970-05-24.136424.sdb.unknown.phillips.flac16","date":"1970-05-24","venue":"Newcastle-Under-Lyme","coverage":"Newcastle, England","downloads":5108,"avg_rating":4.5},
+{"identifier":"gd1970-05-24.136669.sbd.sirmick.flac1648","date":"1970-05-24","venue":"Newcastle-Under-Lyme","coverage":"Newcastle, England","downloads":11968,"avg_rating":4.67},
+{"identifier":"gd1970-05-24.aud.6159.bunjes.shnf","date":"1970-05-24","venue":"Unknown Venue","coverage":"Newcastle-Under-Lyme, England","downloads":13118,"avg_rating":4.38},
+{"identifier":"gd70-05-24.sbd.hanno.6481.sbeok.shnf","date":"1970-05-24","venue":"Newcastle-Under-Lyme","coverage":"Newcastle, EN","downloads":47072,"avg_rating":4.2},
+{"identifier":"gd1972-05-24.aud.jones.macdonald.sirmick.24068.sbeok.shnf","date":"1972-05-24","venue":"Strand Lyceum","coverage":"London, England","downloads":14756,"avg_rating":4},
+{"identifier":"gd1972-05-24.pye-jones.harper-sirmick.87027.flac16","date":"1972-05-24","venue":"The Lyceum","coverage":"London, England","downloads":14240,"avg_rating":2.8},
+{"identifier":"gd1972-05-24.sbd-pset2.unknown.91509.flac16","date":"1972-05-24","venue":"Strand Lyceum","coverage":"London, England","downloads":19568,"avg_rating":4.56},
+{"identifier":"gd72-05-24.jones.macdonald.5920.sbeok.shnf","date":"1972-05-24","venue":"The Strand Lyceum","coverage":"London, England","downloads":27513,"avg_rating":2.86},
+{"identifier":"gd1992-05-24.119319.Sennheiser441.d5scott.flac16","date":"1992-05-24","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":3038},
+{"identifier":"gd1992-05-24.142238.akg460-ck8s.flac1648","date":"1992-05-24","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":1486},
+{"identifier":"gd1992-05-24.149286.neumannKM84.ebel.flac16","date":"1992-05-24","venue":"Shoreline Ampitheater","coverage":"Mountain View, CA","downloads":599},
+{"identifier":"gd1992-05-24.150425.sbd.miller.flac2496","date":"1992-05-24","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":2193},
+{"identifier":"gd1992-05-24.150516.sbd.cm.miller.flac16","date":"1992-05-24","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":2686,"avg_rating":5},
+{"identifier":"gd1992-05-24.151069.aud.lohr.vernon.flac1648","date":"1992-05-24","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":698},
+{"identifier":"gd1992-05-24.151070.aud.lohr.vernon.flac2496","date":"1992-05-24","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":1028},
+{"identifier":"gd1992-05-24.sbd.miller.92272.sbeok.flac16","date":"1992-05-24","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":20573,"avg_rating":3.86},
+{"identifier":"gd92-05-24.sbd.larson.8704.sbeok.shnf","date":"1992-05-24","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":9967,"avg_rating":3.4},
+{"identifier":"gd1995-05-24.141527.FOB.set1-cmc4mk41-set2-mk4v.ebel.flac1644","date":"1995-05-24","venue":"Memorial Stadium","coverage":"Seattle, WA","downloads":2485},
+{"identifier":"gd1995-05-24.neumann.vernon.8377.shnf","date":"1995-05-24","venue":"Memorial Stadium","coverage":"Seattle, WA","downloads":5636,"avg_rating":3.5},
+{"identifier":"gd1995-05-24.nuemannKM140.unknown.larson.35153.sbeok.flac16","date":"1995-05-24","venue":"Memorial Stadium","coverage":"Seattle, WA","downloads":5935,"avg_rating":5},
+{"identifier":"gd1995-05-24.partial.sbd.larson.35181.sbeok.flac16","date":"1995-05-24","venue":"Memorial Stadium","coverage":"Seattle, WA","downloads":7470,"avg_rating":3.25},
+{"identifier":"gd1995-05-24.pzm.russjcan.97610.sbeok.flac16","date":"1995-05-24","venue":"Memorial Stadium","coverage":"Seattle, WA","downloads":4202},
+{"identifier":"gd1995-05-24.sndchk.fm.gmb.91237.sbeok.flac16","date":"1995-05-24","venue":"Memorial Stadium","coverage":"Seattle, WA","downloads":7579,"avg_rating":4.5},
+{"identifier":"gd95-05-24.neumann.18800.sbeok.shnf","date":"1995-05-24","venue":"Memorial Stadium","coverage":"Seattle, WA","downloads":18029,"avg_rating":2.63}
+],
+"jg": [
+{"identifier":"jg86-05-24.091364.jgb.sonyECM939.pinedo.mandel.t-flac16","date":"1986-05-24","title":"Jerry Garcia live at Wiltern Theatre, Los Angeles, CA on 1986-05-24","downloads":304}
+]
+}

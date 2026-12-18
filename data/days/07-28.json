@@ -1,0 +1,37 @@
+{
+"gd": [
+{"identifier":"gd1973-07-28.135584.aud.cooper.berger.flac24","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":6785},
+{"identifier":"gd1973-07-28.135585.aud.cooper.berger.flac16","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":7707,"avg_rating":5},
+{"identifier":"gd1973-07-28.136693.sbd.sirmick.flac16","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":6208,"avg_rating":4},
+{"identifier":"gd1973-07-28.141306.sbd.eaton.miller.clugston.flac1644","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":14682,"avg_rating":5},
+{"identifier":"gd1973-07-28.141307.sbd.eaton.miller.clugston.flac2496","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":14137,"avg_rating":5},
+{"identifier":"gd1973-07-28.141310.aud.motb.0233.flac1644","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":6391},
+{"identifier":"gd1973-07-28.150454.SBD-AUD.composite.t-flac16","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":5920,"avg_rating":4},
+{"identifier":"gd1973-07-28.152004.SonyStereo.ECM.Moskal.t.flac24","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":1613},
+{"identifier":"gd1973-07-28.152006.moskal-mandel.sonyecm.flac24","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":1602},
+{"identifier":"gd1973-07-28.akgd1000e.moore.berger.100612.flac16","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":6404,"avg_rating":2.5},
+{"identifier":"gd1973-07-28.aud.weiner.106793.flac24","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":11143,"avg_rating":5},
+{"identifier":"gd1973-07-28.aud.weiner.106794.flac16","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":7651,"avg_rating":4},
+{"identifier":"gd1973-07-28.sbd.weiner.181.shnf","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":34085,"avg_rating":4.27},
+{"identifier":"gd73-07-28.sbd.weiner.14196.sbeok.shnf","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":247805,"avg_rating":4.34},
+{"identifier":"gd73-07-28.siniawsky-smith.weiner-gdADT11.11474.sbeok.shnf","date":"1973-07-28","venue":"Grand Prix Racecourse","coverage":"Watkins Glen, NY","downloads":28159,"avg_rating":3.5},
+{"identifier":"gd1982-07-28.134510.nak700.streeter.miller.flac16","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":4341,"avg_rating":5},
+{"identifier":"gd1982-07-28.134511.nak700.streeter.miller.flac24","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":14149,"avg_rating":5},
+{"identifier":"gd1982-07-28.135514.aud.lamarre.berger.flac16","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2439,"avg_rating":4},
+{"identifier":"gd1982-07-28.135515.aud.lamarre.berger.flac24","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2488},
+{"identifier":"gd1982-07-28.138612.beyerm201.holbrook.flac1644","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2003},
+{"identifier":"gd1982-07-28.138613.beyerm201.holbrook.flac2448","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2416},
+{"identifier":"gd1982-07-28.142567.Anon.Severson.Weber-Small.Donaldson.Ammons.Noel.t-flac1644","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2958},
+{"identifier":"gd1982-07-28.167176.senn421.wiseman.miller.clugston.flac1648","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":694,"avg_rating":5},
+{"identifier":"gd1982-07-28.167177.senn421.wiseman.miller.clugston.flac2496","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":791},
+{"identifier":"gd1982-07-28.172641.senn421.clugston.flac1648","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":491},
+{"identifier":"gd1982-07-28.172642.senn421.clugston.flac2496","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":578},
+{"identifier":"gd1982-07-28.fob.senn421.wise.miller.102571.flac16","date":"1982-07-28","venue":"Red Rocks Ampitheatre","coverage":"Morrison, CO","downloads":27661,"avg_rating":4.89},
+{"identifier":"gd1982-07-28.naks.mason.129707.flac16","date":"1982-07-28","venue":"Red Rocks Ampitheatre","coverage":"Morrison, CO","downloads":3098,"avg_rating":3.5},
+{"identifier":"gd1982-07-28.sbd.browning-feinberg.32707.sbeok.flac16","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":35502,"avg_rating":4.1},
+{"identifier":"gd82-07-28.fob-senn421.wise.4980.sbefail.shnf","date":"1982-07-28","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":71209,"avg_rating":4.59}
+],
+"jg": [
+{"identifier":"jg84-07-28.014428.jgb.sbd.ladner.sbeok.t-flac16","date":"1984-07-28","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1984-07-28","downloads":236}
+]
+}

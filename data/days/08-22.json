@@ -1,0 +1,35 @@
+{
+"gd": [
+{"identifier":"gd1968-08-22.143144.sbd.partial.miller.gastwirt.sirmick.flac1648","date":"1968-08-22","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":6318},
+{"identifier":"gd1968-08-22.sbd.koucky.gmb.92733.sbeok.flac16","date":"1968-08-22","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":9749,"avg_rating":4},
+{"identifier":"gd68-08-22.sbd.cotsman.14915.sbeok.shnf","date":"1968-08-22","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":44664,"avg_rating":4.65},
+{"identifier":"gd68-08-22.sbd.jools.20083.sbefail.shnf","date":"1968-08-22","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":11480,"avg_rating":4.5},
+{"identifier":"gd1972-08-22.sbd.kaplan.7285.shnf","date":"1972-08-22","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":5249,"avg_rating":5},
+{"identifier":"gd1972-08-22.sbd.miller.27780.shnf","date":"1972-08-22","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":51096,"avg_rating":4.5},
+{"identifier":"gd72-08-22.sbd.cotsman.11472.sbeok.shnf","date":"1972-08-22","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":39055,"avg_rating":4.86},
+{"identifier":"gd1987-08-22.142138.sbd.ultramatrix.betaHiFi.miller.flac2496","date":"1987-08-22","venue":"Calaveras Co. Fairgrounds","coverage":"Angel's Camp, CA","downloads":5124,"avg_rating":5},
+{"identifier":"gd1987-08-22.142139.sbd.ultramatrix.pcm.miller.flac1644","date":"1987-08-22","venue":"Calaveras Co. Fairgrounds","coverage":"Angel's Camp, CA","downloads":2424},
+{"identifier":"gd1987-08-22.142146.UltraMatrix.sbd.bm.miller.flac1644","date":"1987-08-22","venue":"Calaveras Co. Fairgrounds","coverage":"Angel's Camp, CA","downloads":4340},
+{"identifier":"gd1987-08-22.149781.aud.flac1644","date":"1987-08-22","venue":"Calaveras County Fairgrounds","coverage":"Angels Camp, CA","downloads":1353},
+{"identifier":"gd1987-08-22.151075.fob.senn.me80.hessberg.miller.clugston.flac1648","date":"1987-08-22","venue":"Calaveras County Fairgrounds","coverage":"Angels Camp, CA","downloads":1323},
+{"identifier":"gd1987-08-22.151076.fob.senn.me80.hessberg.miller.clugston.flac2496","date":"1987-08-22","venue":"Calaveras County Fairgrounds","coverage":"Angels Camp, CA","downloads":1227,"avg_rating":5},
+{"identifier":"gd1987-08-22.sbd.gardner.4232.shnf","date":"1987-08-22","venue":"Calveras County Fairgrounds","coverage":"Angels Camp, CA","downloads":4360},
+{"identifier":"gd1987-08-22.sbd.miller.103628.flac16","date":"1987-08-22","venue":"Calaveras Co. Fairgrounds","coverage":"Angel's Camp, CA","downloads":16583,"avg_rating":4.17},
+{"identifier":"gd87-08-22.sbd.barbella.4795.sbeok.shnf","date":"1987-08-22","venue":"Calaveras Co. Fairgrounds","coverage":"Angel's Camp, CA","downloads":60782,"avg_rating":4},
+{"identifier":"gd1993-08-22.119062.neumannKMF4.daweez.d5scott.flac16","date":"1993-08-22","venue":"Autzen Stadium","coverage":"Eugene, OR","downloads":4971},
+{"identifier":"gd1993-08-22.140173.fob.Schoeps-MK41.miller.sirmick.140173.flac.1648","date":"1993-08-22","venue":"Autzen Stadium, University of Oregon","coverage":"Eugene, OR","downloads":2715,"avg_rating":5},
+{"identifier":"gd1993-08-22.141062.cmc3-mk2.ebel.flac1644","date":"1993-08-22","venue":"Autzen Stadium, University of Oregon","coverage":"Eugene, OR","downloads":3035},
+{"identifier":"gd1993-08-22.150590.sbd.miller.flac1648","date":"1993-08-22","venue":"Autzen Stadium, University Of Oregon","coverage":"Eugene, OR","downloads":8752},
+{"identifier":"gd1993-08-22.akgC61.fink.litzenberger.97076.flac16","date":"1993-08-22","venue":"Autzen Stadium - University of Oregon","coverage":"Eugene, OR","downloads":11914,"avg_rating":4.75},
+{"identifier":"gd1993-08-22.mtx.hansokolow.98235.flac16","date":"1993-08-22","venue":"Autzen Stadium - University of Oregon","coverage":"Eugene, OR","downloads":27233,"avg_rating":4.5},
+{"identifier":"gd1993-08-22.schoeps.evans-Leutbecher-townshend.82529.flac16","date":"1993-08-22","venue":"Autzen Stadium - University of Oregon","coverage":"Eugene, OR","downloads":9474,"avg_rating":5},
+{"identifier":"gd1993-08-22.schoeps.evans-Leutbecher-townshend.82637.flac16","date":"1993-08-22","venue":"Autzen Stadium - University of Oregon","coverage":"Eugene, OR","downloads":6575},
+{"identifier":"gd93-08-22.sbd.nawrocki.562.sbefail.shnf","date":"1993-08-22","venue":"Autzen Stadium, U. of Oregon","coverage":"Eugene, OR","downloads":107437,"avg_rating":4.31}
+],
+"jg": [
+{"identifier":"jg76-08-22.081065.jgb.aud.unknown.tobin.sbeok.t-flac16","date":"1976-08-22","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-08-22","downloads":174},
+{"identifier":"jg76-08-22.081255.jgb.sbd.tobin.sbeok.t-flac16","date":"1976-08-22","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-08-22","downloads":218},
+{"identifier":"jg76-08-22.089446.jgb.mtx.tobin.t-flac16","date":"1976-08-22","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-08-22","downloads":208},
+{"identifier":"jg81-08-22.076345.jgb.nak300.vita.minches.sbeok.t-flac16","date":"1981-08-22","title":"Jerry Garcia live at Fairfax Pavilion, Fairfax, CA on 1981-08-22","downloads":369}
+]
+}

@@ -1,0 +1,20 @@
+{
+"gd": [
+{"identifier":"gd1972-08-25.sbd.miller.92840.sbeok.flac16","date":"1972-08-25","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":71636,"avg_rating":4.72},
+{"identifier":"gd1972-08-25.sbd.miller.bertha.93888.dvda","date":"1972-08-25","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":870},
+{"identifier":"gd1972-08-25.sbd.miller.bertha.94218.flac16","date":"1972-08-25","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":57766,"avg_rating":4.83},
+{"identifier":"gd72-08-25.sbd.8474.unknown.sbeok.shnf","date":"1972-08-25","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":25947,"avg_rating":3.75},
+{"identifier":"gd72-08-25.sbd.partial.deibert.12751.sbefail.shnf","date":"1972-08-25","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":20161,"avg_rating":5},
+{"identifier":"gd1993-08-25.140281.fob.Schoeps-MK41.miller.sirmick.flac.1648","date":"1993-08-25","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":3073},
+{"identifier":"gd1993-08-25.147626.sbd.miller.flac1648","date":"1993-08-25","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":15006,"avg_rating":5},
+{"identifier":"gd1993-08-25.mtx.hansokolow.106287.flac16","date":"1993-08-25","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":7212,"avg_rating":3.25},
+{"identifier":"gd1993-08-25.schoeps.wklitz.94033.flac16","date":"1993-08-25","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":5531,"avg_rating":3},
+{"identifier":"gd93-08-25.sbd.wiley.11812.sbeok.shnf","date":"1993-08-25","venue":"Shoreline Amphitheatre","coverage":"Mountain View, CA","downloads":24612,"avg_rating":3.83}
+],
+"jg": [
+{"identifier":"jg91-08-25.004370.jgdg.sbd.walker.sbeok.t-flac16","date":"1991-08-25","title":"Jerry Garcia live at Goldcoast Concert Bowl, Olympic Valley, CA on 1991-08-25","downloads":164},
+{"identifier":"jg91-08-25.026573.jgdg.mtx.reutelhuber.sbeok.t-flac16","date":"1991-08-25","title":"Jerry Garcia live at Goldcoast Concert Bowl, Olympic Valley, CA on 1991-08-25","downloads":137},
+{"identifier":"jg91-08-25.028843.jgdg.sbd.hudson.sbeok.t-flac16","date":"1991-08-25","title":"Jerry Garcia live at Goldcoast Concert Bowl, Olympic Valley, CA on 1991-08-25","downloads":198},
+{"identifier":"jg91-08-25.087244.jgdg.bk4011.darroch.minches.sbeok.t-flac16","date":"1991-08-25","title":"Jerry Garcia live at Goldcoast Concert Bowl, Olympic Valley, CA on 1991-08-25","downloads":192}
+]
+}
