@@ -1117,12 +1117,13 @@ button { font: inherit; cursor: pointer; }
 /* piano keys */
 .deck-bottom { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: flex-end; justify-content: space-between; }
 .keys {
-  display: flex; gap: 3px;
+  display: flex; flex-wrap: wrap; gap: 10px 3px; /* row gap leaves room for the raised keys' travel */
+  max-width: 456px; /* seven keys to a row; EJECT gets the row below to itself */
   background: #1c1c1c; padding: 4px; border-radius: 6px;
   box-shadow: inset 0 2px 6px #000, 0 1px 0 rgba(255,255,255,.5);
 }
 .key {
-  width: 74px; height: 64px;
+  width: 60px; height: 64px;
   border: 0; border-radius: 3px 3px 6px 6px;
   background: linear-gradient(#f2f2ee, #cfcfc9 70%, #b5b5ae);
   color: #222;
@@ -1141,6 +1142,8 @@ button { font: inherit; cursor: pointer; }
 #kPlay.down span { color: #2e9e3a; }
 #kPause.down span { color: #d68a00; }
 #kEject span { color: #444; }
+/* one long bar across the bottom of the keys */
+#kEject { flex: 1 1 100%; width: auto; height: 30px; flex-direction: row; gap: 8px; }
 @media (max-width: 560px) { .key { width: 48px; font-size: .75rem; } }
 
 .sliders { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 220px; font-family: "VT323", monospace; font-size: 1.1rem; }
@@ -1173,7 +1176,7 @@ button { font: inherit; cursor: pointer; }
   .deck-middle { margin: 12px 0; gap: 12px; }
   .door { padding: 10px; }
   .jcard { max-height: 45vh; }
-  .keys { width: 100%; justify-content: space-between; }
+  .keys { width: 100%; max-width: none; justify-content: space-between; }
   .key { flex: 1; width: auto; min-width: 0; height: 58px; }
 }
 @media (max-width: 400px) {

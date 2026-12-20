@@ -1576,6 +1576,15 @@
     if (position().t > 4) { seekTo(0); return; }
     loadTrack(player.index - 1, !audio.paused);
   }
+  // jump within the current song; going past its end moves on to the next song
+  function skip(secs) {
+    const t = player.tracks[player.index];
+    if (!t) return;
+    const dur = !player.gapless && isFinite(audio.duration) ? audio.duration : t.duration;
+    const to = position().t + secs;
+    if (dur && to >= dur) { next(); return; }
+    seekTo(Math.max(0, to));
+  }
 
   function eject() {
     closePlayer();
@@ -1592,8 +1601,10 @@
   function setReels(progress) {
     // left reel empties, right reel fills — area-proportional, like real tape.
     // Sizes are fractions of the reel (which scales with the cassette); the empty pack
-    // stays just wider than the hub (54% of the reel, see .reel in styles.css).
-    const max = 0.97, min = 0.6;
+    // stays just wider than the hub (54% of the reel, see .reel in styles.css). A full pack
+    // spills past the reel's box, as on a real C90; 1.25 is the most the window's height
+    // (reel + 8px + 2 × --grow) holds at every cassette size.
+    const max = 1.25, min = 0.6;
     const r = (p) => Math.sqrt(min * min + (max * max - min * min) * p);
     $("#tapeLeft").style.setProperty("--size", r(1 - progress).toFixed(4));
     $("#tapeRight").style.setProperty("--size", r(progress).toFixed(4));
@@ -1700,6 +1711,8 @@
   bindKey("#kStop", () => stopAudio(false));
   bindKey("#kNext", next);
   bindKey("#kPrev", prev);
+  bindKey("#kBack30", () => skip(-30));
+  bindKey("#kFwd30", () => skip(30));
   bindKey("#kEject", eject);
 
   const seek = $("#seek");
@@ -1740,6 +1753,10 @@
     ms.setActionHandler("nexttrack", next);
     ms.setActionHandler("previoustrack", prev);
     ms.setActionHandler("stop", () => stopAudio(false));
+    try {
+      ms.setActionHandler("seekbackward", (d) => skip(-(d.seekOffset || 30)));
+      ms.setActionHandler("seekforward", (d) => skip(d.seekOffset || 30));
+    } catch { /* older browsers don't know these actions */ }
   }
 
   // keyboard
@@ -1748,8 +1765,8 @@
     const playerOpen = !$("#player").classList.contains("hidden");
     if (playerOpen) {
       if (e.key === " ") { e.preventDefault(); audio.paused ? play() : pause(); }
-      else if (e.key === "ArrowRight") next();
-      else if (e.key === "ArrowLeft") prev();
+      else if (e.key === "ArrowRight") e.shiftKey ? skip(30) : next();
+      else if (e.key === "ArrowLeft") e.shiftKey ? skip(-30) : prev();
       else if (e.key === "Escape") eject();
     } else if (e.key === "Escape" && !$("#boxview").classList.contains("hidden")) {
       location.hash = boxState.back || `#/${DEFAULT_ARTIST}`;

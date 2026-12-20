@@ -10,13 +10,14 @@ A wall of cardboard boxes, one per year, holding live Grateful Dead (1965–1995
   - REW goes to the previous song. If you're more than 4 seconds into a song, it restarts that song instead.
   - PLAY, PAUSE and STOP work as on a normal deck.
   - F.FWD skips to the next song.
+  - −30s and +30s jump back or ahead 30 seconds within the song. Jumping past the end of a song goes to the next one.
   - Use the TAPE slider to seek and the VOL slider for volume.
   - Click any song on the J-card to jump to it.
   - The *Source* menu switches between the recordings of the same show (SBD, AUD, matrix and so on). Recordings are listed most-played first (rating breaks ties), and the most-played one loads first.
 
 - **Game** (`#/game`): Guess the Year. Enter a nickname, or play as guest (you get `Guest` plus a random 6-digit number). Each round plays a random song from a random Grateful Dead or Jerry Garcia show, starting somewhere in the middle. Pick the year from six choices (keys `1`–`6` work too). You get 30 seconds, and the clock only runs while sound is playing. A right answer scores 100 points plus 10 for every second left. A wrong answer or running out of time costs a life, and the game ends after three. After each answer you can go on to the next song or end the game. "Hear the whole show" also ends the game and saves your score. It then loads that tape in the player and keeps playing the song from where the clip had reached.
 
-Keyboard: `Space` plays or pauses, `←`/`→` go to the previous or next song, and `Esc` ejects or goes back. Media keys and lock-screen controls also work.
+Keyboard: `Space` plays or pauses, `←`/`→` go to the previous or next song, `Shift+←`/`Shift+→` jump back or ahead 30 seconds, and `Esc` ejects or goes back. Media keys and lock-screen controls also work.
 
 ## Run
 
