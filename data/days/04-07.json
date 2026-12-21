@@ -24,7 +24,7 @@
 {"identifier":"gd1985-04-07.128613.schoeps.oade.BCE.flac16","date":"1985-04-07","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":2161,"avg_rating":5},
 {"identifier":"gd1985-04-07.132713.mtx.dusborne.flac16","date":"1985-04-07","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":6115,"avg_rating":4},
 {"identifier":"gd1985-04-07.139540.mtx.tobin.flac16","date":"1985-04-07","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":2049},
-{"identifier":"gd1985-04-07.139541.dts.tobin.flac16","date":"1985-04-07","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":1247},
+{"identifier":"gd1985-04-07.139541.dts.tobin.flac16","date":"1985-04-07","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":1255},
 {"identifier":"gd1985-04-07.139542.5-1.tobin.flac1648","date":"1985-04-07","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":4440},
 {"identifier":"gd1985-04-07.140866.s1.unknown.Bryant.Miller.Noel.t-flac2496","date":"1985-04-07","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":1187},
 {"identifier":"gd1985-04-07.141212.s1.unknown.Bryant.Miller.Noel.t-flac1644","date":"1985-04-07","venue":"The Spectrum","coverage":"Philadelphia, PA","downloads":939},
@@ -106,7 +106,7 @@
 {"identifier":"gd1995-04-07.fob.schoeps.clete.92108.flac16","date":"1995-04-07","venue":"Tampa Stadium","coverage":"Tampa, FL","downloads":13657,"avg_rating":4.5},
 {"identifier":"gd1995-04-07.sbd.larson.35148.sbeok.flac16","date":"1995-04-07","venue":"Tampa Stadium","coverage":"Tampa, FL","downloads":5685,"avg_rating":3.75},
 {"identifier":"gd1995-04-07.sbd.larson.tetzeli.fix-35148.35364.reflac.flac16","date":"1995-04-07","venue":"Tampa Stadium","coverage":"Tampa, FL","downloads":12434,"avg_rating":3.78},
-{"identifier":"gd95-04-07.sbd.7688.sbeok.shnf","date":"1995-04-07","venue":"Tampa Stadium","coverage":"Tampa, FL","downloads":38650,"avg_rating":3.57}
+{"identifier":"gd95-04-07.sbd.7688.sbeok.shnf","date":"1995-04-07","venue":"Tampa Stadium","coverage":"Tampa, FL","downloads":38675,"avg_rating":3.57}
 ],
 "jg": []
 }

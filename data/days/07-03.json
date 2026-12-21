@@ -1,7 +1,7 @@
 {
 "gd": [
-{"identifier":"gd1966-07-03.139751.sbd.miller.clugston.flac1648","date":"1966-07-03","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":16204,"avg_rating":4.25},
-{"identifier":"gd66-07-03.sbd.unknown.40.sbeok.shnf","date":"1966-07-03","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":50135,"avg_rating":4.22},
+{"identifier":"gd1966-07-03.139751.sbd.miller.clugston.flac1648","date":"1966-07-03","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":16254,"avg_rating":4.25},
+{"identifier":"gd66-07-03.sbd.unknown.40.sbeok.shnf","date":"1966-07-03","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":50173,"avg_rating":4.22},
 {"identifier":"gd1969-07-03.121879.sbd.miller.flac16","date":"1969-07-03","venue":"Reed's Ranch","coverage":"Colorado Springs, CO","downloads":10795,"avg_rating":5},
 {"identifier":"gd1969-07-03.132377.sbd.miller.flac16","date":"1969-07-03","venue":"Reed's Ranch","coverage":"Colorado Springs, CO","downloads":9579,"avg_rating":4.33},
 {"identifier":"gd1969-07-03.sbd.miller.92771.sbeok.flac16","date":"1969-07-03","venue":"Reed's Ranch","coverage":"Colorado Springs, CO","downloads":16437,"avg_rating":4.15},
@@ -28,7 +28,7 @@
 {"identifier":"gd1988-07-03.132398.Nak100CP4.Seremetcc.Keo.Flac1644","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":1277},
 {"identifier":"gd1988-07-03.132399.Nak100CP4.Seremetcc.Keo.Flac2496","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":1607,"avg_rating":4},
 {"identifier":"gd1988-07-03.139081.mtx.tobin.flac16","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":3488},
-{"identifier":"gd1988-07-03.139082.dts.tobin.flac16","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":1276},
+{"identifier":"gd1988-07-03.139082.dts.tobin.flac16","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":1309},
 {"identifier":"gd1988-07-03.139083.5-1.tobin.flac1648","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":4811},
 {"identifier":"gd1988-07-03.140675.FOB.Neumann.Silberman.Ammons.Noel.t-flac1644","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":1607},
 {"identifier":"gd1988-07-03.141758.FOB.AKG.Ackerman.Miller.Noel.t-flac2496","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":2089},
@@ -46,7 +46,7 @@
 {"identifier":"gd1988-07-03.177150.senn441.lamarre.miller.clugston.flac2496","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":747},
 {"identifier":"gd1988-07-03.beyer201.connor.3325.sbeok.shnf","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford , ME","downloads":5763,"avg_rating":4},
 {"identifier":"gd1988-07-03.fob.schoeps.houck.107117.flac16","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":3230},
-{"identifier":"gd1988-07-03.mtx.dts.haugh.92584.flac16","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford , ME","downloads":1439},
+{"identifier":"gd1988-07-03.mtx.dts.haugh.92584.flac16","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford , ME","downloads":1444},
 {"identifier":"gd1988-07-03.mtx.haugh.92585.flac16","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford , ME","downloads":7853,"avg_rating":4.25},
 {"identifier":"gd1988-07-03.mtx.haugh.98647.dvda","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford, ME","downloads":6952},
 {"identifier":"gd1988-07-03.nak300.carpenter.andrewf.92586.sbeok.flac16","date":"1988-07-03","venue":"Oxford Plains Speedway","coverage":"Oxford , ME","downloads":4303},

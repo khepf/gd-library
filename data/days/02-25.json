@@ -1,7 +1,7 @@
 {
 "gd": [
-{"identifier":"gd1966-02-25.sbd.unknown.20346.sbeok.shnf","date":"1966-02-25","venue":"Ivar Theater","coverage":"Los Angeles, CA","downloads":48540,"avg_rating":4.8},
-{"identifier":"gd66-02-25.sbd.unknown.1593.sbefail.shnf","date":"1966-02-25","venue":"Ivar Theater","coverage":"Los Angeles, CA","downloads":95854,"avg_rating":4.86},
+{"identifier":"gd1966-02-25.sbd.unknown.20346.sbeok.shnf","date":"1966-02-25","venue":"Ivar Theater","coverage":"Los Angeles, CA","downloads":48628,"avg_rating":4.8},
+{"identifier":"gd66-02-25.sbd.unknown.1593.sbefail.shnf","date":"1966-02-25","venue":"Ivar Theater","coverage":"Los Angeles, CA","downloads":95871,"avg_rating":4.86},
 {"identifier":"gd1990-02-25.117754.daweez.d5scott.Neumann.flac16","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2842},
 {"identifier":"gd1990-02-25.130975.cmc44.fob.katzeff.mattes.flac16","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":5537,"avg_rating":5},
 {"identifier":"gd1990-02-25.135099.bltz.flac2496","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":5582,"avg_rating":5},
@@ -10,7 +10,7 @@
 {"identifier":"gd1990-02-25.150630.ultramatrix.sbd.healy-pearson-miller.flac2496","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":4658},
 {"identifier":"gd1990-02-25.150674.UltraMatrix.sbd.cm.miller.flac16","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":5993},
 {"identifier":"gd1990-02-25.168839.nakcm300.cp1.ont.flac1644","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":1105},
-{"identifier":"gd1990-02-25.dts.tobin.34732.sbeok.flac16","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum Arena","coverage":"Oakland, CA","downloads":2782},
+{"identifier":"gd1990-02-25.dts.tobin.34732.sbeok.flac16","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum Arena","coverage":"Oakland, CA","downloads":2783},
 {"identifier":"gd1990-02-25.fob.akgC568.b-and-d.andrewf.93476.sbeok.flac16","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum Arena","coverage":"Oakland, CA","downloads":4460,"avg_rating":3},
 {"identifier":"gd1990-02-25.mtx.tobin.82923.sbeok.flac16","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum Arena","coverage":"Oakland, CA","downloads":14745,"avg_rating":4},
 {"identifier":"gd1990-02-25.Nak300CP4.Fitzy.Keo.125809.Flac2496","date":"1990-02-25","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2415},

@@ -7,7 +7,7 @@
 {"identifier":"gd1973-12-18.sbd.hamilton.clevenger.fix-12214.12469.shnf","date":"1973-12-18","venue":"Curtis Hixon Convention Hall","coverage":"Tampa, FL","downloads":8578,"avg_rating":4.6},
 {"identifier":"gd1973-12-18.sbd.miller.113498.flac16","date":"1973-12-18","venue":"Curtis Hixon Convention Hall","coverage":"Tampa, FL","downloads":64396,"avg_rating":4.88},
 {"identifier":"gd1973-12-18.sbd.miller.97511.sbeok.flac16","date":"1973-12-18","venue":"Curtis Hixon Convention Hall","coverage":"Tampa, FL","downloads":78683,"avg_rating":4.81},
-{"identifier":"gd73-12-18.sbd.hamilton.12214.sbeok.shnf","date":"1973-12-18","venue":"Curtis Hixon Convention Hall","coverage":"Tampa, FL","downloads":24163,"avg_rating":4.46},
+{"identifier":"gd73-12-18.sbd.hamilton.12214.sbeok.shnf","date":"1973-12-18","venue":"Curtis Hixon Convention Hall","coverage":"Tampa, FL","downloads":24185,"avg_rating":4.46},
 {"identifier":"gd1993-12-18.141525.FOB-km140.ebel.flac1648","date":"1993-12-18","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2004,"avg_rating":4},
 {"identifier":"gd1993-12-18.168893.nyquist.omnis.hunt.ont.flac16","date":"1993-12-18","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":1227},
 {"identifier":"gd1993-12-18.sbd.miller.91962.sbeok.flac16","date":"1993-12-18","venue":"Oakland-Alameda County Coliseum Arena","coverage":"Oakland, CA","downloads":11993,"avg_rating":4.67},
@@ -19,9 +19,9 @@
 {"identifier":"gd1994-12-18.149204.dts.tobin.flac16","date":"1994-12-18","venue":"Sports Arena","coverage":"Los Angeles, CA","downloads":854},
 {"identifier":"gd1994-12-18.149205.5-1.tobin.flac1648","date":"1994-12-18","venue":"Sports Arena","coverage":"Los Angeles, CA","downloads":1434},
 {"identifier":"gd1994-12-18.akg.seff.3618.shnf","date":"1994-12-18","venue":"Los Angeles Sports Arena","coverage":"Los Angeles, CA","downloads":5332,"avg_rating":4},
-{"identifier":"gd94-12-18.akg.ladner.13530.sbeok.shnf","date":"1994-12-18","venue":"Sports Arena","coverage":"Los Angeles, CA","downloads":20781,"avg_rating":3.75}
+{"identifier":"gd94-12-18.akg.ladner.13530.sbeok.shnf","date":"1994-12-18","venue":"Sports Arena","coverage":"Los Angeles, CA","downloads":20876,"avg_rating":3.75}
 ],
 "jg": [
-{"identifier":"jg81-12-18.016379.jgb.nak700.martin.jupille.t-flac16","date":"1981-12-18","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1981-12-18","downloads":194}
+{"identifier":"jg81-12-18.016379.jgb.nak700.martin.jupille.t-flac16","date":"1981-12-18","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1981-12-18","downloads":196}
 ]
 }
