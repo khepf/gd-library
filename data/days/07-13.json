@@ -2,7 +2,7 @@
 "gd": [
 {"identifier":"gd1976-07-13.123475.ecm270.menke.miller.flac16","date":"1976-07-13","venue":"Orpheum Theatre","coverage":"San Francisco, CA","downloads":6541,"avg_rating":4},
 {"identifier":"gd1976-07-13.150753.sbd.koda.miller.flac2496","date":"1976-07-13","venue":"Orpheum Theatre","coverage":"San Francisco, CA","downloads":1890,"avg_rating":5},
-{"identifier":"gd1976-07-13.150753.sbd.miller.fixed.flac2448","date":"1976-07-13","venue":"Orpheum Theatre","coverage":"San Francisco, CA","downloads":5169,"avg_rating":5},
+{"identifier":"gd1976-07-13.150753.sbd.miller.fixed.flac2448","date":"1976-07-13","venue":"Orpheum Theatre","coverage":"San Francisco, CA","downloads":5189,"avg_rating":5},
 {"identifier":"gd1976-07-13.150754.sbd.miller.fixed.flac1644","date":"1976-07-13","venue":"Orpheum Theatre","coverage":"San Francisco, CA","downloads":1243},
 {"identifier":"gd1976-07-13.150754.sbd.miller.flac1644","date":"1976-07-13","venue":"Orpheum Theatre","coverage":"San Francisco, CA","downloads":1855,"avg_rating":4.5},
 {"identifier":"gd1976-07-13.150847.sbd.v2.miller.flac2496","date":"1976-07-13","venue":"Orpheum Theatre","coverage":"San Francisco, CA","downloads":1641},
@@ -65,7 +65,7 @@
 {"identifier":"gd85-07-13.sbd.georges.372.sbefail.shnf","date":"1985-07-13","venue":"Ventura County Fairgrounds","coverage":"Ventura, CA","downloads":74186,"avg_rating":4.5},
 {"identifier":"gd1989-07-13.133784.akg414btl-fob-dantepper.flac16","date":"1989-07-13","venue":"Robert F. Kennedy Stadium","coverage":"Washington, DC","downloads":2660,"avg_rating":4},
 {"identifier":"gd1989-07-13.136568.mtx.tobin.flac16","date":"1989-07-13","venue":"Robert F. Kennedy Stadium","coverage":"Washington, DC","downloads":9655,"avg_rating":5},
-{"identifier":"gd1989-07-13.136570.dts.tobin.flac16","date":"1989-07-13","venue":"Robert F. Kennedy Stadium","coverage":"Washington, DC","downloads":1275},
+{"identifier":"gd1989-07-13.136570.dts.tobin.flac16","date":"1989-07-13","venue":"Robert F. Kennedy Stadium","coverage":"Washington, DC","downloads":1277},
 {"identifier":"gd1989-07-13.136662.5-1.tobin.flac1648","date":"1989-07-13","venue":"Robert F. Kennedy Stadium","coverage":"Washington, DC","downloads":4109},
 {"identifier":"gd1989-07-13.140352.sbd.miller.flac2496","date":"1989-07-13","venue":"Robert F. Kennedy Stadium","coverage":"Washington, DC","downloads":10060},
 {"identifier":"gd1989-07-13.140397.UltraMatrix.sbd.mc.miller.flac1644","date":"1989-07-13","venue":"Robert F. Kennedy Stadium","coverage":"Washington, DC","downloads":7393,"avg_rating":5},

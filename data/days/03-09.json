@@ -1,7 +1,7 @@
 {
 "gd": [
-{"identifier":"gd1966-03-09.136654.practise.sbd.mr.dat48k.sirmick.flac16","date":"1966-03-09","venue":"unknown","coverage":"unknown, unknown","downloads":11130,"avg_rating":4.67},
-{"identifier":"gd1966-03-09.sbd.sorochty.125516.flac16","date":"1966-03-09","venue":"unknown","coverage":"unknown, unknown","downloads":5288,"avg_rating":4},
+{"identifier":"gd1966-03-09.136654.practise.sbd.mr.dat48k.sirmick.flac16","date":"1966-03-09","venue":"unknown","coverage":"unknown, unknown","downloads":11157,"avg_rating":4.67},
+{"identifier":"gd1966-03-09.sbd.sorochty.125516.flac16","date":"1966-03-09","venue":"unknown","coverage":"unknown, unknown","downloads":5291,"avg_rating":4},
 {"identifier":"gd1981-03-09.130233.senn421.wise.minches.flac16","date":"1981-03-09","venue":"Madison Square Garden","coverage":"New York, NY","downloads":6011,"avg_rating":5},
 {"identifier":"gd1981-03-09.174924.aud.Bernstein.ackerman.noel.flac2496","date":"1981-03-09","venue":"Madison Square Garden","coverage":"New York, NY","downloads":611},
 {"identifier":"gd1981-03-09.175097.sbd.miller.phase-repair.flac1644","date":"1981-03-09","venue":"Madison Square Garden","coverage":"New York City, NY","downloads":1094},
@@ -21,6 +21,8 @@
 {"identifier":"gd1985-03-09.176201.sbd.pcm.remaster.patched.miller.flac1644","date":"1985-03-09","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":592},
 {"identifier":"gd1985-03-09.176456.sennheiser.blend.terry.miller.clugston.flac2496","date":"1985-03-09","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":340},
 {"identifier":"gd1985-03-09.176457.sennheiser.blend.terry.miller.clugston.flac1648","date":"1985-03-09","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":371},
+{"identifier":"gd1985-03-09.180666.akg.c414eb.wiseman.miller.clugston.flac1648","date":"1985-03-09","venue":"Berkeley Community Theater","coverage":"Berkeley, CA"},
+{"identifier":"gd1985-03-09.180667.akg.c414eb.wiseman.miller.clugston.flac2496","date":"1985-03-09","venue":"Berkeley Community Theater","coverage":"Berkeley, CA"},
 {"identifier":"gd1985-03-09.all.aud-ty.96610.flac1644","date":"1985-03-09","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":4222,"avg_rating":5},
 {"identifier":"gd1985-03-09.pzm.unknown.26334.shnf","date":"1985-03-09","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":6420},
 {"identifier":"gd1985-03-09.sbd.miller.104962.flac16","date":"1985-03-09","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":50248,"avg_rating":4.17},

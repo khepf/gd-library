@@ -1,7 +1,7 @@
 {
 "gd": [
-{"identifier":"gd1965-11-01.sbd.bershaw.5417.sbeok.shnf","date":"1965-11-01","venue":"various","coverage":"San Francisco, CA","downloads":94683,"avg_rating":3.94},
-{"identifier":"gd1966-11-00.FM.interview.ordon.sorochty.125586.flac16","date":"1966-11-01","venue":"KFRC studio","coverage":"San Francisco, CA","downloads":11307,"avg_rating":5},
+{"identifier":"gd1965-11-01.sbd.bershaw.5417.sbeok.shnf","date":"1965-11-01","venue":"various","coverage":"San Francisco, CA","downloads":94740,"avg_rating":3.94},
+{"identifier":"gd1966-11-00.FM.interview.ordon.sorochty.125586.flac16","date":"1966-11-01","venue":"KFRC studio","coverage":"San Francisco, CA","downloads":11342,"avg_rating":5},
 {"identifier":"gd1968-11-01.131661.sbd.restore.droncit.flac16","date":"1968-11-01","venue":"The Silver Dollar Fair","coverage":"Chico, CA","downloads":5321,"avg_rating":5},
 {"identifier":"gd1968-11-01.150968.sbd.eaton-latvala.miller.flac1644","date":"1968-11-01","venue":"The Silver Dollar Fair","coverage":"Chico, CA","downloads":3553,"avg_rating":5},
 {"identifier":"gd1968-11-01.sbd.axelrod.9580.shnf","date":"1968-11-01","venue":"Silver Dollar Fair","coverage":"Chico, CA","downloads":4642,"avg_rating":5},
@@ -31,7 +31,7 @@
 {"identifier":"gd79-11-01.sbd.clugston.5586.sbeok.shnf","date":"1979-11-01","venue":"Nassau Coliseum","coverage":"Uniondale, NY","downloads":17204,"avg_rating":4.42},
 {"identifier":"gd1985-11-01.126321.chasingwilma.flac24","date":"1985-11-01","venue":"Richmond Coliseum","coverage":"Richmond, VA","downloads":2824},
 {"identifier":"gd1985-11-01.134977.mtx.tobin.flac16","date":"1985-11-01","venue":"Richmond Coliseum","coverage":"Richmond, VA","downloads":10964,"avg_rating":4},
-{"identifier":"gd1985-11-01.134978.dts.tobin.flac16","date":"1985-11-01","venue":"Richmond Coliseum","coverage":"Richmond, VA","downloads":1610},
+{"identifier":"gd1985-11-01.134978.dts.tobin.flac16","date":"1985-11-01","venue":"Richmond Coliseum","coverage":"Richmond, VA","downloads":1620},
 {"identifier":"gd1985-11-01.134979.sur5-1.tobin.flac1648","date":"1985-11-01","venue":"Richmond Coliseum","coverage":"Richmond, VA","downloads":4970},
 {"identifier":"gd1985-11-01.151915.senn441.lamarre.miller.clugston.flac1648","date":"1985-11-01","venue":"Richmond Coliseum","coverage":"Richmond, VA","downloads":1516},
 {"identifier":"gd1985-11-01.151916.senn441.lamarre.miller.clugston.flac2496","date":"1985-11-01","venue":"Richmond Coliseum","coverage":"Richmond, VA","downloads":3420,"avg_rating":5},

@@ -1,7 +1,7 @@
 {
 "gd": [
 {"identifier":"gd1972-06-17.shure-sony.melton.115839.flac16","date":"1972-06-17","venue":"Hollywood Bowl","title":"Grateful Dead Live at Hollywood Bowl on 1972-06-17","downloads":24134,"avg_rating":5},
-{"identifier":"gd1972-06-17.shure.melton.miller.116272.flac16","date":"1972-06-17","venue":"Hollywood Bowl","coverage":"Hollywood, CA","downloads":165190,"avg_rating":4.71},
+{"identifier":"gd1972-06-17.shure.melton.miller.116272.flac16","date":"1972-06-17","venue":"Hollywood Bowl","coverage":"Hollywood, CA","downloads":165510,"avg_rating":4.71},
 {"identifier":"gd72-06-17.aud.hanno.16470.sbeok.shnf","date":"1972-06-17","venue":"Hollywood Bowl","coverage":"Hollywood, CA","downloads":38051,"avg_rating":3.72},
 {"identifier":"gd1975-06-17.143100.SonyECM-280.bertrando.dalton.sirmick.miller.flac1644","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":4176},
 {"identifier":"gd1975-06-17.143102.SonyECM-280.bertrando.dalton.sirmick.miller.fixed.flac1644","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":6161,"avg_rating":5},
@@ -12,7 +12,7 @@
 {"identifier":"gd1975-06-17.fob.menke.motb.97077.flac16","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":18947,"avg_rating":4.6},
 {"identifier":"gd1975-06-17.fob.menke.motb.97078.flac24","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":10715,"avg_rating":4.5},
 {"identifier":"gd1975-06-17.mtx.chappell.SB7.29465.flac16","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":12933,"avg_rating":4.67},
-{"identifier":"gd1975-06-17.mtx.dts.tobin.96162.flac16","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":6296},
+{"identifier":"gd1975-06-17.mtx.dts.tobin.96162.flac16","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":6303},
 {"identifier":"gd1975-06-17.mtx.menke.gems.97079.flac16","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":23754,"avg_rating":5},
 {"identifier":"gd1975-06-17.mtx.tobin.96148.flac16","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":56626,"avg_rating":5},
 {"identifier":"gd1975-06-17.sbd.GEMS.96125.flac16","date":"1975-06-17","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":23045,"avg_rating":4.25},
@@ -43,7 +43,7 @@
 {"identifier":"gd1991-06-17.134054.akg414btl-fob-dantepper.flac16","date":"1991-06-17","venue":"Giants Stadium","coverage":"East Rutherford, NJ","downloads":3431},
 {"identifier":"gd1991-06-17.135941.5-1.tobin.flac1648","date":"1991-06-17","venue":"Giants Stadium","coverage":"East Rutherford, NJ","downloads":3419,"avg_rating":5},
 {"identifier":"gd1991-06-17.135942.mtx.tobin.flac16","date":"1991-06-17","venue":"Giants Stadium","coverage":"East Rutherford, NJ","downloads":3676,"avg_rating":4.67},
-{"identifier":"gd1991-06-17.135943.dts.tobin.flac16","date":"1991-06-17","venue":"Giants Stadium","coverage":"East Rutherford, NJ","downloads":2332},
+{"identifier":"gd1991-06-17.135943.dts.tobin.flac16","date":"1991-06-17","venue":"Giants Stadium","coverage":"East Rutherford, NJ","downloads":2344},
 {"identifier":"gd1991-06-17.137545.sbd.miller.flac24","date":"1991-06-17","venue":"Giants Stadium","coverage":"East Rutherford, NJ","downloads":7449,"avg_rating":5},
 {"identifier":"gd1991-06-17.137547.sbd.miller.flac16","date":"1991-06-17","venue":"Giants Stadium","coverage":"East Rutherford, NJ","downloads":5304},
 {"identifier":"gd1991-06-17.150371.FOB.Schoeps.Brotman.Metchick.Miller.Noel.t-flac1648","date":"1991-06-17","venue":"Giants Stadium","coverage":"East Rutherford, NJ","downloads":1619},

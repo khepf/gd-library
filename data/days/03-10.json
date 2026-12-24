@@ -1,6 +1,6 @@
 {
 "gd": [
-{"identifier":"gd1966-03-10.136655.sbd.sirmick.flac16","date":"1966-03-10","venue":"Unknown","coverage":"Los Angeles, CA","downloads":6331,"avg_rating":4},
+{"identifier":"gd1966-03-10.136655.sbd.sirmick.flac16","date":"1966-03-10","venue":"Unknown","coverage":"Los Angeles, CA","downloads":6341,"avg_rating":4},
 {"identifier":"gd1981-03-10.131563.senn421.wise.minches.flac16","date":"1981-03-10","venue":"Madison Square Garden","coverage":"New York, NY","downloads":2633},
 {"identifier":"gd1981-03-10.131564.senn421.wise.minches.flac24","date":"1981-03-10","venue":"Madison Square Garden","coverage":"New York, NY","downloads":2650},
 {"identifier":"gd1981-03-10.152636.nak500.vita.miller.clugston.flac1648","date":"1981-03-10","venue":"Madison Square Garden","coverage":"New York, NY","downloads":1169},
@@ -18,6 +18,8 @@
 {"identifier":"gd81-03-10.glassberg.wise.7630.sbeok.shnf","date":"1981-03-10","venue":"Madison Square Garden","coverage":"New York, NY","downloads":70726,"avg_rating":4.2},
 {"identifier":"gd1985-03-10.176254.sennheiser.blend.terry.miller.clugston.flac1648","date":"1985-03-10","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":500,"avg_rating":4},
 {"identifier":"gd1985-03-10.176255.sennheiser.blend.terry.miller.clugston.flac2496","date":"1985-03-10","venue":"Berkeley Community Theater","coverage":"Berkeley, CA","downloads":790},
+{"identifier":"gd1985-03-10.180668.akg.c414eb.wiseman.miller.clugston.flac1648","date":"1985-03-10","venue":"Berkeley Community Theater","coverage":"Berkeley, CA"},
+{"identifier":"gd1985-03-10.180669.akg.c414eb.wiseman.miller.clugston.flac2496","date":"1985-03-10","venue":"Berkeley Community Theater","coverage":"Berkeley, CA"},
 {"identifier":"gd1985-03-10.all.aud-ty.96630.flac1644","date":"1985-03-10","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":5917,"avg_rating":4},
 {"identifier":"gd1985-03-10.nak300.holtz.JAZ.96594.flac16","date":"1985-03-10","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":8225,"avg_rating":4.25},
 {"identifier":"gd1985-03-10.senn.pa-deli.mike.83219.flac16","date":"1985-03-10","venue":"Berkeley Community Theatre","coverage":"Berkeley, CA","downloads":8034,"avg_rating":4},

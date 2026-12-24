@@ -1,6 +1,6 @@
 {
 "gd": [
-{"identifier":"gd1969-12-12.141917.sbd.composite.gastwirt.miller.clugston.flac1644","date":"1969-12-12","venue":"Thelma Theater","coverage":"Los Angeles, CA","downloads":8497,"avg_rating":3.5},
+{"identifier":"gd1969-12-12.141917.sbd.composite.gastwirt.miller.clugston.flac1644","date":"1969-12-12","venue":"Thelma Theater","coverage":"Los Angeles, CA","downloads":8452,"avg_rating":3.5},
 {"identifier":"gd1969-12-12.sbd.clugston.2247.shnf","date":"1969-12-12","venue":"Thelma Theater","coverage":"Los Angeles, CA","downloads":14928,"avg_rating":4.71},
 {"identifier":"gd69-12-12.sbd.gerland.10988.sbeok.shnf","date":"1969-12-12","venue":"Thelma Theater","coverage":"Los Angeles, CA","downloads":57102,"avg_rating":4.46},
 {"identifier":"gd1970-12-12.151894.aud.partial.taback.flac16","date":"1970-12-12","venue":"Santa Rosa Fairgrounds","title":"Grateful Dead Live at Santa Rosa Fairgrounds on 1970-12-12","downloads":2458},
@@ -42,7 +42,7 @@
 {"identifier":"gd1990-12-12.AKG451.Darby.120136.Flac2448","date":"1990-12-12","venue":"McNichols Sports Arena","coverage":"Denver, CO","downloads":1975},
 {"identifier":"gd1990-12-12.AKG451.Darby.120137.Flac1644","date":"1990-12-12","venue":"McNichols Sports Arena","coverage":"Denver, CO","downloads":4344,"avg_rating":5},
 {"identifier":"gd1990-12-12.aud-patched.tobin.87660.sbeok.flac","date":"1990-12-12","venue":"McNichols Arena","coverage":"Denver, CO","downloads":3969,"avg_rating":5},
-{"identifier":"gd1990-12-12.dts.tobin.87696.sbeok.flac","date":"1990-12-12","venue":"McNichols Arena","coverage":"Denver, CO","downloads":1290},
+{"identifier":"gd1990-12-12.dts.tobin.87696.sbeok.flac","date":"1990-12-12","venue":"McNichols Arena","coverage":"Denver, CO","downloads":1295},
 {"identifier":"gd1990-12-12.mtx.tobin.87659.sbeok.flac16","date":"1990-12-12","venue":"McNichols Arena","coverage":"Denver, CO","downloads":4705,"avg_rating":4},
 {"identifier":"gd1990-12-12.sbd-set1.miller.87461.sbeok.flac16","date":"1990-12-12","venue":"McNichols Arena","coverage":"Denver, CO","downloads":2513},
 {"identifier":"gd1990-12-12.sbd-set2.gems.87372.sbeok.flac16","date":"1990-12-12","venue":"McNichols Arena","coverage":"Denver, CO","downloads":3254},
