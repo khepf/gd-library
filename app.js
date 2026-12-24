@@ -696,27 +696,13 @@
     return years;
   }
 
-  // Which bands a wall shows. The Grateful Dead and Jerry Garcia tabs switch on and off:
-  // both on is the combined wall ("all"), neither is "none" (just the Favorites box).
+  // A wall: one of the bands, both ("all"), or "none" (just the Favorites box; only reachable from an old saved link)
   const isWall = (k) => !!ARTISTS[k] || k === "none";
-  const bandsOf = (k) => ({ gd: k === "gd" || k === "all", jg: k === "jg" || k === "all" });
-  const wallOf = ({ gd, jg }) => (gd && jg ? "all" : gd ? "gd" : jg ? "jg" : "none");
 
-  // the wall's tabs: the two band switches, then Songs, Game, today's date and Random
+  // the wall's tabs: Grateful Dead, Jerry Garcia, Both, then Songs, Game, today's date and Random
   function setTab(tab) {
     document.querySelectorAll(".artist-switch a[data-artist]").forEach((link) =>
       link.classList.toggle("active", link.dataset.artist === tab));
-    // On a wall, each band tab is lit if it's on and its link flips it. Elsewhere (Songs, Game) none is lit,
-    // and a band tab goes back to the wall you left with that band switched on.
-    const onWall = isWall(tab);
-    const now = bandsOf(onWall ? tab : lastBand);
-    document.querySelectorAll(".artist-switch a[data-band]").forEach((link) => {
-      const band = link.dataset.band, on = onWall && now[band];
-      link.classList.toggle("active", on);
-      link.setAttribute("aria-pressed", String(on));
-      link.href = `#/${wallOf({ ...now, [band]: onWall ? !now[band] : true })}`;
-      link.title = onWall ? `${on ? "Hide" : "Show"} ${ARTISTS[band].name} shows` : `Back to the ${ARTISTS[band].name} wall`;
-    });
     document.body.dataset.artist = tab;
     $("#songPanel").classList.toggle("hidden", tab !== "songs");
     $("#gamePanel").classList.toggle("hidden", tab !== "game");
@@ -788,7 +774,7 @@
     if (!a) { // neither band switched on: only the Favorites box
       const shelf = el("div", "shelf");
       shelf.append(favBox());
-      shelves.append(shelf, el("p", "wall-hint", "Switch on Grateful Dead or Jerry Garcia to see the years."));
+      shelves.append(shelf, el("p", "wall-hint", "Pick Grateful Dead, Jerry Garcia or Both to see the years."));
       return;
     }
     // the Favorites box comes first, then one box per year, filling each shelf in turn
@@ -1282,7 +1268,6 @@
     $("#cassBand").textContent = rec.project ? rec.project.name : ARTISTS[artist].name;
     $("#jDate").textContent = fmtLongDate(show.date);
     $("#jVenue").textContent = (rec.project ? `${rec.project.name} — ` : "") + (where.join(" — ") || "Unknown venue");
-    $("#archiveLink").href = `https://archive.org/details/${rec.id}`;
     if (!sameShow) fillSourceSelect(show);
     $("#sourceSelect").value = rec.id;
     updateFavBtn();

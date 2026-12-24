@@ -670,17 +670,36 @@ button { font: inherit; cursor: pointer; }
   max-height: calc(100vh - 28px);
   overflow: auto;
   border-radius: 14px;
-  padding: 18px 22px 20px;
+  padding: 16px 22px 14px;
+  /* a portable recorder: brushed champagne aluminium in a black plastic shell */
   background:
-    repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px),
-    linear-gradient(#cfcfcb, #a9a9a4 45%, #8e8e89);
+    repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 1px, transparent 1px 2px, rgba(0,0,0,.025) 2px 3px),
+    linear-gradient(#ddd7ca, #c4bdad 45%, #aaa392);
+  border: 6px solid #1c1c1c;
   color: #222;
-  box-shadow: 0 30px 70px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.7), inset 0 -3px 0 rgba(0,0,0,.25);
+  box-shadow: 0 30px 70px rgba(0,0,0,.7), 0 0 0 1px #444,
+    inset 0 1px 0 rgba(255,255,255,.75), inset 0 -3px 0 rgba(0,0,0,.25);
   animation: deckIn .3s cubic-bezier(.2,.9,.3,1.2);
 }
 @keyframes deckIn { from { transform: translateY(30px) scale(.97); opacity: 0; } }
 
 .deck-top { display: flex; }
+
+/* speaker grille: perforated metal, with a black nameplate on the right */
+.grille {
+  height: 52px; border-radius: 6px;
+  display: flex; align-items: center; justify-content: flex-end; padding: 0 14px;
+  background:
+    radial-gradient(circle, #241f19 0 1.3px, transparent 1.8px) 0 0 / 6px 6px,
+    linear-gradient(#b9b2a2, #a39c8b);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,.45), inset 0 -1px 0 rgba(255,255,255,.3), 0 1px 0 rgba(255,255,255,.6);
+}
+.nameplate {
+  background: linear-gradient(#2a2a2a, #111); color: #eee;
+  font: italic 700 .85rem/1 "Helvetica Neue", Arial, sans-serif; letter-spacing: 2px;
+  padding: 5px 10px; border-radius: 2px;
+  box-shadow: 0 0 0 1px #777, 0 1px 2px rgba(0,0,0,.6);
+}
 /* deck name (artist-year) glows in the middle of the LCD's top row */
 .brand { letter-spacing: 2px; white-space: nowrap; }
 .brand b { font-weight: inherit; }
@@ -707,20 +726,23 @@ button { font: inherit; cursor: pointer; }
 @media (min-width: 761px) {
   .deck { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px 18px; }
   .deck-middle { display: contents; }
-  .deck-top { grid-column: 1; grid-row: 1; }
-  .door { grid-column: 1; grid-row: 2; }
+  .grille { grid-column: 1 / -1; grid-row: 1; }
+  .deck-top { grid-column: 1; grid-row: 2; }
+  .door { grid-column: 1; grid-row: 3; }
   .deck .jcard { /* .deck for specificity: the base .jcard rule further down caps max-height */
-    grid-column: 2; grid-row: 1 / span 2;
+    grid-column: 2; grid-row: 2 / span 2;
     max-height: none;
     contain: size; /* the long track list mustn't grow the row: fill the LCD + cassette height and scroll */
   }
-  .deck-bottom { grid-column: 1 / -1; grid-row: 3; }
+  .deck-bottom { grid-column: 1 / -1; grid-row: 4; }
 }
 /* stacked layout: cassette, then the keys and sliders, then the J-card track list.
    .deck-middle steps aside (display: contents) so its children can be ordered alongside .deck-bottom. */
 @media (max-width: 760px) {
   .deck { display: flex; flex-direction: column; gap: 14px; }
-  .deck-top, .door, .deck-bottom, .jcard { flex-shrink: 0; } /* the deck scrolls; nothing gets squashed */
+  .grille, .deck-top, .door, .deck-bottom, .jcard { flex-shrink: 0; } /* the deck scrolls; nothing gets squashed */
+  .grille { height: 30px; }
+  .nameplate { font-size: .7rem; padding: 4px 8px; }
   .deck-middle { display: contents; }
   .door { order: 1; }
   .deck-bottom { order: 2; }
@@ -728,18 +750,31 @@ button { font: inherit; cursor: pointer; }
 }
 
 /* cassette door */
+/* a black-framed smoked window, a printed white line around it, the AUTO STOP badge
+   at its top-left corner and the model legend at the bottom right */
 .door {
-  background: linear-gradient(#1c1c1c, #2a2a2a);
-  border-radius: 10px;
-  padding: 16px;
-  box-shadow: inset 0 4px 14px rgba(0,0,0,.9), 0 1px 0 rgba(255,255,255,.5);
+  background: linear-gradient(#141414, #222);
+  border: 3px solid #0b0b0b;
+  border-radius: 6px;
+  padding: 24px 18px;
+  box-shadow: inset 0 4px 14px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.35), 0 2px 3px rgba(0,0,0,.4);
   position: relative;
   display: flex; align-items: center; justify-content: center;
 }
+.door::before { /* printed white frame line */
+  content: ""; position: absolute; inset: 9px; pointer-events: none;
+  border: 1.5px solid rgba(235,235,230,.7); border-radius: 3px;
+}
 .door::after { /* smoked glass reflection */
-  content: ""; position: absolute; inset: 0; border-radius: 10px; pointer-events: none;
+  content: ""; position: absolute; inset: 0; border-radius: 4px; pointer-events: none; z-index: 2;
   background: linear-gradient(115deg, rgba(255,255,255,.14), transparent 35%, transparent 70%, rgba(255,255,255,.06));
 }
+.door-badge, .door-legend {
+  position: absolute; z-index: 1; pointer-events: none;
+  font: 700 .6rem/1 "Helvetica Neue", Arial, sans-serif; letter-spacing: 1px; color: #eee;
+}
+.door-badge { top: 4px; left: 20px; background: #141414; border: 1.5px solid #eee; padding: 2px 4px; }
+.door-legend { bottom: 4px; right: 20px; background: #1a1a1a; padding: 0 4px; font-weight: 600; letter-spacing: 1.5px; }
 .cassette {
   width: 100%; max-width: 440px; aspect-ratio: 1.6;
   /* moulded plastic: a faint stipple, lit from the upper left */
@@ -1115,41 +1150,93 @@ button { font: inherit; cursor: pointer; }
 .tracklist .muted { color: #6b5d43; cursor: default; }
 
 /* piano keys */
-.deck-bottom { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: flex-end; justify-content: space-between; }
+.deck-bottom { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; }
+/* a black strip with each key's name printed above it; only the cap (span) moves when pressed */
 .keys {
-  display: flex; flex-wrap: wrap; gap: 10px 3px; /* row gap leaves room for the raised keys' travel */
-  max-width: 456px; /* seven keys to a row; EJECT gets the row below to itself */
-  background: #1c1c1c; padding: 4px; border-radius: 6px;
-  box-shadow: inset 0 2px 6px #000, 0 1px 0 rgba(255,255,255,.5);
+  display: flex; flex-wrap: wrap; gap: 10px 4px; /* row gap leaves room for the raised caps' travel */
+  max-width: 472px; /* seven keys to a row; EJECT gets the row below to itself */
+  background: linear-gradient(#1f1f1f, #121212); padding: 6px 7px 8px; border-radius: 4px;
+  box-shadow: inset 0 2px 6px #000, 0 0 0 1px rgba(0,0,0,.5), 0 1px 0 rgba(255,255,255,.55);
 }
 .key {
-  width: 60px; height: 64px;
-  border: 0; border-radius: 3px 3px 6px 6px;
-  background: linear-gradient(#f2f2ee, #cfcfc9 70%, #b5b5ae);
-  color: #222;
-  font-family: "VT323", monospace; font-size: .95rem; letter-spacing: 1px;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  box-shadow: 0 6px 0 #77776f, 0 7px 4px rgba(0,0,0,.6);
+  width: 60px; padding: 0;
+  border: 0; background: none; color: #222;
+  display: flex; flex-direction: column; align-items: stretch; gap: 9px;
+}
+.key em { /* the printed label */
+  font: normal 600 .62rem/1 "Helvetica Neue", Arial, sans-serif; letter-spacing: .5px;
+  color: #e6e6df; text-align: center; white-space: nowrap;
+}
+.key span { /* the cap: square, glossy pale-grey plastic */
+  height: 40px;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: system-ui, sans-serif; font-size: 1rem; color: #3a3a3a;
+  border-radius: 2px 2px 4px 4px;
+  background:
+    linear-gradient(rgba(255,255,255,.7), rgba(255,255,255,0) 45%),
+    linear-gradient(#ecebe6, #cfcec8 70%, #b9b8b1);
+  box-shadow: 0 6px 0 #6f6f69, 0 7px 4px rgba(0,0,0,.7), inset 0 0 0 1px rgba(0,0,0,.12);
   transform: translateY(-6px);
   transition: transform .06s, box-shadow .06s;
 }
-.key span { font-family: system-ui, sans-serif; font-size: 1.1rem; }
-.key:active, .key.down {
+.key:active span, .key.down span {
   transform: translateY(-1px);
-  box-shadow: 0 1px 0 #77776f, 0 2px 2px rgba(0,0,0,.6);
-  background: linear-gradient(#deded8, #c2c2bb);
+  box-shadow: 0 1px 0 #6f6f69, 0 2px 2px rgba(0,0,0,.7), inset 0 0 0 1px rgba(0,0,0,.12);
+  background: linear-gradient(#dcdbd5, #c1c0b9);
 }
-#kPlay.down span { color: #2e9e3a; }
+/* PLAY carries the recorder's one orange cap */
+#kPlay span { color: #fff6e8; background: linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,0) 45%), linear-gradient(#f39a3c, #e07a1c 70%, #c4630f); box-shadow: 0 6px 0 #8f4508, 0 7px 4px rgba(0,0,0,.7); }
+#kPlay:active span, #kPlay.down span { background: linear-gradient(#e3832a, #c86a14); box-shadow: 0 1px 0 #8f4508, 0 2px 2px rgba(0,0,0,.7); }
 #kPause.down span { color: #d68a00; }
-#kEject span { color: #444; }
-/* one long bar across the bottom of the keys */
-#kEject { flex: 1 1 100%; width: auto; height: 30px; flex-direction: row; gap: 8px; }
-@media (max-width: 560px) { .key { width: 48px; font-size: .75rem; } }
+/* one long bar across the bottom of the keys, its label on the cap */
+#kEject { flex: 1 1 100%; width: auto; }
+#kEject span { height: 26px; color: #444; }
+#kEject em { color: #333; font-size: .7rem; letter-spacing: 1.5px; }
+@media (max-width: 560px) { .key { width: 48px; } .key em { font-size: .55rem; letter-spacing: 0; } }
 
-.sliders { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 220px; font-family: "VT323", monospace; font-size: 1.1rem; }
-.sliders label { display: flex; align-items: center; gap: 10px; }
-.sliders input[type=range] { flex: 1; accent-color: #c0392b; }
-.archive-link { align-self: flex-end; color: #333; font-size: .95rem; }
+.sliders { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 220px; font: 600 .72rem "Helvetica Neue", Arial, sans-serif; letter-spacing: 1px; color: #2a2a2a; }
+.sliders label { display: grid; grid-template-columns: 3.2em 1fr; align-items: center; gap: 10px; } /* fixed label column lines the two sliders up */
+/* faders: a black slot cut into the aluminium, a grey plastic cap like the piano keys,
+   and a scale printed underneath (ticks line up with the cap's travel: inset by half its width) */
+.sliders input[type=range] {
+  --cap: 14px;
+  -webkit-appearance: none; appearance: none;
+  min-width: 0; height: 28px; margin: 0; cursor: pointer;
+  background: /* % here is of the scale's own width, which is one tick wider than the cap's travel */
+    repeating-linear-gradient(90deg, #4a4538 0 1px, transparent 1px calc((100% - 1px) / 10))
+      calc(var(--cap) / 2) 100% / calc(100% - var(--cap) + 1px) 4px no-repeat;
+}
+.sliders input[type=range]:focus-visible { outline: 2px solid #e07a1c; outline-offset: 2px; border-radius: 2px; }
+.sliders input[type=range]::-webkit-slider-runnable-track {
+  height: 6px; border-radius: 3px;
+  background: linear-gradient(#050505, #222);
+  box-shadow: inset 0 1px 2px #000, 0 1px 0 rgba(255,255,255,.55);
+}
+.sliders input[type=range]::-moz-range-track {
+  height: 6px; border-radius: 3px;
+  background: linear-gradient(#050505, #222);
+  box-shadow: inset 0 1px 2px #000, 0 1px 0 rgba(255,255,255,.55);
+}
+.sliders input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: var(--cap); height: 22px; margin-top: -8px; /* centre on the 6px slot */
+  border: 0; border-radius: 2px;
+  /* a dark grip line across the middle of a glossy cap */
+  background:
+    linear-gradient(90deg, transparent 0 calc(50% - 1px), #3a3a3a calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)) 0 50% / 100% 60% no-repeat,
+    linear-gradient(rgba(255,255,255,.7), rgba(255,255,255,0) 50%),
+    linear-gradient(#ecebe6, #c9c8c1 70%, #a9a8a1);
+  box-shadow: 0 2px 0 #6f6f69, 0 3px 3px rgba(0,0,0,.55), inset 0 0 0 1px rgba(0,0,0,.18);
+}
+.sliders input[type=range]::-moz-range-thumb {
+  width: var(--cap); height: 22px;
+  border: 0; border-radius: 2px;
+  background:
+    linear-gradient(90deg, transparent 0 calc(50% - 1px), #3a3a3a calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)) 0 50% / 100% 60% no-repeat,
+    linear-gradient(rgba(255,255,255,.7), rgba(255,255,255,0) 50%),
+    linear-gradient(#ecebe6, #c9c8c1 70%, #a9a8a1);
+  box-shadow: 0 2px 0 #6f6f69, 0 3px 3px rgba(0,0,0,.55), inset 0 0 0 1px rgba(0,0,0,.18);
+}
 
 /* ---------------- SMALL SCREENS ---------------- */
 @media (max-width: 700px) {
@@ -1172,14 +1259,19 @@ button { font: inherit; cursor: pointer; }
   .crate-inner { padding: 10px; }
 
   .player-overlay { padding: 0; align-items: stretch; }
-  .deck { border-radius: 0; max-height: 100vh; max-height: 100dvh; padding: 12px; }
+  .deck { border-radius: 0; border-width: 0 4px; max-height: 100vh; max-height: 100dvh; padding: 12px; }
   .deck-middle { margin: 12px 0; gap: 12px; }
-  .door { padding: 10px; }
+  .door { padding: 20px 12px; }
+  .door::before { inset: 7px; }
+  .door-badge { left: 14px; top: 2px; }
+  .door-legend { right: 14px; bottom: 2px; }
   .jcard { max-height: 45vh; }
   .keys { width: 100%; max-width: none; justify-content: space-between; }
-  .key { flex: 1; width: auto; min-width: 0; height: 58px; }
+  .key { flex: 1; width: auto; min-width: 0; }
+  .key span { height: 36px; }
+  #kEject span { height: 26px; }
 }
 @media (max-width: 400px) {
-  .key { font-size: .7rem; letter-spacing: 0; }
-  .key span { font-size: .95rem; }
+  .key em { font-size: .5rem; }
+  .key span { font-size: .9rem; }
 }

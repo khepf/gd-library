@@ -51,8 +51,9 @@
         </div>
         <h1>Jerry Tapes<span class="tld">.net</span></h1>
         <nav class="artist-switch" aria-label="Choose artist">
-          <a href="#/gd" data-band="gd" class="band-toggle">Grateful Dead</a
-          ><a href="#/jg" data-band="jg" class="band-toggle">Jerry Garcia</a
+          <a href="#/gd" data-artist="gd">Grateful Dead</a
+          ><a href="#/jg" data-artist="jg">Jerry Garcia</a
+          ><a href="#/all" data-artist="all">Both</a
           ><a href="#/songs" data-artist="songs">Songs</a
           ><a href="#/game" data-artist="game">Game</a
           ><a id="todayLink" href="#/today" data-artist="today" title="Shows played on today's date">Today</a
@@ -142,6 +143,8 @@
       aria-label="Cassette player"
     >
       <div class="deck">
+        <!-- speaker grille with the maker's nameplate -->
+        <div class="grille" aria-hidden="true"><span class="nameplate">JERRY TAPES</span></div>
         <div class="deck-top">
           <div class="lcd">
             <div class="lcd-row">
@@ -161,6 +164,8 @@
         <div class="deck-middle">
           <!-- cassette door -->
           <div class="door">
+            <span class="door-badge" aria-hidden="true">AUTO STOP</span>
+            <span class="door-legend" aria-hidden="true">CASSETTE TAPE RECORDER</span>
             <div class="cassette" id="cassette">
               <div class="cass-label">
                 <div class="cass-label-top">
@@ -230,37 +235,30 @@
 
         <div class="deck-bottom">
           <div class="keys" role="group" aria-label="Transport controls">
-            <button
-              class="key"
-              id="kPrev"
-              title="Rewind to previous song (&larr;)"
-            >
-              <span>&#9664;&#9664;</span>REW
+            <!-- each key: its label printed on the strip above (em), then the cap itself (span) -->
+            <button class="key" id="kPrev" title="Rewind to previous song (&larr;)">
+              <em>REW</em><span>&#9664;&#9664;</span>
             </button>
             <button class="key" id="kBack30" title="Back 30 seconds (Shift+&larr;)">
-              <span>&#8634;</span>&minus;30s
+              <em>&minus;30s</em><span>&#8634;</span>
             </button>
             <button class="key" id="kPlay" title="Play (Space)">
-              <span>&#9654;</span>PLAY
+              <em>PLAY</em><span>&#9654;</span>
             </button>
             <button class="key" id="kPause" title="Pause (Space)">
-              <span>&#10074;&#10074;</span>PAUSE
+              <em>PAUSE</em><span>&#10074;&#10074;</span>
             </button>
             <button class="key" id="kStop" title="Stop">
-              <span>&#9632;</span>STOP
+              <em>STOP</em><span>&#9632;</span>
             </button>
             <button class="key" id="kFwd30" title="Forward 30 seconds (Shift+&rarr;)">
-              <span>&#8635;</span>+30s
+              <em>+30s</em><span>&#8635;</span>
             </button>
-            <button
-              class="key"
-              id="kNext"
-              title="Fast-forward to next song (&rarr;)"
-            >
-              <span>&#9654;&#9654;</span>F.FWD
+            <button class="key" id="kNext" title="Fast-forward to next song (&rarr;)">
+              <em>F.FWD</em><span>&#9654;&#9654;</span>
             </button>
             <button class="key" id="kEject" title="Eject (Esc)">
-              <span>&#9167;</span>EJECT
+              <span>&#9167;<em>EJECT</em></span>
             </button>
           </div>
           <div class="sliders">
@@ -272,14 +270,6 @@
               >VOL
               <input id="volume" type="range" min="0" max="100" value="85" />
             </label>
-            <a
-              id="archiveLink"
-              class="archive-link"
-              href="#"
-              target="_blank"
-              rel="noopener"
-              >view on archive.org &nearr;</a
-            >
           </div>
         </div>
       </div>
