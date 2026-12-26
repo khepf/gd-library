@@ -648,6 +648,35 @@
   };
 
   // ---------------------------------------------------------
+  // CONTINUE LISTENING — the last tape played and where it was, kept in localStorage.
+  //   { artist, id, date, venue, url, title, time }   (url is the song's file)
+  // ---------------------------------------------------------
+  const RESUME_KEY = "gdvault:resume";
+  const resume = {
+    get() {
+      try {
+        const r = JSON.parse(localStorage.getItem(RESUME_KEY) || "null");
+        return r && r.id && r.url && r.date && ARTISTS[r.artist] ? r : null;
+      } catch { return null; }
+    },
+    save() {
+      if (!player.started || !player.show || !player.rec || !player.tracks.length) return;
+      const pos = position();
+      const t = player.tracks[pos.i];
+      if (!t) return;
+      const { date, venue } = player.show;
+      try {
+        localStorage.setItem(RESUME_KEY, JSON.stringify({
+          artist: player.artist, id: player.rec.id, date, venue, url: t.url, title: t.title, time: Math.floor(pos.t),
+        }));
+      } catch { /* quota */ }
+    },
+    clear() { try { localStorage.removeItem(RESUME_KEY); } catch { /* ignore */ } },
+  };
+  // a tape's address in its own year's box
+  const tapeHash = (artist, date, id) => `#/${artist}/${date.slice(0, 4)}/${date}/${encodeURIComponent(id)}`;
+
+  // ---------------------------------------------------------
   // little mechanical "clunk" for the piano keys (WebAudio, no assets)
   // ---------------------------------------------------------
   let actx;
@@ -773,12 +802,12 @@
     shelves.innerHTML = "";
     if (!a) { // neither band switched on: only the Favorites box
       const shelf = el("div", "shelf");
-      shelf.append(favBox());
+      shelf.append(favBox(), ...resumeTape());
       shelves.append(shelf, el("p", "wall-hint", "Pick Grateful Dead, Jerry Garcia or Both to see the years."));
       return;
     }
-    // the Favorites box comes first, then one box per year, filling each shelf in turn
-    const boxes = [favBox()];
+    // the Favorites box comes first, then the tape to continue (if any), then one box per year, filling each shelf in turn
+    const boxes = [favBox(), ...resumeTape()];
     for (const y of yearsOf(artist)) {
       const r = hash(artist + "box" + y);
       const b = el("button", "box");
@@ -876,6 +905,29 @@
     b.append(front);
     b.addEventListener("click", () => { location.hash = "#/favs"; });
     return b;
+  }
+
+  // the last tape played, left out on the shelf: click to pick it up where it stopped.
+  // An array, empty when there's nothing to continue.
+  function resumeTape() {
+    const r = resume.get();
+    if (!r) return [];
+    const b = el("button", "resume-tape");
+    const at = `${r.title}, ${fmtTime(r.time)}`;
+    b.setAttribute("aria-label", `Continue listening: ${ARTISTS[r.artist].name}, ${fmtLongDate(r.date)}, ${at}`);
+    b.title = [`Continue listening`, fmtLongDate(r.date), r.venue, at].filter(Boolean).join("\n");
+    const label = el("div", "rt-label");
+    label.style.background = labelArt(`${r.artist}|${r.date}`);
+    const reels = el("div", "rt-reels");
+    reels.append(el("i"), el("i"));
+    label.append(el("div", "rt-date", fmtDate(r.date)), reels);
+    b.append(label, el("div", "rt-go", "▶ Continue"));
+    b.addEventListener("click", () => {
+      if (player.rec && player.rec.id === r.id) { if (audio.paused) play(); } // still in the deck
+      else player.start = { id: r.id, url: r.url, time: r.time };
+      location.hash = tapeHash(r.artist, r.date, r.id);
+    });
+    return [b];
   }
 
   // ---------------------------------------------------------
@@ -1199,6 +1251,8 @@
     index: 0,
     loadToken: 0,
     cue: null, // regex for the song to start on, when opened from a song search
+    started: false, // this tape has actually played, so it's worth keeping in the mini player and resuming later
+    home: "", // the hash this tape was opened at, for reopening the deck from the mini player
     start: null, // { id, url, time }: start this recording at that song and second and play, when opened from the game
     gapless: false, // this tape streams through `gapless` (see gapless.js) rather than one file at a time
   };
@@ -1228,7 +1282,11 @@
   }
   function seekTo(t) {
     if (player.gapless) gapless.seek(player.index, t);
-    else audio.currentTime = t;
+    else if (audio.readyState < 1) {
+      // iOS ignores a seek made before the file's length is known, so wait for it
+      const src = audio.src;
+      audio.addEventListener("loadedmetadata", () => { if (audio.src === src) audio.currentTime = t; }, { once: true });
+    } else audio.currentTime = t;
   }
   // highlight song i on the J-card and show it on the LCD
   function showTrack(i) {
@@ -1244,8 +1302,25 @@
     artist = show.artist || artist; // shows in the combined box carry their own band
     $("#player").classList.remove("hidden");
     const rec = show.recordings.find((r) => r.id === recId) || show.recordings[0];
-    if (player.rec && player.rec.id === rec.id) return; // already loaded
+    updateMini();
+    const from = player.home;
+    // a tape in the Favorites box is gone from there once its star is, so go by its own year instead
+    player.home = location.hash.startsWith("#/favs") ? tapeHash(artist, show.date, rec.id) : location.hash;
+    if (player.rec && player.rec.id === rec.id) { // already loaded
+      if (!player.tracks.length) return; // still threading
+      player.start = null;
+      // picked from a song's box while already in the deck: wind it to that song
+      if (player.cue && from !== player.home && !player.cue.test(player.tracks[player.index].title)) {
+        const at = player.tracks.findIndex((t) => player.cue.test(t.title));
+        if (at >= 0) loadTrack(at, !audio.paused);
+      }
+      setPage(jcard.page); // bring the current song into view on the J-card
+      $(".deck").scrollTop = 0;
+      return;
+    }
 
+    resume.save(); // the tape being swapped out
+    player.started = false;
     const sameShow = player.show === show;
     player.artist = artist;
     player.show = show;
@@ -1321,13 +1396,41 @@
   }
 
   function closePlayer() {
+    resume.save();
+    player.started = false;
     stopAudio(true);
     player.show = null;
     player.rec = null;
     player.loadToken++;
     $("#player").classList.add("hidden");
+    updateMini();
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = null;
   }
+
+  // ---------------------------------------------------------
+  // MINI PLAYER — leaving the deck for the wall or a box keeps the tape rolling in a bar
+  // along the bottom. A tape that never played is just put away.
+  // ---------------------------------------------------------
+  function stowPlayer() {
+    if (!player.show) return;
+    if (!player.started && audio.paused) { closePlayer(); return; }
+    resume.save(); // so the wall shows where it is now
+    $("#player").classList.add("hidden");
+    updateMini();
+  }
+  function updateMini() {
+    const on = !!player.show && $("#player").classList.contains("hidden");
+    $("#mini").classList.toggle("hidden", !on);
+    document.body.classList.toggle("has-mini", on);
+    if (on) $("#miniShow").textContent = [fmtDate(player.show.date), player.show.venue].filter(Boolean).join(" · ");
+  }
+  $("#miniOpen").addEventListener("click", () => { location.hash = player.home; });
+  $("#miniPlay").addEventListener("click", () => { clunk(); audio.paused ? play() : pause(); });
+  $("#miniEject").addEventListener("click", () => {
+    clunk();
+    closePlayer();
+    if (!$("#wall").classList.contains("hidden") && wallArtist) renderWall(wallArtist); // refresh the tape to continue
+  });
 
   function updateFavBtn() {
     const on = !!player.rec && favs.has(player.rec.id);
@@ -1571,16 +1674,20 @@
     seekTo(Math.max(0, to));
   }
 
-  function eject() {
-    closePlayer();
+  // back to the box the tape came from; the router keeps the tape playing in the mini player
+  function minimize() {
     const [, artist, year] = location.hash.split("/");
     location.hash = year ? `#/${artist}/${year}` : `#/${artist || DEFAULT_ARTIST}`;
+  }
+  function eject() {
+    closePlayer();
+    minimize();
   }
 
   function lcd(track, time, title) {
     if (track !== undefined) $("#lcdTrack").textContent = track;
-    if (time !== undefined) $("#lcdTime").textContent = time;
-    if (title !== undefined) $("#lcdTitle").textContent = title;
+    if (time !== undefined) $("#lcdTime").textContent = $("#miniTime").textContent = time;
+    if (title !== undefined) $("#lcdTitle").textContent = $("#miniTitle").textContent = title;
   }
 
   function setReels(progress) {
@@ -1599,6 +1706,8 @@
     const playing = !audio.paused && !audio.ended;
     $("#cassette").parentElement.classList.toggle("playing", playing);
     $("#kPlay").classList.toggle("down", playing);
+    $("#miniPlay").textContent = playing ? "❚❚" : "▶";
+    $("#miniPlay").setAttribute("aria-label", playing ? "Pause" : "Play");
     $("#kPause").classList.toggle("down", !playing && audio.currentTime > 0);
     if ("mediaSession" in navigator) navigator.mediaSession.playbackState = playing ? "playing" : "paused";
     if (playing && meter.analyser) {
@@ -1656,6 +1765,7 @@
   }
 
   let seeking = false;
+  let savedAt = 0; // when the place on the tape was last saved
   audio.addEventListener("timeupdate", () => {
     if (!player.tracks.length) return;
     const pos = position();
@@ -1667,6 +1777,7 @@
     if (!t) return;
     const dur = !player.gapless && isFinite(audio.duration) ? audio.duration : t.duration;
     lcd(undefined, fmtTime(pos.t));
+    if (!audio.paused && Date.now() - savedAt > 5000) { savedAt = Date.now(); resume.save(); }
     if (!seeking && dur) $("#seek").value = Math.round(Math.min(1, pos.t / dur) * 1000);
     if (player.total) setReels(Math.min(1, (player.offsets[pos.i] + pos.t) / player.total));
     // lock screen / media overlay: the song's own length (a gapless tape's element spans the whole show)
@@ -1679,11 +1790,18 @@
     if (t) lcd(undefined, undefined, t.title.toUpperCase()); // replaces "PRESS PLAY ▶" and other prompts
     updateTransport();
   });
-  audio.addEventListener("pause", updateTransport);
+  audio.addEventListener("playing", () => { if (player.tracks.length) player.started = true; });
+  audio.addEventListener("pause", () => { updateTransport(); resume.save(); });
+  window.addEventListener("pagehide", () => resume.save());
   audio.addEventListener("ended", () => {
     // gapless tapes only end after the last song; one-file-at-a-time tapes load the next song here
     if (!player.gapless && player.index < player.tracks.length - 1) loadTrack(player.index + 1, true);
-    else { updateTransport(); lcd(undefined, undefined, "END OF TAPE — FLIP IT OVER, MAN"); }
+    else {
+      updateTransport();
+      lcd(undefined, undefined, "END OF TAPE — FLIP IT OVER, MAN");
+      player.started = false; // heard it all: nothing to continue
+      resume.clear();
+    }
   });
   audio.addEventListener("error", () => {
     if (audio.getAttribute("src")) lcd(undefined, undefined, "TAPE JAMMED — TRY ANOTHER SOURCE");
@@ -1699,6 +1817,7 @@
   bindKey("#kBack30", () => skip(-30));
   bindKey("#kFwd30", () => skip(30));
   bindKey("#kEject", eject);
+  bindKey("#minimize", minimize);
 
   const seek = $("#seek");
   seek.addEventListener("input", () => { seeking = true; });
@@ -1709,18 +1828,21 @@
     seeking = false;
   });
   const vol = $("#volume");
+  const VOL_KEY = "gdvault:volume";
+  try { vol.value = localStorage.getItem(VOL_KEY) ?? vol.value; } catch { /* ignore */ }
   audio.volume = vol.value / 100;
   vol.addEventListener("input", () => {
     if (meter.gain) meter.gain.gain.value = vol.value / 100;
     else audio.volume = vol.value / 100;
   });
+  vol.addEventListener("change", () => { try { localStorage.setItem(VOL_KEY, vol.value); } catch { /* quota */ } });
 
   $("#sourceSelect").addEventListener("change", (e) => {
     const [, artist, year, date] = location.hash.split("/");
     location.hash = `#/${artist}/${year}/${date}/${encodeURIComponent(e.target.value)}`;
   });
 
-  $("#player").addEventListener("click", (e) => { if (e.target.id === "player") eject(); });
+  $("#player").addEventListener("click", (e) => { if (e.target.id === "player") minimize(); });
 
   function updateMediaSession() {
     if (!("mediaSession" in navigator) || !player.show) return;
@@ -1752,7 +1874,7 @@
       if (e.key === " ") { e.preventDefault(); audio.paused ? play() : pause(); }
       else if (e.key === "ArrowRight") e.shiftKey ? skip(30) : next();
       else if (e.key === "ArrowLeft") e.shiftKey ? skip(-30) : prev();
-      else if (e.key === "Escape") eject();
+      else if (e.key === "Escape") minimize();
     } else if (e.key === "Escape" && !$("#boxview").classList.contains("hidden")) {
       location.hash = boxState.back || `#/${DEFAULT_ARTIST}`;
     }
@@ -1783,7 +1905,9 @@
   //          #/today[/12-31[/1978-12-31/identifier]]   On This Day box and player (#/today = the visitor's today)
   //          #/favs[/all/1977-05-08/identifier]   Favorites box and player
   // ---------------------------------------------------------
+  let routeToken = 0;
   async function route() {
+    const token = ++routeToken; // a box that's slow to load mustn't act once the visitor has moved on
     let parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
 
     // links from before artists were added: #/1977/... -> #/gd/1977/...
@@ -1810,7 +1934,7 @@
     }
 
     const showWall = () => {
-      if (player.show) closePlayer();
+      stowPlayer();
       $("#boxview").classList.add("hidden");
       $("#wall").classList.remove("hidden");
     };
@@ -1822,6 +1946,7 @@
 
     if (parts[0] === "game") {
       showWall();
+      if (player.show) closePlayer(); // the game plays its own tapes
       wallArtist = null;
       setTab("game");
       window.JerryGame?.show({ api, ARTISTS, cueTape: (start) => { player.start = start; } });
@@ -1888,6 +2013,7 @@
       extra = { artist: a.name, year: String(year) };
     }
 
+    if (token !== routeToken) return;
     // a combined or song box can hold a GD and a JG show on the same date; the recording id tells them apart
     const id = recId && decode(recId);
     const onDate = date ? boxState.shows.filter((s) => s.date === date) : [];
@@ -1898,7 +2024,7 @@
       trackView(`${path}/${date}`, `${label} · ${date}${show.venue ? ` · ${show.venue}` : ""}`,
         { ...extra, show_date: date });
     } else {
-      if (!date && !$("#player").classList.contains("hidden")) closePlayer();
+      if (!date) stowPlayer();
       trackView(path, boxTitle, extra);
     }
   }

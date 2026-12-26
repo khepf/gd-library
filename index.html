@@ -21,6 +21,18 @@
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <title>Jerry Tapes — Grateful Dead &amp; Jerry Garcia Live</title>
+    <meta name="description" content="Pull a tape off the shelf: thousands of live Grateful Dead and Jerry Garcia shows, 1965–1995, free to play in a virtual cassette deck. Streamed from the Internet Archive." />
+    <!-- link previews. Crawlers never see the part of a URL after "#", so every link shares this one -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jerry Tapes" />
+    <meta property="og:title" content="Jerry Tapes — Grateful Dead &amp; Jerry Garcia Live" />
+    <meta property="og:description" content="Thousands of live shows, 1965–1995, free to play in a virtual cassette deck." />
+    <meta property="og:url" content="https://jerrytapes.net/" />
+    <meta property="og:image" content="https://jerrytapes.net/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Cardboard boxes of tapes on wooden shelves, one per year, under the title Jerry Tapes" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -144,7 +156,10 @@
     >
       <div class="deck">
         <!-- speaker grille with the maker's nameplate -->
-        <div class="grille" aria-hidden="true"><span class="nameplate">JERRY TAPES</span></div>
+        <div class="grille">
+          <button id="minimize" class="minimize" type="button" title="Shrink the deck and keep the tape playing (Esc)">&#9662; Keep browsing</button>
+          <span class="nameplate" aria-hidden="true">JERRY TAPES</span>
+        </div>
         <div class="deck-top">
           <div class="lcd">
             <div class="lcd-row">
@@ -257,7 +272,7 @@
             <button class="key" id="kNext" title="Fast-forward to next song (&rarr;)">
               <em>F.FWD</em><span>&#9654;&#9654;</span>
             </button>
-            <button class="key" id="kEject" title="Eject (Esc)">
+            <button class="key" id="kEject" title="Eject: stop and put the tape away">
               <span>&#9167;<em>EJECT</em></span>
             </button>
           </div>
@@ -273,6 +288,19 @@
           </div>
         </div>
       </div>
+    </div>
+
+    <!-- ============ MINI PLAYER: the tape keeps playing while you browse ============ -->
+    <div id="mini" class="mini hidden" role="region" aria-label="Now playing">
+      <button id="miniPlay" class="mini-key" type="button" aria-label="Play">&#9654;</button>
+      <button id="miniOpen" class="mini-lcd" type="button" title="Open the deck">
+        <span class="mini-text">
+          <span id="miniTitle" class="mini-title"></span>
+          <span id="miniShow" class="mini-show"></span>
+        </span>
+        <span id="miniTime" class="mini-time">00:00</span>
+      </button>
+      <button id="miniEject" class="mini-key" type="button" aria-label="Eject" title="Eject: stop and put the tape away">&#9167;</button>
     </div>
 
     <!-- ============ ANDROID TESTER SIGN-UP ============ -->

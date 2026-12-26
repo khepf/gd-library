@@ -6,7 +6,8 @@ A wall of cardboard boxes, one per year, holding live Grateful Dead (1965–1995
 - **Box**: a top-down view of the open box. There's one cassette per show, showing its most-played recording and labelled with the date, venue and source. A "N versions" note means the show has other recordings to pick from in the player. Garcia tapes also carry a project label: JGB (Jerry Garcia Band), LoM (Legion of Mary), Recon (Reconstruction), G/S (Garcia & Saunders), G/K (Garcia & Kahn), OAITW (Old & In the Way), G/G (Garcia & Grisman), JGAB (Jerry Garcia Acoustic Band), Intv (interview), or JG if the project can't be identified. Type in the filter to search by date, venue, city or project.
 - **On this day**: the last tab at the top of the wall is today's date (by your own clock), e.g. "Dec 16". Click it to open a box of every show played on that date in other years, from both bands, oldest first. In that box, the arrows and the month and day menus go to any other date.
 - **Deck**: click a tape to load it into the cassette player.
-  - EJECT closes the player.
+  - EJECT stops the tape and closes the player.
+  - *Keep browsing* (or `Esc`, the browser's Back button, or a click outside the deck) shrinks the deck to a bar at the bottom, and the tape keeps playing while you look around. Click the bar to open the deck again. Starting the Game stops the tape.
   - REW goes to the previous song. If you're more than 4 seconds into a song, it restarts that song instead.
   - PLAY, PAUSE and STOP work as on a normal deck.
   - F.FWD skips to the next song.
@@ -15,9 +16,10 @@ A wall of cardboard boxes, one per year, holding live Grateful Dead (1965–1995
   - Click any song on the J-card to jump to it.
   - The *Source* menu switches between the recordings of the same show (SBD, AUD, matrix and so on). Recordings are listed most-played first (rating breaks ties), and the most-played one loads first.
 
+- **Continue**: the last tape you played sits beside the Favorites box. Click it to pick up at the same song and second. The place on the tape and the volume are saved in the browser (`localStorage`); a tape played to the end is cleared.
 - **Game** (`#/game`): Guess the Year. Enter a nickname, or play as guest (you get `Guest` plus a random 6-digit number). Each round plays a random song from a random Grateful Dead or Jerry Garcia show, starting somewhere in the middle. Pick the year from six choices (keys `1`–`6` work too). You get 30 seconds, and the clock only runs while sound is playing. A right answer scores 100 points plus 10 for every second left. A wrong answer or running out of time costs a life, and the game ends after three. After each answer you can go on to the next song or end the game. "Hear the whole show" also ends the game and saves your score. It then loads that tape in the player and keeps playing the song from where the clip had reached.
 
-Keyboard: `Space` plays or pauses, `←`/`→` go to the previous or next song, `Shift+←`/`Shift+→` jump back or ahead 30 seconds, and `Esc` ejects or goes back. Media keys and lock-screen controls also work.
+Keyboard: `Space` plays or pauses, `←`/`→` go to the previous or next song, `Shift+←`/`Shift+→` jump back or ahead 30 seconds, and `Esc` shrinks the deck or goes back. Media keys and lock-screen controls also work.
 
 ## Run
 
