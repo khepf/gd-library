@@ -20,9 +20,13 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#2b1c11" />
+    <link rel="canonical" href="https://jerrytapes.net/" />
     <title>Jerry Tapes — Grateful Dead &amp; Jerry Garcia Live</title>
     <meta name="description" content="Pull a tape off the shelf: thousands of live Grateful Dead and Jerry Garcia shows, 1965–1995, free to play in a virtual cassette deck. Streamed from the Internet Archive." />
-    <!-- link previews. Crawlers never see the part of a URL after "#", so every link shares this one -->
+    <!-- link previews. Crawlers never see the part of a URL after "#", so every "#" link shares this one;
+         the Share button links to a show's own page instead (see scripts/pages.mjs) -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Jerry Tapes" />
     <meta property="og:title" content="Jerry Tapes — Grateful Dead &amp; Jerry Garcia Live" />
@@ -110,6 +114,7 @@
           >Taper’s Section</a
         >
         collections.
+        · All shows: <a href="gd/">Grateful Dead</a>, <a href="jg/">Jerry Garcia</a>
         · <a href="privacy.html">Privacy Policy</a>
       </footer>
     </section>
@@ -223,6 +228,13 @@
           <div class="jcard">
             <div class="jcard-head">
               <button id="favBtn" class="fav-btn" type="button" aria-pressed="false" title="Add this tape to favorites">☆</button>
+              <details id="share" class="share">
+                <summary><span id="shareLabel" aria-live="polite">Share</span></summary>
+                <div class="share-menu">
+                  <button id="shareShow" type="button">This show</button>
+                  <button id="shareSong" type="button">This song</button>
+                </div>
+              </details>
               <div id="jDate" class="j-date"></div>
               <div id="jVenue" class="j-venue"></div>
               <label class="j-source"
@@ -340,6 +352,7 @@
     <script src="firebase-config.js"></script>
     <script src="game.js"></script>
     <script src="gapless.js"></script>
+    <script src="shows.js"></script>
     <script src="app.js"></script>
     <script src="tester.js"></script>
   </body>

@@ -1,4 +1,4 @@
-# Rebuilds data/ (the app's static snapshot of archive.org's show listings) every week
+# Rebuilds data/ (the app's static snapshot of archive.org's show listings) and the show pages made from it every week
 # and commits it if anything changed. Run it by hand from the Actions tab with "Run workflow".
 name: Refresh show snapshot
 
@@ -28,9 +28,12 @@ jobs:
       - name: Build snapshot
         run: node scripts/snapshot.mjs
 
+      - name: Build show pages
+        run: node scripts/pages.mjs
+
       - name: Commit if changed
         run: |
-          git add -A data
+          git add -A data gd jg sitemap.xml
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0

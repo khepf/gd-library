@@ -1,0 +1,27 @@
+/* Jerry Tapes: the show, year and band pages made by scripts/pages.mjs */
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; color: #f3e9d2; font: 1.05rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #2b1c11 repeating-linear-gradient(90deg, #3e2817 0 2px, #452d1a 2px 70px, #362213 70px 73px, #3e2817 73px 150px, #2a1a0e 150px 152px, #452d1a 152px 220px);
+}
+a { color: #ffd86b; }
+a:hover { color: #fff; }
+:focus-visible { outline: 2px solid #ffd86b; outline-offset: 3px; }
+.logo { display: block; text-align: center; padding: 22px 0 14px; font: 2.1rem/1 "Permanent Marker", cursive; text-decoration: none; text-shadow: 2px 2px 0 #b5361d; }
+main { max-width: 760px; margin: 0 auto; padding: 22px 26px 28px; background: #f6efda; color: #1d1712; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,.5); }
+main a { color: #a32d16; }
+main a:hover { color: #1d1712; }
+main :focus-visible { outline-color: #a32d16; }
+.crumbs { font-size: .9rem; }
+h1 { font: 2rem/1.15 "Permanent Marker", cursive; margin: 10px 0 4px; }
+h1 span { display: block; font-size: 1.25rem; color: #a32d16; }
+h2 { font-size: 1.15rem; margin: 26px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #e8573a; }
+.where { font-size: 1.15rem; margin: 0 0 18px; }
+main a.play { display: inline-block; background: #ffd86b; color: #2b1c11; box-shadow: 0 3px 0 #b5361d; border-radius: 6px; padding: 10px 22px; font: 1.25rem/1.2 "Permanent Marker", cursive; text-decoration: none; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { padding: 4px 0; overflow-wrap: anywhere; }
+.years { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.tag { display: inline-block; min-width: 3.4em; text-align: center; margin-right: 8px; border-radius: 3px; background: #1d1712; color: #f6efda; font-size: .75rem; font-weight: 700; padding: 1px 5px; }
+.near { display: flex; justify-content: space-between; gap: 16px; margin-top: 28px; padding-top: 12px; border-top: 1px solid #d9cba6; }
+footer { max-width: 760px; margin: 0 auto; padding: 16px 26px 34px; font-size: .9rem; text-align: center; }
+@media (max-width: 800px) { main { border-radius: 0; padding: 18px 16px 24px; } h1 { font-size: 1.6rem; } }

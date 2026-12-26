@@ -14,6 +14,7 @@ A wall of cardboard boxes, one per year, holding live Grateful Dead (1965–1995
   - −30s and +30s jump back or ahead 30 seconds within the song. Jumping past the end of a song goes to the next one.
   - Use the TAPE slider to seek and the VOL slider for volume.
   - Click any song on the J-card to jump to it.
+  - *Share* copies a link to the show, or to the song that's playing (phones open their own share menu).
   - The *Source* menu switches between the recordings of the same show (SBD, AUD, matrix and so on). Recordings are listed most-played first (rating breaks ties), and the most-played one loads first.
 
 - **Continue**: the last tape you played sits beside the Favorites box. Click it to pick up at the same song and second. The place on the tape and the volume are saved in the browser (`localStorage`); a tape played to the end is cleared.
@@ -46,11 +47,15 @@ python -m http.server 8000     # then open http://localhost:8000
 - Track list: `https://archive.org/metadata/<identifier>`. The app uses the VBR MP3 files, sorted by track number.
 - Audio: streamed from `https://archive.org/download/<identifier>/<file>`.
 - Gapless playback (`gapless.js`): songs run straight into each other with no pause, so segues like Scarlet > Fire play as on the tape. The whole show is fed into one `<audio>` element through Media Source Extensions: each MP3 is fetched in byte ranges about a minute ahead of the playhead, cut on frame boundaries and appended back to back. The encoder's silent padding at the start and end of each file (from its LAME header) is trimmed off, so songs join sample for sample. On iOS, in browsers without MP3 support in Media Source Extensions, and for recordings that only have Ogg files, the player falls back to playing one file at a time, with a short pause between songs.
-- URLs are shareable: `#/jg` shows the Garcia wall, `#/gd/1977` opens a box and `#/gd/1977/1977-05-08` loads a tape. `#/today` opens the shows on the visitor's date, and `#/today/05-08` opens May 8. Old links like `#/1977` still work.
+- Show pages (`gd/`, `jg/`, `sitemap.xml`): search engines and link previews can't see anything after a `#`, so `scripts/pages.mjs` writes a plain page for every show (`/gd/1977-05-08/`), year (`/gd/1977/`) and band (`/gd/`) from the snapshot in `data/`. Don't edit them by hand: change the script and run `node scripts/pages.mjs`. The weekly GitHub Action rebuilds them after the snapshot.
+  - They're styled by `show.css`. `show.js` loads Tag Manager on them, and sends links with `?play=<identifier>&song=<n>` (made by the Share button) straight on to the deck.
+  - Tapes without an exact date don't get a page.
+  - `shows.js` groups recordings into shows for both the app and the pages.
+- URLs are shareable: `#/jg` shows the Garcia wall, `#/gd/1977` opens a box and `#/gd/1977/1977-05-08` loads a tape. `#/gd/1977/1977-05-08/<identifier>/3` winds it to the third song. `#/today` opens the shows on the visitor's date, and `#/today/05-08` opens May 8. Old links like `#/1977` still work.
 
 ## Analytics
 
-Google Tag Manager (container `GTM-559GRVHW`) is loaded in `index.html`. The app is a single page that changes views using the URL after `#`, so on every view change it pushes a `virtual_page_view` event to the `dataLayer`. The event carries `page_path` (e.g. `/gd/1977/1977-05-08`), `page_location`, `page_title`, `artist`, `year` and `show_date`. In GTM, a GA4 Event tag named `page_view` fires on that custom event, and the Google tag has `send_page_view` set to `false` so the first page isn't counted twice.
+Google Tag Manager (container `GTM-559GRVHW`) is loaded in `index.html`, and by `show.js` on the show pages. The app is a single page that changes views using the URL after `#`, so on every view change it pushes a `virtual_page_view` event to the `dataLayer`. The event carries `page_path` (e.g. `/gd/1977/1977-05-08`), `page_location`, `page_title`, `artist`, `year` and `show_date`. In GTM, a GA4 Event tag named `page_view` fires on that custom event, and the Google tag has `send_page_view` set to `false` so the first page isn't counted twice.
 
 ## Game scoreboard (Firebase)
 
@@ -61,7 +66,7 @@ To set it up:
 1. In the [Firebase console](https://console.firebase.google.com), create a project (or use an existing one), then add a **Web app** to it.
 2. Go to **Build › Firestore Database** and create a database in production mode.
 3. Open the database's **Rules** tab, paste in the contents of `firestore.rules`, and publish.
-4. Copy the web app's config object into `firebase-config.js`. These values aren't secret, so they can be committed.
+4. Copy the web app's config object into `firebase-config.js`. These values aren't secret, but the file is listed in `.gitignore`, so a fresh clone won't have it: without it the game keeps scores on the device only and the Android tester banner stays hidden. The deployed site needs the file too.
 5. If you've restricted the API key, add your site's domain under **Authentication › Settings › Authorized domains**, or in the key's HTTP referrer list in Google Cloud.
 
 The Firebase SDK loads from Google's CDN only when the game needs it, so there is still no build step. The rules allow anyone to read scores and to add one, but not to change or delete a score, and they reject entries that couldn't be real (more than 400 points per right answer, or more than 3 misses). Scores are still sent by the browser, though, so a determined cheater could post a fake score that passes those checks. Delete it from the Firebase console if that happens.

@@ -9,7 +9,7 @@
 //   data/<band>/<year>.json  that band's year: archive.org search docs, trimmed to the fields the app uses
 //   data/days/<MM-DD>.json   { gd: [docs], jg: [docs] }: every year's docs for that day (the On This Day box)
 //
-// The app groups the docs into shows itself (groupByShow in app.js), so grouping lives in one place.
+// The app and scripts/pages.mjs group the docs into shows (groupByShow in shows.js), so grouping lives in one place.
 // Node 18+; no dependencies.
 
 import { createHash } from "node:crypto";

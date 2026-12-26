@@ -35,19 +35,7 @@
   };
   const DEFAULT_ARTIST = "gd";
 
-  // Garcia projects, recognised from the archive.org identifier. First match wins.
-  const PROJECTS = [
-    [/jgb|garcia[-_ ]?band/, "JGB", "Jerry Garcia Band"],
-    [/legion|[._-]lom[._-]/, "LoM", "Legion of Mary"],
-    [/recon/, "Recon", "Reconstruction"],
-    [/jgms|saunders|merl/, "G/S", "Garcia & Saunders"],
-    [/jgjk|kahn/, "G/K", "Garcia & Kahn"],
-    [/oaitw|old.?(and|&).?in/, "OAITW", "Old & In the Way"],
-    [/grisman|jgdg|[._-]dg[._-]/, "G/G", "Garcia & Grisman"],
-    [/jgab|acoustic/, "JGAB", "Jerry Garcia Acoustic Band"],
-    [/interview/, "Intv", "Interview"],
-  ];
-  const DEFAULT_PROJECT = ["JG", "Jerry Garcia"];
+  const { groupByShow, sortRecordings, lineupOn, hasPage } = JerryShows; // shows.js
 
   const CACHE_TTL_MS = 24 * 60 * 60 * 1000; // 1 day
   const SPINE_COLORS = ["#e4572e", "#f2b134", "#2e86ab", "#3a9e5c", "#8e44ad", "#c0392b", "#d35400", "#16a085", "#2c3e50", "#b03a7a"];
@@ -403,28 +391,6 @@
     return text.replace(/\r/g, "").replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
   }
 
-  // Who was in the band on a given date. [name, instruments, from, to] (inclusive, ISO dates)
-  const GD_LINEUP = [
-    ["Jerry Garcia", "lead guitar, vocals"],
-    ["Bob Weir", "rhythm guitar, vocals"],
-    ["Phil Lesh", "bass, vocals"],
-    ["Bill Kreutzmann", "drums"],
-    ["Mickey Hart", "drums, percussion", "1967-09-29", "1971-02-18"],
-    ["Mickey Hart", "drums, percussion", "1974-10-20"],
-    ["Ron “Pigpen” McKernan", "organ, harmonica, vocals", "", "1971-08-26"],
-    ["Ron “Pigpen” McKernan", "organ, harmonica, vocals", "1971-12-01", "1972-06-17"],
-    ["Tom Constanten", "keyboards", "1968-11-23", "1970-01-30"],
-    ["Keith Godchaux", "piano", "1971-10-19", "1979-02-17"],
-    ["Donna Jean Godchaux", "vocals", "1971-12-31", "1979-02-17"],
-    ["Brent Mydland", "keyboards, vocals", "1979-04-22", "1990-07-23"],
-    ["Vince Welnick", "keyboards, vocals", "1990-09-07"],
-    ["Bruce Hornsby", "piano, accordion, vocals", "1990-09-15", "1992-03-24"],
-  ];
-  function lineupOn(iso) {
-    return GD_LINEUP.filter(([, , from, to]) => (!from || iso >= from) && (!to || iso <= to))
-      .map(([name, role]) => ({ name, role }));
-  }
-
   // "Jerry Garcia - guitar, vocals" style lines in the taper's notes
   const INSTRUMENT = /\b(guitars?|bass|drums?|percussion|keyboards?|keys|piano|organ|vocals?|harmonica|sax(ophone)?|mandolin|banjo|fiddle|violin|pedal steel|dobro|clarinet|trumpet|horns?|flute|accordion|synth(esizer)?s?)\b/i;
   function personnelFrom(text) {
@@ -436,21 +402,6 @@
       out.push({ name: m[1].trim(), role: m[2].trim() });
     }
     return out;
-  }
-
-  function sourceType(id) {
-    const s = id.toLowerCase();
-    if (/matrix|mtx/.test(s)) return "MTX";
-    if (/sbd|soundboard/.test(s)) return "SBD";
-    if (/(^|[._-])(aud|fob)|audience|nak|senn|schoeps|akg|neumann/.test(s)) return "AUD";
-    if (/[._-]fm[._-]/.test(s)) return "FM";
-    return "TAPE";
-  }
-
-  function projectOf(id) {
-    const s = id.toLowerCase();
-    const hit = PROJECTS.find(([re]) => re.test(s)) || [null, ...DEFAULT_PROJECT];
-    return { tag: hit[1], name: hit[2] };
   }
 
   // ---------------------------------------------------------
@@ -497,50 +448,6 @@
     "Knockin' on Heaven's Door", "Lonesome and a Long Way From Home",
     "Valerie", "Get Out of My Life Woman", "After Midnight", "The Night They Drove Old Dixie Down",
   ];
-
-  // "Jerry Garcia live at Keystone, Berkeley, CA on 1975-11-17" -> { venue: "Keystone", location: "Berkeley, CA" }
-  function venueFromTitle(title) {
-    const m = /live at (.+?) on \d{4}-[\dx]{2}-[\dx]{2}\s*$/i.exec(String(title || ""));
-    if (!m || /^unknown/i.test(m[1])) return { venue: "", location: "" };
-    const parts = m[1].split(",").map((p) => p.trim());
-    return { venue: parts[0], location: parts.slice(1).join(", ") };
-  }
-
-  // Many recordings exist for each concert. Collapse them into one "show" per date,
-  // keeping every recording so each can be shown as its own tape.
-  function groupByShow(docs, artist) {
-    const map = new Map();
-    for (const d of docs) {
-      if (!d.date || !d.identifier) continue;
-      const date = String(d.date).slice(0, 10);
-      if (!map.has(date)) map.set(date, { date, venue: "", location: "", recordings: [] });
-      const show = map.get(date);
-      const rec = {
-        id: d.identifier,
-        type: sourceType(d.identifier),
-        downloads: d.downloads || 0,
-        rating: d.avg_rating || 0,
-      };
-      if (artist === "jg") rec.project = projectOf(d.identifier);
-      show.recordings.push(rec);
-
-      const fromTitle = venueFromTitle(d.title);
-      if (!show.venue) show.venue = String(d.venue || fromTitle.venue || "").trim();
-      if (!show.location) show.location = String(d.coverage || fromTitle.location || "").trim();
-    }
-    const shows = [...map.values()];
-    sortRecordings(shows);
-    shows.sort((a, b) => a.date.localeCompare(b.date));
-    return shows;
-  }
-
-  // most-played recording first; rating breaks ties
-  function sortRecordings(shows) {
-    for (const s of shows) {
-      s.recordings.sort((a, b) => b.downloads - a.downloads || (b.rating || 0) - (a.rating || 0));
-    }
-    return shows;
-  }
 
   function parseLength(len) {
     if (len == null) return 0;
@@ -1253,7 +1160,9 @@
     cue: null, // regex for the song to start on, when opened from a song search
     started: false, // this tape has actually played, so it's worth keeping in the mini player and resuming later
     home: "", // the hash this tape was opened at, for reopening the deck from the mini player
-    start: null, // { id, url, time }: start this recording at that song and second and play, when opened from the game
+    // { id, url, time }: start this recording at that song and second and play, when opened from the game or Continue
+    // { id, index }: wind it to that song, when opened from a shared link
+    start: null,
     gapless: false, // this tape streams through `gapless` (see gapless.js) rather than one file at a time
   };
   const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
@@ -1291,7 +1200,12 @@
   // highlight song i on the J-card and show it on the LCD
   function showTrack(i) {
     const t = player.tracks[i];
-    document.querySelectorAll("#trackList li").forEach((li, n) => li.classList.toggle("current", n === i));
+    document.querySelectorAll("#trackList li").forEach((li, n) => {
+      li.classList.toggle("current", n === i);
+      const b = li.firstElementChild;
+      if (n === i) b?.setAttribute("aria-current", "true");
+      else b?.removeAttribute("aria-current");
+    });
     const cur = document.querySelectorAll("#trackList li")[i];
     if (cur) cur.scrollIntoView({ block: "nearest" });
     lcd(`TRK ${String(i + 1).padStart(2, "0")}/${String(player.tracks.length).padStart(2, "0")}`, undefined, t.title.toUpperCase());
@@ -1301,6 +1215,7 @@
   async function openPlayer(artist, show, recId) {
     artist = show.artist || artist; // shows in the combined box carry their own band
     $("#player").classList.remove("hidden");
+    if (tabbing) $("#kPlay").focus(); // or Tab would carry on through the box behind the deck
     const rec = show.recordings.find((r) => r.id === recId) || show.recordings[0];
     updateMini();
     const from = player.home;
@@ -1308,7 +1223,9 @@
     player.home = location.hash.startsWith("#/favs") ? tapeHash(artist, show.date, rec.id) : location.hash;
     if (player.rec && player.rec.id === rec.id) { // already loaded
       if (!player.tracks.length) return; // still threading
+      const start = player.start;
       player.start = null;
+      if (start && start.index != null && from !== player.home) { loadTrack(start.index, !audio.paused); return; }
       // picked from a song's box while already in the deck: wind it to that song
       if (player.cue && from !== player.home && !player.cue.test(player.tracks[player.index].title)) {
         const at = player.tracks.findIndex((t) => player.cue.test(t.title));
@@ -1375,7 +1292,12 @@
       // opened from the game: pick up the song where the game left it, and keep playing
       const start = player.start && player.start.id === rec.id ? player.start : null;
       player.start = null;
-      const startAt = start ? tracks.findIndex((t) => t.url === start.url) : -1;
+      const startAt = !start ? -1 : start.index != null ? Math.min(start.index, tracks.length - 1) : tracks.findIndex((t) => t.url === start.url);
+      if (startAt >= 0 && start.index != null) { // a shared link to a song: wind to it, and wait for PLAY
+        loadTrack(startAt, false);
+        lcd(undefined, undefined, "PRESS PLAY ▶");
+        return;
+      }
       if (startAt >= 0) {
         loadTrack(startAt, false);
         if (start.time > 0) seekTo(start.time);
@@ -1447,6 +1369,42 @@
     // re-tint the tapes behind the player (the Favorites box itself refreshes when the tape is ejected)
     if (boxState.shows.length && !String(boxState.key).startsWith("favs/")) renderTapes();
   });
+
+  // ---------------------------------------------------------
+  // SHARE: a link to the show's own page (made by scripts/pages.mjs), so its preview names the show.
+  // ?play= sends people straight on to the deck; see show.js.
+  // ---------------------------------------------------------
+  const SITE = "https://jerrytapes.net"; // not location.origin: links should work from the Android app or a local copy too
+  function shareUrl(withSong) {
+    const { artist, show, rec, index } = player;
+    if (!hasPage(show)) return `${SITE}/${tapeHash(artist, show.date, rec.id)}${withSong ? `/${index + 1}` : ""}`;
+    return `${SITE}/${artist}/${show.date}/?play=${encodeURIComponent(rec.id)}${withSong ? `&song=${index + 1}` : ""}`;
+  }
+  let shareTimer;
+  async function share(withSong) {
+    $("#share").open = false;
+    if (!player.rec) return;
+    const { show, artist, tracks, index } = player;
+    const url = shareUrl(withSong);
+    const title = [withSong && tracks[index] && tracks[index].title, ARTISTS[artist].name, fmtLongDate(show.date), show.venue].filter(Boolean).join(" · ");
+    if (navigator.share && matchMedia("(pointer: coarse)").matches) { // the phone's own share sheet
+      try { await navigator.share({ title, url }); return; }
+      catch (err) { if (err.name === "AbortError") return; } // closed it; any other failure: copy instead
+    }
+    try { await navigator.clipboard.writeText(url); }
+    catch { window.prompt("Copy this link:", url); return; }
+    $("#shareLabel").textContent = "Link copied";
+    clearTimeout(shareTimer);
+    shareTimer = setTimeout(() => { $("#shareLabel").textContent = "Share"; }, 2000);
+  }
+  $("#shareShow").addEventListener("click", () => share(false));
+  $("#shareSong").addEventListener("click", () => share(true));
+  $("#share").addEventListener("toggle", () => {
+    const t = player.tracks[player.index];
+    $("#shareSong").classList.toggle("hidden", !t);
+    if (t) $("#shareSong").textContent = `This song: ${t.title}`;
+  });
+  document.addEventListener("click", (e) => { if (!$("#share").contains(e.target)) $("#share").open = false; });
 
   function fillSourceSelect(show) {
     const sel = $("#sourceSelect");
@@ -1615,7 +1573,10 @@
     ol.innerHTML = "";
     player.tracks.forEach((t, i) => {
       const li = el("li");
-      li.append(el("span", "tl-title", t.title), el("span", "tl-len", t.duration ? fmtTime(t.duration) : ""));
+      const b = el("button", "tl-btn"); // its clicks (and Enter) bubble up to the row
+      b.type = "button";
+      b.append(el("span", "tl-title", t.title), el("span", "tl-len", t.duration ? fmtTime(t.duration) : ""));
+      li.append(b);
       li.addEventListener("click", () => { clunk(); loadTrack(i, true); });
       ol.append(li);
     });
@@ -1866,9 +1827,17 @@
     } catch { /* older browsers don't know these actions */ }
   }
 
+  // Is the visitor getting around with the Tab key? Then Space presses the focused button, as usual.
+  // Otherwise it's play/pause, even if a clicked button still has the focus.
+  let tabbing = false;
+  document.addEventListener("pointerdown", () => { tabbing = false; }, true);
+
   // keyboard
   document.addEventListener("keydown", (e) => {
+    if (e.key === "Tab") tabbing = true;
     if (e.target.matches("input, select, textarea")) return;
+    if (e.key === "Escape" && $("#share").open) { $("#share").open = false; return; }
+    if (e.key === " " && tabbing && e.target.matches("button, a, summary")) return;
     const playerOpen = !$("#player").classList.contains("hidden");
     if (playerOpen) {
       if (e.key === " ") { e.preventDefault(); audio.paused ? play() : pause(); }
@@ -1901,7 +1870,7 @@
   // ---------------------------------------------------------
   // ROUTER   #/gd                            wall (gd = Grateful Dead, jg = Jerry Garcia)
   //          #/gd/1977                       box
-  //          #/gd/1977/1977-05-08[/identifier]   player
+  //          #/gd/1977/1977-05-08[/identifier[/3]]   player (wound to song 3)
   //          #/today[/12-31[/1978-12-31/identifier]]   On This Day box and player (#/today = the visitor's today)
   //          #/favs[/all/1977-05-08/identifier]   Favorites box and player
   // ---------------------------------------------------------
@@ -1954,7 +1923,7 @@
       return;
     }
 
-    let date, recId, path, label, boxTitle, extra;
+    let date, recId, trackNo, path, label, boxTitle, extra;
     if (parts[0] === "songs") {
       // #/songs   #/songs/<song>   #/songs/<song>/<date>/<identifier>
       const song = parts[1] ? decode(parts[1]).trim() : "";
@@ -1996,7 +1965,7 @@
         trackView("/none", "Favorites only");
         return;
       }
-      [, , date, recId] = parts;
+      [, , date, recId, trackNo] = parts;
       const a = ARTISTS[artist];
       const year = parseInt(yearStr, 10);
       if (!year || year < a.first || year > a.last) {
@@ -2019,6 +1988,7 @@
     const onDate = date ? boxState.shows.filter((s) => s.date === date) : [];
     const show = onDate.find((s) => s.recordings.some((r) => r.id === id)) || onDate[0];
     if (show) {
+      if (id && /^[1-9]\d{0,2}$/.test(trackNo || "")) player.start = { id, index: Number(trackNo) - 1 };
       player.cue = boxState.song ? songRegex(songPhrase(boxState.song)) : null;
       openPlayer(show.artist || parts[0], show, id);
       trackView(`${path}/${date}`, `${label} · ${date}${show.venue ? ` · ${show.venue}` : ""}`,
