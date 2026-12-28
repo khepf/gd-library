@@ -1,25 +1,25 @@
 {
 "gd": [
 {"identifier":"gd1969-02-15.166421.sbd.remaster.miller.flac1644","date":"1969-02-15","venue":"Electric Factory","coverage":"Philadelphia, PA","downloads":5948,"avg_rating":4.67},
-{"identifier":"gd1969-02-15.sbd.goodbear.2175.sbeok.shnf","date":"1969-02-15","venue":"Eaton's list reads:","coverage":"Philadelphia, PA","downloads":20734,"avg_rating":4.57},
-{"identifier":"gd69-02-15.sbd.winters.16664.sbeok.shnf","date":"1969-02-15","venue":"Electric Factory","coverage":"Philadelphia, PA","downloads":52102,"avg_rating":4.32},
-{"identifier":"gd1973-02-15.112812.sbd.arf.flac16","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":20885,"avg_rating":5},
-{"identifier":"gd1973-02-15.124360.mtx.dusborne.flac16","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":69549,"avg_rating":5},
-{"identifier":"gd1973-02-15.134028.sbd.menke-lee-smith.flac24","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":10227,"avg_rating":4.5},
-{"identifier":"gd1973-02-15.134029.sbd.menke-lee-smith.flac16","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":12197,"avg_rating":5},
-{"identifier":"gd1973-02-15.150175.sbd-fixed.miller.flac1648","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":26394,"avg_rating":5},
-{"identifier":"gd1973-02-15.aud.partial.124195.flac","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":8012,"avg_rating":3},
+{"identifier":"gd1969-02-15.sbd.goodbear.2175.sbeok.shnf","date":"1969-02-15","venue":"Eaton's list reads:","coverage":"Philadelphia, PA","downloads":20750,"avg_rating":4.57},
+{"identifier":"gd69-02-15.sbd.winters.16664.sbeok.shnf","date":"1969-02-15","venue":"Electric Factory","coverage":"Philadelphia, PA","downloads":52130,"avg_rating":4.32},
+{"identifier":"gd1973-02-15.112812.sbd.arf.flac16","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":20913,"avg_rating":5},
+{"identifier":"gd1973-02-15.124360.mtx.dusborne.flac16","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":69669,"avg_rating":5},
+{"identifier":"gd1973-02-15.134028.sbd.menke-lee-smith.flac24","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":10233,"avg_rating":4.5},
+{"identifier":"gd1973-02-15.134029.sbd.menke-lee-smith.flac16","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":12212,"avg_rating":5},
+{"identifier":"gd1973-02-15.150175.sbd-fixed.miller.flac1648","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":26439,"avg_rating":5},
+{"identifier":"gd1973-02-15.aud.partial.124195.flac","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":8029,"avg_rating":3},
 {"identifier":"gd1973-02-15.sbd.hall.1580.shnf","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":94202,"avg_rating":4.85},
-{"identifier":"gd73-02-15.sbd.hall.1580.sbeok.shnf","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":1117827,"avg_rating":4.63}
+{"identifier":"gd73-02-15.sbd.hall.1580.sbeok.shnf","date":"1973-02-15","venue":"Dane County Coliseum","coverage":"Madison, WI","downloads":1118083,"avg_rating":4.63}
 ],
 "jg": [
-{"identifier":"jg76-02-15.018743.jgb.set1.sonyECM270.menke-falanga.warner.sbeok.t-flac16","date":"1976-02-15","title":"Jerry Garcia live at Sophie's, Palo Alto, CA on 1976-02-15","downloads":69},
-{"identifier":"jg76-02-15.133622.jgb.sony.parrish.jupille.t-flac16","date":"1976-02-15","title":"Jerry Garcia live at Sophie's, Palo Alto, CA on 1976-02-15","downloads":149},
+{"identifier":"jg76-02-15.018743.jgb.set1.sonyECM270.menke-falanga.warner.sbeok.t-flac16","date":"1976-02-15","title":"Jerry Garcia live at Sophie's, Palo Alto, CA on 1976-02-15","downloads":70},
+{"identifier":"jg76-02-15.133622.jgb.sony.parrish.jupille.t-flac16","date":"1976-02-15","title":"Jerry Garcia live at Sophie's, Palo Alto, CA on 1976-02-15","downloads":150},
 {"identifier":"jg76-02-15.133782.jgb.sbd.boswell.smith.flac16","date":"1976-02-15","title":"Jerry Garcia live at Sophie's, Palo Alto, CA on 1976-02-15","downloads":222},
-{"identifier":"jg80-02-15.004431.jgb.aud.lai.sbeok.t-flac16","date":"1980-02-15","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1980-02-15","downloads":100},
-{"identifier":"jg80-02-15.034726.jgb.nak700s.rolfe-minches.sbeok.t-flac16","date":"1980-02-15","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1980-02-15","downloads":134},
-{"identifier":"jg80-02-15.101726.jgb.sony.morris.t-flac16","date":"1980-02-15","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1980-02-15","downloads":109},
-{"identifier":"jg80-02-15.jgb.early.aud.rolfe-ladner.30371.sbeok.flac16","date":"1980-02-15","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1980-02-15","downloads":89},
-{"identifier":"jg81-02-15.009020.jgb.nak500.vita.t-flac16","date":"1981-02-15","title":"Jerry Garcia live at Esby Gymnasium, Glassboro State College, Glassboro, NJ on 1981-02-15","downloads":200}
+{"identifier":"jg80-02-15.004431.jgb.aud.lai.sbeok.t-flac16","date":"1980-02-15","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1980-02-15","downloads":103},
+{"identifier":"jg80-02-15.034726.jgb.nak700s.rolfe-minches.sbeok.t-flac16","date":"1980-02-15","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1980-02-15","downloads":138},
+{"identifier":"jg80-02-15.101726.jgb.sony.morris.t-flac16","date":"1980-02-15","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1980-02-15","downloads":112},
+{"identifier":"jg80-02-15.jgb.early.aud.rolfe-ladner.30371.sbeok.flac16","date":"1980-02-15","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1980-02-15","downloads":90},
+{"identifier":"jg81-02-15.009020.jgb.nak500.vita.t-flac16","date":"1981-02-15","title":"Jerry Garcia live at Esby Gymnasium, Glassboro State College, Glassboro, NJ on 1981-02-15","downloads":202}
 ]
 }

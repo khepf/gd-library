@@ -1,22 +1,22 @@
 {
 "gd": [
-{"identifier":"gd1987-01-28.135157.mtx.tobin.flac16","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":9537,"avg_rating":3.5},
+{"identifier":"gd1987-01-28.135157.mtx.tobin.flac16","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":9554,"avg_rating":3.5},
 {"identifier":"gd1987-01-28.135158.dts.tobin.flac16","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":1623},
-{"identifier":"gd1987-01-28.135159.sur5-1.tobin.flac1648","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":7989,"avg_rating":4.5},
-{"identifier":"gd1987-01-28.135543.chasingwilma.flac24","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":2654},
-{"identifier":"gd1987-01-28.140689.ultramatrix.sbd.miller.flac2496","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":7673,"avg_rating":4},
-{"identifier":"gd1987-01-28.140787.UltraMatrixSBD.cm.miller.flac1644","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":8892,"avg_rating":3},
-{"identifier":"gd1987-01-28.nak100.koucky.gmb.79466.sbeok.flac16","date":"1987-01-28","venue":"San Francisco Civic Center","coverage":"San Francisco, CA","downloads":33425,"avg_rating":5},
-{"identifier":"gd1987-01-28.nak300.andrewf.119289.flac1644","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":3506},
-{"identifier":"gd1987-01-28.nak300.andrewf.119326.flac2448","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":7576,"avg_rating":5},
-{"identifier":"gd1987-01-28.sbd.walker-scotton.miller.83286.flac16","date":"1987-01-28","venue":"San Francisco Civic Center","coverage":"San Francisco, CA","downloads":38905,"avg_rating":2.96},
-{"identifier":"gd87-01-28.sbd.leeds.17073.sbeok.shnf","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":33215,"avg_rating":2.61}
+{"identifier":"gd1987-01-28.135159.sur5-1.tobin.flac1648","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":8002,"avg_rating":4.5},
+{"identifier":"gd1987-01-28.135543.chasingwilma.flac24","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":2666},
+{"identifier":"gd1987-01-28.140689.ultramatrix.sbd.miller.flac2496","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":7779,"avg_rating":4},
+{"identifier":"gd1987-01-28.140787.UltraMatrixSBD.cm.miller.flac1644","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":8911,"avg_rating":3},
+{"identifier":"gd1987-01-28.nak100.koucky.gmb.79466.sbeok.flac16","date":"1987-01-28","venue":"San Francisco Civic Center","coverage":"San Francisco, CA","downloads":33540,"avg_rating":5},
+{"identifier":"gd1987-01-28.nak300.andrewf.119289.flac1644","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":3560},
+{"identifier":"gd1987-01-28.nak300.andrewf.119326.flac2448","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":7635,"avg_rating":5},
+{"identifier":"gd1987-01-28.sbd.walker-scotton.miller.83286.flac16","date":"1987-01-28","venue":"San Francisco Civic Center","coverage":"San Francisco, CA","downloads":38932,"avg_rating":2.96},
+{"identifier":"gd87-01-28.sbd.leeds.17073.sbeok.shnf","date":"1987-01-28","venue":"San Francisco Civic Auditorium","coverage":"San Francisco, CA","downloads":33226,"avg_rating":2.61}
 ],
 "jg": [
-{"identifier":"jg76-01-28.017695.jgb.sonyECMs.menke-falanga.jupille.sbeok.t-flac16","date":"1976-01-28","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-01-28","downloads":179},
-{"identifier":"jg76-01-28.135944.jgb.sbd.t-flac16","date":"1976-01-28","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-01-28","downloads":231},
-{"identifier":"jg86-01-28.004385.jgjk.sbd.cole.sbeok.t-flac16","date":"1986-01-28","title":"Jerry Garcia live at The Ritz, New York, NY on 1986-01-28","downloads":229},
-{"identifier":"jg89-01-28.028352.jgb.sbd.goetz.sbeok.t-flac16","date":"1989-01-28","title":"Jerry Garcia live at Orpheum Theatre, San Francisco, CA on 1989-01-28","downloads":869},
-{"identifier":"jg93-01-28.012255.jgb.neumannKM54.unknown.ladner.sbeok.t-flac16","date":"1993-01-28","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1993-01-28","downloads":156}
+{"identifier":"jg76-01-28.017695.jgb.sonyECMs.menke-falanga.jupille.sbeok.t-flac16","date":"1976-01-28","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-01-28","downloads":182},
+{"identifier":"jg76-01-28.135944.jgb.sbd.t-flac16","date":"1976-01-28","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-01-28","downloads":234},
+{"identifier":"jg86-01-28.004385.jgjk.sbd.cole.sbeok.t-flac16","date":"1986-01-28","title":"Jerry Garcia live at The Ritz, New York, NY on 1986-01-28","downloads":231},
+{"identifier":"jg89-01-28.028352.jgb.sbd.goetz.sbeok.t-flac16","date":"1989-01-28","title":"Jerry Garcia live at Orpheum Theatre, San Francisco, CA on 1989-01-28","downloads":889},
+{"identifier":"jg93-01-28.012255.jgb.neumannKM54.unknown.ladner.sbeok.t-flac16","date":"1993-01-28","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1993-01-28","downloads":159}
 ]
 }

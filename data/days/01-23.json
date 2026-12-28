@@ -1,15 +1,15 @@
 {
 "gd": [
-{"identifier":"gd1968-01-23.sbd.finney.4528.shnf","date":"1968-01-23","venue":"Eagles Auditorium","coverage":"Seattle, WA","downloads":9452,"avg_rating":4},
-{"identifier":"gd1968-01-23.sbd.miller.97343.sbeok.flac16","date":"1968-01-23","venue":"Eagles Auditorium","coverage":"Seattle, WA","downloads":22508,"avg_rating":4.79},
-{"identifier":"gd68-01-23.sbd.jools.20347.sbeok.shnf","date":"1968-01-23","venue":"Crystal Ballroom","coverage":"Portland, OR","downloads":25092,"avg_rating":4.5},
-{"identifier":"gd70-01-23.sbd.fixed.connor.18153.sbeok.shnf","date":"1970-01-23","venue":"Honolulu Civic Auditorium","coverage":"Honolulu, HI","downloads":90012,"avg_rating":4.35},
-{"identifier":"gd70-01-23.sbd.goodbear.88.sbeok.shnf","date":"1970-01-23","venue":"Honolulu Civic Auditorium","coverage":"Honolulu, HI","downloads":19447,"avg_rating":4.3}
+{"identifier":"gd1968-01-23.sbd.finney.4528.shnf","date":"1968-01-23","venue":"Eagles Auditorium","coverage":"Seattle, WA","downloads":9457,"avg_rating":4},
+{"identifier":"gd1968-01-23.sbd.miller.97343.sbeok.flac16","date":"1968-01-23","venue":"Eagles Auditorium","coverage":"Seattle, WA","downloads":22516,"avg_rating":4.79},
+{"identifier":"gd68-01-23.sbd.jools.20347.sbeok.shnf","date":"1968-01-23","venue":"Crystal Ballroom","coverage":"Portland, OR","downloads":25102,"avg_rating":4.5},
+{"identifier":"gd70-01-23.sbd.fixed.connor.18153.sbeok.shnf","date":"1970-01-23","venue":"Honolulu Civic Auditorium","coverage":"Honolulu, HI","downloads":90062,"avg_rating":4.35},
+{"identifier":"gd70-01-23.sbd.goodbear.88.sbeok.shnf","date":"1970-01-23","venue":"Honolulu Civic Auditorium","coverage":"Honolulu, HI","downloads":19455,"avg_rating":4.3}
 ],
 "jg": [
-{"identifier":"jg81-01-23.097205.jgb.aud.latvala.knudsen-df.t-flac16","date":"1981-01-23","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1981-01-23","downloads":213},
-{"identifier":"jg83-01-23.008061.jgb.set2.nak100.jones.jjoops.sbeok.t-flac16","date":"1983-01-23","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1983-01-23","downloads":52},
-{"identifier":"jg83-01-23.019965.jgb.set1.sbd.minches-ladner.sbeok.t-flac16","date":"1983-01-23","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1983-01-23","downloads":129},
-{"identifier":"jg88-01-23.022376.bfs.nak700.unknown.powell-ladner.sbeok.t-flac16","date":"1988-01-23","title":"Jerry Garcia live at Henry J. Kaiser Convention Center, Oakland, CA on 1988-01-23","downloads":542}
+{"identifier":"jg81-01-23.097205.jgb.aud.latvala.knudsen-df.t-flac16","date":"1981-01-23","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1981-01-23","downloads":222},
+{"identifier":"jg83-01-23.008061.jgb.set2.nak100.jones.jjoops.sbeok.t-flac16","date":"1983-01-23","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1983-01-23","downloads":53},
+{"identifier":"jg83-01-23.019965.jgb.set1.sbd.minches-ladner.sbeok.t-flac16","date":"1983-01-23","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1983-01-23","downloads":135},
+{"identifier":"jg88-01-23.022376.bfs.nak700.unknown.powell-ladner.sbeok.t-flac16","date":"1988-01-23","title":"Jerry Garcia live at Henry J. Kaiser Convention Center, Oakland, CA on 1988-01-23","downloads":544}
 ]
 }

@@ -1,27 +1,27 @@
 {
 "gd": [
-{"identifier":"gd1975-07-24.140801.sbd.bershaw.flac1644","date":"1975-07-24","venue":"Club Front Studio","coverage":"San Rafael, CA","downloads":4729,"avg_rating":3.5},
-{"identifier":"gd1987-07-24.138228.AKG460omni.gastwirt.miller.sirmick.sbeok.flac16","date":"1987-07-24","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":24691,"avg_rating":5},
-{"identifier":"gd1987-07-24.141768.schoeps.ccm4.daspyknows.flac1644","date":"1987-07-24","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":2310},
-{"identifier":"gd1987-07-24.167404.set3.aud.ebay.andrewf.flac2448","date":"1987-07-24","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":710},
-{"identifier":"gd1987-07-24.pzm.russjcan.92568.sbeok.flac16","date":"1987-07-24","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":86742,"avg_rating":4.33},
-{"identifier":"gd1987-07-24.sbd-set3.unknown.97494.shnf","date":"1987-07-24","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":10094,"avg_rating":3.67},
-{"identifier":"gd1987-07-24.sbdAud.dad.97493.flac16","date":"1987-07-24","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":70156,"avg_rating":4.25},
-{"identifier":"gd1987-07-24.schoeps.painoman.17353.sbeok.shnf","date":"1987-07-24","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":10122,"avg_rating":1},
-{"identifier":"gd1994-07-24.112820.bk.schmit.sbeok.flac16","date":"1994-07-24","venue":"Soldier Field","coverage":"Chicago, IL","downloads":5014,"avg_rating":3.5},
-{"identifier":"gd1994-07-24.147692.schoepsCMC5MK4.ebel.flac1648","date":"1994-07-24","venue":"Soldier Field","coverage":"Chicago, IL","downloads":3196},
-{"identifier":"gd1994-07-24.akgc391.cohen.lee.119591.flac16","date":"1994-07-24","venue":"Soldier Field","coverage":"Chicago, IL","downloads":5330,"avg_rating":3},
-{"identifier":"gd94-07-24.aud.candyman.10087.sbeok.shnf","date":"1994-07-24","venue":"Soldier Field","coverage":"Chicago, IL","downloads":32362,"avg_rating":3.38}
+{"identifier":"gd1975-07-24.140801.sbd.bershaw.flac1644","date":"1975-07-24","venue":"Club Front Studio","coverage":"San Rafael, CA","downloads":4732,"avg_rating":3.5},
+{"identifier":"gd1987-07-24.138228.AKG460omni.gastwirt.miller.sirmick.sbeok.flac16","date":"1987-07-24","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":24857,"avg_rating":5},
+{"identifier":"gd1987-07-24.141768.schoeps.ccm4.daspyknows.flac1644","date":"1987-07-24","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":2323},
+{"identifier":"gd1987-07-24.167404.set3.aud.ebay.andrewf.flac2448","date":"1987-07-24","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":726},
+{"identifier":"gd1987-07-24.pzm.russjcan.92568.sbeok.flac16","date":"1987-07-24","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":86833,"avg_rating":4.33},
+{"identifier":"gd1987-07-24.sbd-set3.unknown.97494.shnf","date":"1987-07-24","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":10123,"avg_rating":3.67},
+{"identifier":"gd1987-07-24.sbdAud.dad.97493.flac16","date":"1987-07-24","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":70205,"avg_rating":4.25},
+{"identifier":"gd1987-07-24.schoeps.painoman.17353.sbeok.shnf","date":"1987-07-24","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":10218,"avg_rating":1},
+{"identifier":"gd1994-07-24.112820.bk.schmit.sbeok.flac16","date":"1994-07-24","venue":"Soldier Field","coverage":"Chicago, IL","downloads":5030,"avg_rating":3.5},
+{"identifier":"gd1994-07-24.147692.schoepsCMC5MK4.ebel.flac1648","date":"1994-07-24","venue":"Soldier Field","coverage":"Chicago, IL","downloads":3211},
+{"identifier":"gd1994-07-24.akgc391.cohen.lee.119591.flac16","date":"1994-07-24","venue":"Soldier Field","coverage":"Chicago, IL","downloads":5339,"avg_rating":3},
+{"identifier":"gd94-07-24.aud.candyman.10087.sbeok.shnf","date":"1994-07-24","venue":"Soldier Field","coverage":"Chicago, IL","downloads":32491,"avg_rating":3.38}
 ],
 "jg": [
-{"identifier":"jg73-07-24.011861.oaitw.fm.unknown.sbeok.t-flac16","date":"1973-07-24","title":"Jerry Garcia live at Homer's Warehouse, Palo Alto, CA on 1973-07-24","downloads":287},
-{"identifier":"jg80-07-24.021536.jgb.sonyECM280.wise-sacks.sbefixed.t-flac16","date":"1980-07-24","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1980-07-24","downloads":123},
-{"identifier":"jg80-07-24.jgb.aud.108004.flac16","date":"1980-07-24","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1980-07-24","downloads":201},
-{"identifier":"jg80-07-24.jgb.aud.schillo-shriver.77929.sbeok.shnf","date":"1980-07-24","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1980-07-24","downloads":193},
-{"identifier":"jg81-07-24.132090.jgb.aud.unknown.berger.t-flac16","date":"1981-07-24","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1981-07-24","downloads":144},
-{"identifier":"jg83-07-24.020736.jgb.nak700.menke.ladner.sbeok.t-flac16","date":"1983-07-24","title":"Jerry Garcia live at Nevada County Fairgrounds, Grass Valley, CA on 1983-07-24","downloads":169},
-{"identifier":"jg83-07-24.aud.motb.0231.flac16","date":"1983-07-24","title":"Jerry Garcia live at Nevada County Fairgrounds, Grass Valley, CA on 1983-07-24","downloads":76},
+{"identifier":"jg73-07-24.011861.oaitw.fm.unknown.sbeok.t-flac16","date":"1973-07-24","title":"Jerry Garcia live at Homer's Warehouse, Palo Alto, CA on 1973-07-24","downloads":295},
+{"identifier":"jg80-07-24.021536.jgb.sonyECM280.wise-sacks.sbefixed.t-flac16","date":"1980-07-24","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1980-07-24","downloads":128},
+{"identifier":"jg80-07-24.jgb.aud.108004.flac16","date":"1980-07-24","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1980-07-24","downloads":206},
+{"identifier":"jg80-07-24.jgb.aud.schillo-shriver.77929.sbeok.shnf","date":"1980-07-24","title":"Jerry Garcia live at Bushnell Auditorium, Hartford, CT on 1980-07-24","downloads":195},
+{"identifier":"jg81-07-24.132090.jgb.aud.unknown.berger.t-flac16","date":"1981-07-24","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1981-07-24","downloads":145},
+{"identifier":"jg83-07-24.020736.jgb.nak700.menke.ladner.sbeok.t-flac16","date":"1983-07-24","title":"Jerry Garcia live at Nevada County Fairgrounds, Grass Valley, CA on 1983-07-24","downloads":170},
+{"identifier":"jg83-07-24.aud.motb.0231.flac16","date":"1983-07-24","title":"Jerry Garcia live at Nevada County Fairgrounds, Grass Valley, CA on 1983-07-24","downloads":77},
 {"identifier":"jg92-07-24.016187.jgb.aud.unknown.ladner.sbeok.t-flac16","date":"1992-07-24","title":"Jerry Garcia live at Cal Expo Amphitheatre, Sacramento, CA on 1992-07-24","downloads":151},
-{"identifier":"jg92-07-24.084442.jgb.sony939.cate.sbeok.t-flac16","date":"1992-07-24","title":"Jerry Garcia live at Cal Expo Amphitheatre, Sacramento, CA on 1992-07-24","downloads":162}
+{"identifier":"jg92-07-24.084442.jgb.sony939.cate.sbeok.t-flac16","date":"1992-07-24","title":"Jerry Garcia live at Cal Expo Amphitheatre, Sacramento, CA on 1992-07-24","downloads":163}
 ]
 }

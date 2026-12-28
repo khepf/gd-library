@@ -1,28 +1,28 @@
 {
 "gd": [
-{"identifier":"gd1982-08-10.137540.akg-ce1.mance.wise.sirmick.sbeok.flac16","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":5010},
-{"identifier":"gd1982-08-10.139779.FOB-BeyerM160.streeter.miller.sirmick.flac2496","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":3855},
-{"identifier":"gd1982-08-10.140988.sbd.streeter.smith.miller.clugston.flac1644","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":3324},
-{"identifier":"gd1982-08-10.140989.sbd.streeter.smith.miller.clugston.flac2496","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":4264},
-{"identifier":"gd1982-08-10.145223.fob.beyer.m160.streeter.miller.sirmick.flac1644","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":3839},
-{"identifier":"gd1982-08-10.152133.mouth.akg-ce1.mac.uherarchive.rogers.wise.flac2444","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":2451},
-{"identifier":"gd1982-08-10.155680.ohr-sony-ecm23f-tcd5m.flac16","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":5945,"avg_rating":5},
-{"identifier":"gd1982-08-10.akg-ce1.mance.cbass.82875.sbeok.flac16","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":17567,"avg_rating":4.75},
-{"identifier":"gd1982-08-10.mtx.seamons.102902.flac16","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":12590,"avg_rating":4.33},
-{"identifier":"gd1982-08-10.mtx.seamons.86585.sbeok.shnf","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":37134,"avg_rating":4.9},
-{"identifier":"gd1982-08-10.mtx.seamons.fix.92073.sbeok.flac16","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":12070,"avg_rating":4.5},
-{"identifier":"gd1982-08-10.sbd.kempa.334.shnf","date":"1982-08-10","venue":"Iowa Fieldhouse - University of Iowa","coverage":"Iowa City, IA","downloads":4802,"avg_rating":4},
-{"identifier":"gd1982-08-10.sbd.miller.102577.flac16","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":26698,"avg_rating":4.83},
-{"identifier":"gd82-08-10.sbd.miller.12453.sbeok.shnf","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":194606,"avg_rating":4.88}
+{"identifier":"gd1982-08-10.137540.akg-ce1.mance.wise.sirmick.sbeok.flac16","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":5055},
+{"identifier":"gd1982-08-10.139779.FOB-BeyerM160.streeter.miller.sirmick.flac2496","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":3872},
+{"identifier":"gd1982-08-10.140988.sbd.streeter.smith.miller.clugston.flac1644","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":3328},
+{"identifier":"gd1982-08-10.140989.sbd.streeter.smith.miller.clugston.flac2496","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":4274},
+{"identifier":"gd1982-08-10.145223.fob.beyer.m160.streeter.miller.sirmick.flac1644","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":3867},
+{"identifier":"gd1982-08-10.152133.mouth.akg-ce1.mac.uherarchive.rogers.wise.flac2444","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":2465},
+{"identifier":"gd1982-08-10.155680.ohr-sony-ecm23f-tcd5m.flac16","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":5991,"avg_rating":5},
+{"identifier":"gd1982-08-10.akg-ce1.mance.cbass.82875.sbeok.flac16","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":17731,"avg_rating":4.75},
+{"identifier":"gd1982-08-10.mtx.seamons.102902.flac16","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":12602,"avg_rating":4.33},
+{"identifier":"gd1982-08-10.mtx.seamons.86585.sbeok.shnf","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":37143,"avg_rating":4.9},
+{"identifier":"gd1982-08-10.mtx.seamons.fix.92073.sbeok.flac16","date":"1982-08-10","venue":"University Of Iowa Fieldhouse","coverage":"Iowa City, IA","downloads":12077,"avg_rating":4.5},
+{"identifier":"gd1982-08-10.sbd.kempa.334.shnf","date":"1982-08-10","venue":"Iowa Fieldhouse - University of Iowa","coverage":"Iowa City, IA","downloads":4815,"avg_rating":4},
+{"identifier":"gd1982-08-10.sbd.miller.102577.flac16","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":26721,"avg_rating":4.83},
+{"identifier":"gd82-08-10.sbd.miller.12453.sbeok.shnf","date":"1982-08-10","venue":"University of Iowa","coverage":"Iowa City, IA","downloads":194773,"avg_rating":4.88}
 ],
 "jg": [
-{"identifier":"jg79-08-10.012590.recon.jvc.jarret.jupille.sbeok.t-flac16","date":"1979-08-10","title":"Jerry Garcia live at Temple Beautiful, San Francisco, CA on 1979-08-10","downloads":124},
-{"identifier":"jg79-08-10.081311.recon.nak700.menke.sbeok.t-flac16","date":"1979-08-10","title":"Jerry Garcia live at Temple Beautiful, San Francisco, CA on 1979-08-10","downloads":469},
-{"identifier":"jg84-08-10.020750.jgb.fob-nak300.reutelhuber.miller.sbeok.t-flac16","date":"1984-08-10","title":"Jerry Garcia live at Rocky Glen Amusement Park, Moosic, PA on 1984-08-10","downloads":172},
-{"identifier":"jg84-08-10.077917.jgb.senn421.vita.minches.t-flac16","date":"1984-08-10","title":"Jerry Garcia live at Rocky Glen Amusement Park, Moosic, PA on 1984-08-10","downloads":214},
-{"identifier":"jg85-08-10.011145.jgb.nak700.connor.sbeok.t-flac16","date":"1985-08-10","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1985-08-10","downloads":229},
-{"identifier":"jg91-08-10.014932.jgb.aud.unknown.ladner.sbeok.t-flac16","date":"1991-08-10","title":"Jerry Garcia live at French's Camp on the Eel River, Piercy, CA on 1991-08-10","downloads":206},
-{"identifier":"jg91-08-10.030813.jgb.schoepsCMC32.buick-katzeff-hughes.minches.sbeok.t-flac16","date":"1991-08-10","title":"Jerry Garcia live at French's Camp on the Eel River, Piercy, CA on 1991-08-10","downloads":244},
-{"identifier":"jg91-08-10.033421.jgb.fob-schoeps.unknown.sbeok.t-flac16","date":"1991-08-10","title":"Jerry Garcia live at French's Camp on the Eel River, Piercy, CA on 1991-08-10","downloads":293}
+{"identifier":"jg79-08-10.012590.recon.jvc.jarret.jupille.sbeok.t-flac16","date":"1979-08-10","title":"Jerry Garcia live at Temple Beautiful, San Francisco, CA on 1979-08-10","downloads":126},
+{"identifier":"jg79-08-10.081311.recon.nak700.menke.sbeok.t-flac16","date":"1979-08-10","title":"Jerry Garcia live at Temple Beautiful, San Francisco, CA on 1979-08-10","downloads":485},
+{"identifier":"jg84-08-10.020750.jgb.fob-nak300.reutelhuber.miller.sbeok.t-flac16","date":"1984-08-10","title":"Jerry Garcia live at Rocky Glen Amusement Park, Moosic, PA on 1984-08-10","downloads":177},
+{"identifier":"jg84-08-10.077917.jgb.senn421.vita.minches.t-flac16","date":"1984-08-10","title":"Jerry Garcia live at Rocky Glen Amusement Park, Moosic, PA on 1984-08-10","downloads":219},
+{"identifier":"jg85-08-10.011145.jgb.nak700.connor.sbeok.t-flac16","date":"1985-08-10","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1985-08-10","downloads":230},
+{"identifier":"jg91-08-10.014932.jgb.aud.unknown.ladner.sbeok.t-flac16","date":"1991-08-10","title":"Jerry Garcia live at French's Camp on the Eel River, Piercy, CA on 1991-08-10","downloads":207},
+{"identifier":"jg91-08-10.030813.jgb.schoepsCMC32.buick-katzeff-hughes.minches.sbeok.t-flac16","date":"1991-08-10","title":"Jerry Garcia live at French's Camp on the Eel River, Piercy, CA on 1991-08-10","downloads":258},
+{"identifier":"jg91-08-10.033421.jgb.fob-schoeps.unknown.sbeok.t-flac16","date":"1991-08-10","title":"Jerry Garcia live at French's Camp on the Eel River, Piercy, CA on 1991-08-10","downloads":294}
 ]
 }

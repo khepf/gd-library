@@ -1,25 +1,25 @@
 {
 "gd": [
-{"identifier":"gd1969-07-11.123417.sbd.latvala.lee.smith.flac24","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadow Park","coverage":"Queens, NY","downloads":15855,"avg_rating":5},
-{"identifier":"gd1969-07-11.123418.sbd.latvala-lee-smith.flac16","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadow Park","coverage":"Queens, NY","downloads":4648,"avg_rating":4},
-{"identifier":"gd1969-07-11.127258.sbd.kaplan.flac16","date":"1969-07-11","venue":"New York State Pavilion","coverage":"Flushing Meadows, Queens, New York, NY","downloads":4634,"avg_rating":3.5},
-{"identifier":"gd1969-07-11.136663.sbd.sirmick.flac16","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadows Park","coverage":"Queens, NY","downloads":6649},
-{"identifier":"gd1969-07-11.153553.aud.flac1644","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadows Park","coverage":"Queens, NY","downloads":1871},
-{"identifier":"gd69-07-11.sbd.hanno.4644.sbeok.shnf","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadow Park","coverage":"Queens, NY","downloads":32371,"avg_rating":4},
-{"identifier":"gd70-07-11.aud.cotsman.9379.sbefail.shnf","date":"1970-07-11","venue":"Fillmore East","coverage":"New York City, NY","downloads":79138,"avg_rating":4.08},
-{"identifier":"gd1979-07-11.153601.gth-outtakes.flyingM.flac1644","date":"1979-07-11","venue":"Studio Rehersal, Club Front","coverage":"San Rafael, CA","downloads":2551,"avg_rating":5},
-{"identifier":"gd1979-07-11.153602.gth-outtakes.flyingM.flac2496","date":"1979-07-11","venue":"Studio Rehersal, Club Front","coverage":"San Rafael, CA","downloads":2060},
-{"identifier":"gd1979-07-11.164873.GoToHeavenOuttakes.v2.flac1644","date":"1979-07-11","venue":"Club Front","coverage":"San Rafael, CA","downloads":1387,"avg_rating":5},
-{"identifier":"gd1979-07-11.164874.GoToHeavenOuttakes.v2.flac2496","date":"1979-07-11","venue":"Club Front","coverage":"San Rafael, CA","downloads":1347},
-{"identifier":"gd1981-07-11.122830.sailorsaint.mtx.seamons.flac16","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":5463},
-{"identifier":"gd1981-07-11.152769.senn421.vita.miller.clugston.flac1648","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":6737,"avg_rating":4},
-{"identifier":"gd1981-07-11.152770.senn421.vita.miller.clugston.flac2496","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":5395,"avg_rating":4},
-{"identifier":"gd1981-07-11.175192.sbd.tape2.miller.remaster.flac1644","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":931},
-{"identifier":"gd1981-07-11.176353.aud.bernstein.ackerman.noel.flac2496","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":648},
-{"identifier":"gd81-07-11.senn441.munder.7370.sbeok.shnf","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":60430,"avg_rating":4.43},
-{"identifier":"gd81-07-11.set2-sbd.fink.14020.sbeok.shnf","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":24138,"avg_rating":4.45}
+{"identifier":"gd1969-07-11.123417.sbd.latvala.lee.smith.flac24","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadow Park","coverage":"Queens, NY","downloads":15888,"avg_rating":5},
+{"identifier":"gd1969-07-11.123418.sbd.latvala-lee-smith.flac16","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadow Park","coverage":"Queens, NY","downloads":4652,"avg_rating":4},
+{"identifier":"gd1969-07-11.127258.sbd.kaplan.flac16","date":"1969-07-11","venue":"New York State Pavilion","coverage":"Flushing Meadows, Queens, New York, NY","downloads":4646,"avg_rating":3.5},
+{"identifier":"gd1969-07-11.136663.sbd.sirmick.flac16","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadows Park","coverage":"Queens, NY","downloads":6676},
+{"identifier":"gd1969-07-11.153553.aud.flac1644","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadows Park","coverage":"Queens, NY","downloads":1889},
+{"identifier":"gd69-07-11.sbd.hanno.4644.sbeok.shnf","date":"1969-07-11","venue":"NY State Pavilion, Flushing Meadow Park","coverage":"Queens, NY","downloads":32435,"avg_rating":4},
+{"identifier":"gd70-07-11.aud.cotsman.9379.sbefail.shnf","date":"1970-07-11","venue":"Fillmore East","coverage":"New York City, NY","downloads":79218,"avg_rating":4.08},
+{"identifier":"gd1979-07-11.153601.gth-outtakes.flyingM.flac1644","date":"1979-07-11","venue":"Studio Rehersal, Club Front","coverage":"San Rafael, CA","downloads":2552,"avg_rating":5},
+{"identifier":"gd1979-07-11.153602.gth-outtakes.flyingM.flac2496","date":"1979-07-11","venue":"Studio Rehersal, Club Front","coverage":"San Rafael, CA","downloads":2068},
+{"identifier":"gd1979-07-11.164873.GoToHeavenOuttakes.v2.flac1644","date":"1979-07-11","venue":"Club Front","coverage":"San Rafael, CA","downloads":1395,"avg_rating":5},
+{"identifier":"gd1979-07-11.164874.GoToHeavenOuttakes.v2.flac2496","date":"1979-07-11","venue":"Club Front","coverage":"San Rafael, CA","downloads":1351},
+{"identifier":"gd1981-07-11.122830.sailorsaint.mtx.seamons.flac16","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":5468},
+{"identifier":"gd1981-07-11.152769.senn421.vita.miller.clugston.flac1648","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":6745,"avg_rating":4},
+{"identifier":"gd1981-07-11.152770.senn421.vita.miller.clugston.flac2496","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":5433,"avg_rating":4},
+{"identifier":"gd1981-07-11.175192.sbd.tape2.miller.remaster.flac1644","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":953},
+{"identifier":"gd1981-07-11.176353.aud.bernstein.ackerman.noel.flac2496","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":651},
+{"identifier":"gd81-07-11.senn441.munder.7370.sbeok.shnf","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":60580,"avg_rating":4.43},
+{"identifier":"gd81-07-11.set2-sbd.fink.14020.sbeok.shnf","date":"1981-07-11","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":24167,"avg_rating":4.45}
 ],
 "jg": [
-{"identifier":"jg73-07-11.008075.jgms.psbd.jupille.sbeok.t-flac16","date":"1973-07-11","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1973-07-11","downloads":142}
+{"identifier":"jg73-07-11.008075.jgms.psbd.jupille.sbeok.t-flac16","date":"1973-07-11","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1973-07-11","downloads":143}
 ]
 }

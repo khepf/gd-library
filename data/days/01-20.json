@@ -1,22 +1,22 @@
 {
 "gd": [
-{"identifier":"gd1968-01-20.sbd.abe.4990.sbeok.shnf","date":"1968-01-20","venue":"Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":7085,"avg_rating":4.2},
-{"identifier":"gd1968-01-20.sbd.clugston.5181.sbeok.shnf","date":"1968-01-20","venue":"Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":9435,"avg_rating":5},
-{"identifier":"gd1968-01-20.sbd.miller.97340.sbeok.flac16","date":"1968-01-20","venue":"Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":44152,"avg_rating":4.9},
-{"identifier":"gd1968-01-20.sbd.ward.47.sbeok.shnf","date":"1968-01-20","venue":"Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":5946,"avg_rating":4.2},
-{"identifier":"gd68-01-20.sbd.jools.19470.sbe-fixed.shnf","date":"1968-01-20","venue":"The Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":79884,"avg_rating":4.83},
-{"identifier":"gd1979-01-20.110977.nak700-moore.berger.flac24","date":"1979-01-20","venue":"Shea's Buffalo Theater","coverage":"Buffalo, NY","downloads":6014},
-{"identifier":"gd1979-01-20.124861.eywood.flac16","date":"1979-01-20","venue":"Shea's Buffalo Theater","coverage":"Buffalo, NY","downloads":8265,"avg_rating":4.67},
-{"identifier":"gd1979-01-20.aud.claridge.wise.312.sbeok.shnf","date":"1979-01-20","venue":"Shea's Theater","coverage":"Buffalo, NY","downloads":13418,"avg_rating":5},
-{"identifier":"gd1979-01-20.fob.nak700.moore.miller.99385.sbeok.flac16","date":"1979-01-20","venue":"Shea's Theatre","coverage":"Buffalo, NY","downloads":21254,"avg_rating":4.25},
-{"identifier":"gd1979-01-20.nak700-moore.berger-tallmadge.86374.flac16","date":"1979-01-20","venue":"Shea's Theater","coverage":"Buffalo, NY","downloads":8348,"avg_rating":4},
-{"identifier":"gd1979-01-20.nak700.moore.bertha.100025.flac16","date":"1979-01-20","venue":"Shea's Theatre","coverage":"Buffalo, NY","downloads":32111,"avg_rating":4.44},
-{"identifier":"gd1979-01-20.nak700.moore.miller.19413.sbeok.shnf","date":"1979-01-20","venue":"Shea's Theater","coverage":"Buffalo, NY","downloads":10740,"avg_rating":4},
-{"identifier":"gd79-01-20.naks.moore.12575.sbeok.shnf","date":"1979-01-20","venue":"Shea's Buffalo Theater","coverage":"Buffalo, NY","downloads":66645,"avg_rating":3.9},
-{"identifier":"gd1984-01-20.154034.mtx.photoleon.flac166","date":"1984-01-20","venue":"Carrier Dome, Syracuse U","coverage":"Syracuse, NY","downloads":27829,"avg_rating":4}
+{"identifier":"gd1968-01-20.sbd.abe.4990.sbeok.shnf","date":"1968-01-20","venue":"Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":7097,"avg_rating":4.2},
+{"identifier":"gd1968-01-20.sbd.clugston.5181.sbeok.shnf","date":"1968-01-20","venue":"Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":9461,"avg_rating":5},
+{"identifier":"gd1968-01-20.sbd.miller.97340.sbeok.flac16","date":"1968-01-20","venue":"Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":44182,"avg_rating":4.9},
+{"identifier":"gd1968-01-20.sbd.ward.47.sbeok.shnf","date":"1968-01-20","venue":"Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":5956,"avg_rating":4.2},
+{"identifier":"gd68-01-20.sbd.jools.19470.sbe-fixed.shnf","date":"1968-01-20","venue":"The Eureka Municipal Auditorium","coverage":"Eureka, CA","downloads":79916,"avg_rating":4.83},
+{"identifier":"gd1979-01-20.110977.nak700-moore.berger.flac24","date":"1979-01-20","venue":"Shea's Buffalo Theater","coverage":"Buffalo, NY","downloads":6085},
+{"identifier":"gd1979-01-20.124861.eywood.flac16","date":"1979-01-20","venue":"Shea's Buffalo Theater","coverage":"Buffalo, NY","downloads":8271,"avg_rating":4.67},
+{"identifier":"gd1979-01-20.aud.claridge.wise.312.sbeok.shnf","date":"1979-01-20","venue":"Shea's Theater","coverage":"Buffalo, NY","downloads":13467,"avg_rating":5},
+{"identifier":"gd1979-01-20.fob.nak700.moore.miller.99385.sbeok.flac16","date":"1979-01-20","venue":"Shea's Theatre","coverage":"Buffalo, NY","downloads":21273,"avg_rating":4.25},
+{"identifier":"gd1979-01-20.nak700-moore.berger-tallmadge.86374.flac16","date":"1979-01-20","venue":"Shea's Theater","coverage":"Buffalo, NY","downloads":8369,"avg_rating":4},
+{"identifier":"gd1979-01-20.nak700.moore.bertha.100025.flac16","date":"1979-01-20","venue":"Shea's Theatre","coverage":"Buffalo, NY","downloads":32194,"avg_rating":4.44},
+{"identifier":"gd1979-01-20.nak700.moore.miller.19413.sbeok.shnf","date":"1979-01-20","venue":"Shea's Theater","coverage":"Buffalo, NY","downloads":10774,"avg_rating":4},
+{"identifier":"gd79-01-20.naks.moore.12575.sbeok.shnf","date":"1979-01-20","venue":"Shea's Buffalo Theater","coverage":"Buffalo, NY","downloads":66767,"avg_rating":3.9},
+{"identifier":"gd1984-01-20.154034.mtx.photoleon.flac166","date":"1984-01-20","venue":"Carrier Dome, Syracuse U","coverage":"Syracuse, NY","downloads":27877,"avg_rating":4}
 ],
 "jg": [
 {"identifier":"jg72-01-20.009766.jgms.sbd.unknown.t-flac16","date":"1972-01-20","title":"Jerry Garcia live at Lion's Share, San Anselmo, CA on 1972-01-20","downloads":214},
-{"identifier":"jg80-01-20.016868.jgb.sbd.ladner.sbeok.t-flac16","date":"1980-01-20","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1980-01-20","downloads":230}
+{"identifier":"jg80-01-20.016868.jgb.sbd.ladner.sbeok.t-flac16","date":"1980-01-20","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1980-01-20","downloads":245}
 ]
 }

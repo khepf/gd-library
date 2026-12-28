@@ -1,13 +1,13 @@
 {
 "gd": [
-{"identifier":"gd1971-01-21.131516.aud.miller.flac24","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":28570,"avg_rating":3.67},
-{"identifier":"gd1971-01-21.131517.aud.miller.flac16","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":23241,"avg_rating":3.83},
-{"identifier":"gd1971-01-21.153406.sbd.partial.martin.smith.clugston.flac1648","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":2685},
-{"identifier":"gd1971-01-21.153417.sbd.partial.martin.smith.clugston.flac2496","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":3417},
-{"identifier":"gd1971-01-21.153470.mtx.tobin.flac16","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":3075},
-{"identifier":"gd1971-01-21.153471.dts.tobin.flac16","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":191},
-{"identifier":"gd1971-01-21.153472.5-1.tobin.flac1648","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":2080},
-{"identifier":"gd79-01-21.aud.cole.19083.sbeok.shnf","date":"1979-01-21","venue":"Masonic Temple","coverage":"Detroit, MI","downloads":44445,"avg_rating":3.47}
+{"identifier":"gd1971-01-21.131516.aud.miller.flac24","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":28838,"avg_rating":3.67},
+{"identifier":"gd1971-01-21.131517.aud.miller.flac16","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":23453,"avg_rating":3.83},
+{"identifier":"gd1971-01-21.153406.sbd.partial.martin.smith.clugston.flac1648","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":2757},
+{"identifier":"gd1971-01-21.153417.sbd.partial.martin.smith.clugston.flac2496","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":3497},
+{"identifier":"gd1971-01-21.153470.mtx.tobin.flac16","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":3132},
+{"identifier":"gd1971-01-21.153471.dts.tobin.flac16","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":194},
+{"identifier":"gd1971-01-21.153472.5-1.tobin.flac1648","date":"1971-01-21","venue":"Freeborn Hall, University of California","coverage":"Davis, CA","downloads":2137},
+{"identifier":"gd79-01-21.aud.cole.19083.sbeok.shnf","date":"1979-01-21","venue":"Masonic Temple","coverage":"Detroit, MI","downloads":44580,"avg_rating":3.47}
 ],
 "jg": [
 {"identifier":"jg83-01-21.020506.interview.estades.t-flac16","date":"1983-01-21","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1983-01-21","downloads":94}

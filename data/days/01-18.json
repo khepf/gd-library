@@ -1,22 +1,22 @@
 {
 "gd": [
-{"identifier":"gd1969-01-18.tv.ukmutt.33931.flac16","date":"1969-01-18","venue":"CBS Studios in West Hollywood","coverage":"West Hollywood, CA","downloads":208941,"avg_rating":4.22},
-{"identifier":"gd1978-01-18.170167.sbd.new.clugston.flac1644","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":1391},
-{"identifier":"gd1978-01-18.170168.sony.ecm270.menke.miller.clugston.flac1648","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":681},
-{"identifier":"gd1978-01-18.170169.sony.ecm270.menke.miller.clugston.flac2496","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":995,"avg_rating":5},
-{"identifier":"gd78-01-18.aud-set2.vernon.18656.sbeok.shnf","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":8206,"avg_rating":3.5},
-{"identifier":"gd78-01-18.sbd.cotsman.13101.sbeok.shnf","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":48020,"avg_rating":3.75},
-{"identifier":"gd1979-01-18.akg-shure.friend.andrewf.106899.flac24","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":4010},
-{"identifier":"gd1979-01-18.akg-shure.friend.andrewf.106900.flac16","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":4317},
-{"identifier":"gd1979-01-18.nak300.rolfe.miller.100209.sbeok.flac16","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":17142,"avg_rating":4.57},
-{"identifier":"gd1979-01-18.nak300.rolfe.miller.100210.flac24","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":5184,"avg_rating":3},
-{"identifier":"gd1979-01-18.sbd.miller.102444.flac16","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":6205},
-{"identifier":"gd1979-01-18.sbd.miller.fix-102444.103186.flac16","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":35770,"avg_rating":4.67},
-{"identifier":"gd79-01-18.rolfe.vernon.17175.sbeok.shnf","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":27821,"avg_rating":2.75},
-{"identifier":"gd79-01-18.senn.fishman.13058.sbeok.shnf","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":8674,"avg_rating":3}
+{"identifier":"gd1969-01-18.tv.ukmutt.33931.flac16","date":"1969-01-18","venue":"CBS Studios in West Hollywood","coverage":"West Hollywood, CA","downloads":209017,"avg_rating":4.22},
+{"identifier":"gd1978-01-18.170167.sbd.new.clugston.flac1644","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":1422},
+{"identifier":"gd1978-01-18.170168.sony.ecm270.menke.miller.clugston.flac1648","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":691},
+{"identifier":"gd1978-01-18.170169.sony.ecm270.menke.miller.clugston.flac2496","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":1014,"avg_rating":5},
+{"identifier":"gd78-01-18.aud-set2.vernon.18656.sbeok.shnf","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":8244,"avg_rating":3.5},
+{"identifier":"gd78-01-18.sbd.cotsman.13101.sbeok.shnf","date":"1978-01-18","venue":"Stockton Civic Auditorium","coverage":"Stockton, CA","downloads":48073,"avg_rating":3.75},
+{"identifier":"gd1979-01-18.akg-shure.friend.andrewf.106899.flac24","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":4077},
+{"identifier":"gd1979-01-18.akg-shure.friend.andrewf.106900.flac16","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":4390},
+{"identifier":"gd1979-01-18.nak300.rolfe.miller.100209.sbeok.flac16","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":17200,"avg_rating":4.57},
+{"identifier":"gd1979-01-18.nak300.rolfe.miller.100210.flac24","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":5198,"avg_rating":3},
+{"identifier":"gd1979-01-18.sbd.miller.102444.flac16","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":6212},
+{"identifier":"gd1979-01-18.sbd.miller.fix-102444.103186.flac16","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":35796,"avg_rating":4.67},
+{"identifier":"gd79-01-18.rolfe.vernon.17175.sbeok.shnf","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":27846,"avg_rating":2.75},
+{"identifier":"gd79-01-18.senn.fishman.13058.sbeok.shnf","date":"1979-01-18","venue":"Providence Civic Center","coverage":"Providence, RI","downloads":8686,"avg_rating":3}
 ],
 "jg": [
-{"identifier":"jg74-01-18.008873.jgms.sonyECM250.falanga.jupille.sbeok.t-flac16","date":"1974-01-18","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1974-01-18","downloads":299},
-{"identifier":"jg83-01-18.102436.jgb.aud.unknown.tenner.t-flac16","date":"1983-01-18","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1983-01-18","downloads":105}
+{"identifier":"jg74-01-18.008873.jgms.sonyECM250.falanga.jupille.sbeok.t-flac16","date":"1974-01-18","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1974-01-18","downloads":312},
+{"identifier":"jg83-01-18.102436.jgb.aud.unknown.tenner.t-flac16","date":"1983-01-18","title":"Jerry Garcia live at Catalyst, Santa Cruz, CA on 1983-01-18","downloads":106}
 ]
 }

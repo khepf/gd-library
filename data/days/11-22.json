@@ -1,29 +1,29 @@
 {
 "gd": [
-{"identifier":"gd1968-11-22.aud-goodbear.cotsman.21933.sbefail.shnf","date":"1968-11-22","venue":"Veterans Hall","coverage":"Columbus, OH","downloads":21116,"avg_rating":3.2},
-{"identifier":"gd68-11-22.aud.cotsman.10088.sbeok.shnf","date":"1968-11-22","venue":"Columbus Veterans Hall","coverage":"Columbus, OH","downloads":27938,"avg_rating":3.41},
-{"identifier":"gd1972-11-22.115730.sbd.miller.flac16","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":12894,"avg_rating":4.5},
-{"identifier":"gd1972-11-22.141188.sbd.menke.lee.smith.miller.clugston.flac1644","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":3843},
-{"identifier":"gd1972-11-22.141189.sbd.menke.lee.smith.miller.clugston.flac2496","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":5119},
-{"identifier":"gd1972-11-22.sbd.fixed.miller.115765.flac16","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":29830,"avg_rating":5},
-{"identifier":"gd72-11-22.sbd.lai.4081.sbeok.shnf","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":54650,"avg_rating":4.27},
-{"identifier":"gd1985-11-22.135125.aud.bernstein.flac2448","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2611},
-{"identifier":"gd1985-11-22.135126.aud.bernstein.flac1644","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2220},
-{"identifier":"gd1985-11-22.135607.mtx.tobin.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2826},
-{"identifier":"gd1985-11-22.135608.dts.tobin.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":1088},
-{"identifier":"gd1985-11-22.135609.bhp5-1.flac1648","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":3514},
-{"identifier":"gd1985-11-22.166954.nak700.wagner.miller.clugston.flac1648","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":478},
-{"identifier":"gd1985-11-22.166955.nak700.wagner.miller.clugston.flac2496","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":420},
-{"identifier":"gd1985-11-22.sbd.miller.77404.sbeok.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":9502},
-{"identifier":"gd1985-11-22.sbd.walker-scotton.miller.105993.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":28401,"avg_rating":4.67},
-{"identifier":"gd1985-11-22.uher.guch.anon.russjcan.98520.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":6666,"avg_rating":5},
-{"identifier":"gd85-11-22.sbd.barbella.9709.sbeok.shnf","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":22575,"avg_rating":3.86}
+{"identifier":"gd1968-11-22.aud-goodbear.cotsman.21933.sbefail.shnf","date":"1968-11-22","venue":"Veterans Hall","coverage":"Columbus, OH","downloads":21189,"avg_rating":3.2},
+{"identifier":"gd68-11-22.aud.cotsman.10088.sbeok.shnf","date":"1968-11-22","venue":"Columbus Veterans Hall","coverage":"Columbus, OH","downloads":27991,"avg_rating":3.41},
+{"identifier":"gd1972-11-22.115730.sbd.miller.flac16","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":12953,"avg_rating":4.5},
+{"identifier":"gd1972-11-22.141188.sbd.menke.lee.smith.miller.clugston.flac1644","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":3858},
+{"identifier":"gd1972-11-22.141189.sbd.menke.lee.smith.miller.clugston.flac2496","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":5144},
+{"identifier":"gd1972-11-22.sbd.fixed.miller.115765.flac16","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":29947,"avg_rating":5},
+{"identifier":"gd72-11-22.sbd.lai.4081.sbeok.shnf","date":"1972-11-22","venue":"Austin Municipal Auditorium","coverage":"Austin, TX","downloads":54733,"avg_rating":4.27},
+{"identifier":"gd1985-11-22.135125.aud.bernstein.flac2448","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2620},
+{"identifier":"gd1985-11-22.135126.aud.bernstein.flac1644","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2250},
+{"identifier":"gd1985-11-22.135607.mtx.tobin.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2828},
+{"identifier":"gd1985-11-22.135608.dts.tobin.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":1111},
+{"identifier":"gd1985-11-22.135609.bhp5-1.flac1648","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":3526},
+{"identifier":"gd1985-11-22.166954.nak700.wagner.miller.clugston.flac1648","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":483},
+{"identifier":"gd1985-11-22.166955.nak700.wagner.miller.clugston.flac2496","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":425},
+{"identifier":"gd1985-11-22.sbd.miller.77404.sbeok.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":9523},
+{"identifier":"gd1985-11-22.sbd.walker-scotton.miller.105993.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":28438,"avg_rating":4.67},
+{"identifier":"gd1985-11-22.uher.guch.anon.russjcan.98520.flac16","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":6670,"avg_rating":5},
+{"identifier":"gd85-11-22.sbd.barbella.9709.sbeok.shnf","date":"1985-11-22","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":22586,"avg_rating":3.86}
 ],
 "jg": [
-{"identifier":"jg75-11-22.020552.jgb.paud.unknown.t-flac16","date":"1975-11-22","title":"Jerry Garcia live at St. Paul Civic Center Theatre, St. Paul, MN on 1975-11-22","downloads":120},
-{"identifier":"jg75-11-22.138733.jgb.shure545.andrewf.flac16","date":"1975-11-22","title":"Jerry Garcia live at St. Paul Civic Center Theatre, St. Paul, MN on 1975-11-22","downloads":210},
-{"identifier":"jg75-11-22.141929.jgb.shure545.overlid.knudsen.gems.t-flac1648","date":"1975-11-22","title":"Jerry Garcia live at St. Paul Civic Center Theatre, St. Paul, MN on 1975-11-22","downloads":412},
-{"identifier":"jg91-11-22.009461.jgb.fob-schoeps.unknown.greider-eD.t-flac16","date":"1991-11-22","title":"Jerry Garcia live at Rosemont Horizon, Rosemont, IL on 1991-11-22","downloads":236},
-{"identifier":"jg91-11-22.111927.jgb.fob-sonicstudios.schmit.mallick.t-flac16","date":"1991-11-22","title":"Jerry Garcia live at Rosemont Horizon, Rosemont, IL on 1991-11-22","downloads":201}
+{"identifier":"jg75-11-22.020552.jgb.paud.unknown.t-flac16","date":"1975-11-22","title":"Jerry Garcia live at St. Paul Civic Center Theatre, St. Paul, MN on 1975-11-22","downloads":122},
+{"identifier":"jg75-11-22.138733.jgb.shure545.andrewf.flac16","date":"1975-11-22","title":"Jerry Garcia live at St. Paul Civic Center Theatre, St. Paul, MN on 1975-11-22","downloads":213},
+{"identifier":"jg75-11-22.141929.jgb.shure545.overlid.knudsen.gems.t-flac1648","date":"1975-11-22","title":"Jerry Garcia live at St. Paul Civic Center Theatre, St. Paul, MN on 1975-11-22","downloads":416},
+{"identifier":"jg91-11-22.009461.jgb.fob-schoeps.unknown.greider-eD.t-flac16","date":"1991-11-22","title":"Jerry Garcia live at Rosemont Horizon, Rosemont, IL on 1991-11-22","downloads":255},
+{"identifier":"jg91-11-22.111927.jgb.fob-sonicstudios.schmit.mallick.t-flac16","date":"1991-11-22","title":"Jerry Garcia live at Rosemont Horizon, Rosemont, IL on 1991-11-22","downloads":205}
 ]
 }

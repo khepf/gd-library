@@ -3,20 +3,20 @@
 {"identifier":"gd1966-11-18.169429.sbd-partial.flegel.flac1648","date":"1966-11-18","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":1058},
 {"identifier":"gd1966-11-18.169606.sbd-partial-newtransfer-pc.flegel.flac1648","date":"1966-11-18","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":2010},
 {"identifier":"gd1966-11-18.169871.sbd.flegel.ciaffa.miller.flac2444","date":"1966-11-18","venue":"Fillmore Auditorium","coverage":"San Francisco, CA","downloads":1818,"avg_rating":4},
-{"identifier":"gd1972-11-18.123077.sbd.miller.flac16","date":"1972-11-18","venue":"Hofheinz Pavilion","coverage":"Houston, TX","downloads":39587,"avg_rating":4.88},
-{"identifier":"gd1972-11-18.sbd-set2.lai.9182.shnf","date":"1972-11-18","venue":"Hofheinz Pavilion - University of Houston","coverage":"Houston, TX","downloads":15034,"avg_rating":4.4},
-{"identifier":"gd72-11-18.set2-sbd.cotsman.9002.sbeok.shnf","date":"1972-11-18","venue":"Hofheinz Pavilion","coverage":"Houston, TX","downloads":59529,"avg_rating":4.48},
-{"identifier":"gd1978-11-18.sbd.miller.81131.sbeok.flac16","date":"1978-11-18","venue":"Uptown Theatre","coverage":"Chicago, IL","downloads":42080,"avg_rating":4.38},
-{"identifier":"gd1978-11-18.sbd.wiley.11489.sbeok.shnf","date":"1978-11-18","venue":"Uptown Theatre","coverage":"Chicago, IL","downloads":7632,"avg_rating":5},
-{"identifier":"gd78-11-18.aud.wiley.11490.sbeok.shnf","date":"1978-11-18","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":23444,"avg_rating":5},
-{"identifier":"gd78-11-18.sbd.cotsman.12080.sbeok.shnf","date":"1978-11-18","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":17496,"avg_rating":4}
+{"identifier":"gd1972-11-18.123077.sbd.miller.flac16","date":"1972-11-18","venue":"Hofheinz Pavilion","coverage":"Houston, TX","downloads":40081,"avg_rating":4.88},
+{"identifier":"gd1972-11-18.sbd-set2.lai.9182.shnf","date":"1972-11-18","venue":"Hofheinz Pavilion - University of Houston","coverage":"Houston, TX","downloads":15527,"avg_rating":4.4},
+{"identifier":"gd72-11-18.set2-sbd.cotsman.9002.sbeok.shnf","date":"1972-11-18","venue":"Hofheinz Pavilion","coverage":"Houston, TX","downloads":59908,"avg_rating":4.48},
+{"identifier":"gd1978-11-18.sbd.miller.81131.sbeok.flac16","date":"1978-11-18","venue":"Uptown Theatre","coverage":"Chicago, IL","downloads":42959,"avg_rating":4.38},
+{"identifier":"gd1978-11-18.sbd.wiley.11489.sbeok.shnf","date":"1978-11-18","venue":"Uptown Theatre","coverage":"Chicago, IL","downloads":7745,"avg_rating":5},
+{"identifier":"gd78-11-18.aud.wiley.11490.sbeok.shnf","date":"1978-11-18","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":23573,"avg_rating":5},
+{"identifier":"gd78-11-18.sbd.cotsman.12080.sbeok.shnf","date":"1978-11-18","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":17580,"avg_rating":4}
 ],
 "jg": [
-{"identifier":"jg75-11-18.008656.jgb.sonyECMs.menke-falanga.t-flac16","date":"1975-11-18","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1975-11-18","downloads":410},
-{"identifier":"jg79-11-18.106894.jgb.sony.angus-hart.t-flac16","date":"1979-11-18","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1979-11-18","downloads":114},
-{"identifier":"jg79-11-18.13340.jgb.aud.angus-ladner.sbeok.shnf","date":"1979-11-18","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1979-11-18","downloads":220},
-{"identifier":"jg84-11-18.008411.jgjk.akg.mance.wise.t-flac16","date":"1984-11-18","title":"Jerry Garcia live at Avery Fisher Hall, New York, NY on 1984-11-18","downloads":157},
-{"identifier":"jg84-11-18.083166.jgjk.fob-beyer.unknown.sbeok.t-flac16","date":"1984-11-18","title":"Jerry Garcia live at Avery Fisher Hall, New York, NY on 1984-11-18","downloads":140},
-{"identifier":"jg93-11-18.014350.jgb.fob-schoepsMK4.brennecke.ladner.sbeok.t-flac16","date":"1993-11-18","title":"Jerry Garcia live at Richmond Coliseum, Richmond, VA on 1993-11-18","downloads":346}
+{"identifier":"jg75-11-18.008656.jgb.sonyECMs.menke-falanga.t-flac16","date":"1975-11-18","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1975-11-18","downloads":429},
+{"identifier":"jg79-11-18.106894.jgb.sony.angus-hart.t-flac16","date":"1979-11-18","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1979-11-18","downloads":127},
+{"identifier":"jg79-11-18.13340.jgb.aud.angus-ladner.sbeok.shnf","date":"1979-11-18","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1979-11-18","downloads":236},
+{"identifier":"jg84-11-18.008411.jgjk.akg.mance.wise.t-flac16","date":"1984-11-18","title":"Jerry Garcia live at Avery Fisher Hall, New York, NY on 1984-11-18","downloads":159},
+{"identifier":"jg84-11-18.083166.jgjk.fob-beyer.unknown.sbeok.t-flac16","date":"1984-11-18","title":"Jerry Garcia live at Avery Fisher Hall, New York, NY on 1984-11-18","downloads":144},
+{"identifier":"jg93-11-18.014350.jgb.fob-schoepsMK4.brennecke.ladner.sbeok.t-flac16","date":"1993-11-18","title":"Jerry Garcia live at Richmond Coliseum, Richmond, VA on 1993-11-18","downloads":383}
 ]
 }

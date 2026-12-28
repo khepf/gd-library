@@ -1,21 +1,21 @@
 {
 "gd": [
-{"identifier":"gd1968-01-22.sbd.miller.97342.sbeok.flac16","date":"1968-01-22","venue":"Eagles Auditorium","coverage":"Seattle, WA","downloads":53651,"avg_rating":4.91},
-{"identifier":"gd68-01-22.sbd.weiner.8583.sbeok.shnf","date":"1968-01-22","venue":"Eagle's Auditorium","coverage":"Seattle, WA","downloads":57092,"avg_rating":4.68},
-{"identifier":"gd71-01-22.sbd.cotsman.12592.sbeok.shnf","date":"1971-01-22","venue":"Lane Community College","coverage":"Eugene, OR","downloads":30110,"avg_rating":3.31},
-{"identifier":"gd1978-01-22.fob.akgd224e.holwein.motb-0086.101436.flac16","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":34477,"avg_rating":4.91},
-{"identifier":"gd1978-01-22.fob.akgd224e.holwein.motb-0086.101437.flac24","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":10199,"avg_rating":5},
-{"identifier":"gd1978-01-22.mtx.chappell.sb4.28846.flac16","date":"1978-01-22","venue":"MacArthur Court - University of Oregon","coverage":"Eugene, OR","downloads":16038,"avg_rating":3.88},
-{"identifier":"gd1978-01-22.sbd-partial.unknown.287.sbeok.shnf","date":"1978-01-22","venue":"MacArthur Court - University of Oregon","coverage":"Eugene, OR","downloads":19639,"avg_rating":5},
-{"identifier":"gd1978-01-22.sbd.miller.110632.flac16","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":102560,"avg_rating":4.81},
-{"identifier":"gd1978-01-22.sbd.unknown.31940.shnf","date":"1978-01-22","venue":"MacArthur Court - University of Oregon","coverage":"Eugene, OR","downloads":12666,"avg_rating":5},
-{"identifier":"gd78-01-22.sbd.popi.4974.sbeok.shnf","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":261149,"avg_rating":4.55},
-{"identifier":"gd78-01-22.sony.dauria.2014.sbefail.shnf","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":61816,"avg_rating":4.55}
+{"identifier":"gd1968-01-22.sbd.miller.97342.sbeok.flac16","date":"1968-01-22","venue":"Eagles Auditorium","coverage":"Seattle, WA","downloads":53676,"avg_rating":4.91},
+{"identifier":"gd68-01-22.sbd.weiner.8583.sbeok.shnf","date":"1968-01-22","venue":"Eagle's Auditorium","coverage":"Seattle, WA","downloads":57110,"avg_rating":4.68},
+{"identifier":"gd71-01-22.sbd.cotsman.12592.sbeok.shnf","date":"1971-01-22","venue":"Lane Community College","coverage":"Eugene, OR","downloads":30131,"avg_rating":3.31},
+{"identifier":"gd1978-01-22.fob.akgd224e.holwein.motb-0086.101436.flac16","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":34488,"avg_rating":4.91},
+{"identifier":"gd1978-01-22.fob.akgd224e.holwein.motb-0086.101437.flac24","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":10263,"avg_rating":5},
+{"identifier":"gd1978-01-22.mtx.chappell.sb4.28846.flac16","date":"1978-01-22","venue":"MacArthur Court - University of Oregon","coverage":"Eugene, OR","downloads":16049,"avg_rating":3.88},
+{"identifier":"gd1978-01-22.sbd-partial.unknown.287.sbeok.shnf","date":"1978-01-22","venue":"MacArthur Court - University of Oregon","coverage":"Eugene, OR","downloads":19651,"avg_rating":5},
+{"identifier":"gd1978-01-22.sbd.miller.110632.flac16","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":102628,"avg_rating":4.81},
+{"identifier":"gd1978-01-22.sbd.unknown.31940.shnf","date":"1978-01-22","venue":"MacArthur Court - University of Oregon","coverage":"Eugene, OR","downloads":12700,"avg_rating":5},
+{"identifier":"gd78-01-22.sbd.popi.4974.sbeok.shnf","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":261345,"avg_rating":4.55},
+{"identifier":"gd78-01-22.sony.dauria.2014.sbefail.shnf","date":"1978-01-22","venue":"McArthur Court, U of Oregon","coverage":"Eugene, OR","downloads":61837,"avg_rating":4.55}
 ],
 "jg": [
-{"identifier":"jg81-01-22.097266.jgb.aud.partial.latvala.knudsen-df.t-flac16","date":"1981-01-22","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1981-01-22","downloads":244},
-{"identifier":"jg83-01-22.08653.jgb.sbd.jupille.sbeok.shnf","date":"1983-01-22","title":"Jerry Garcia live at Phoenix Theatre, Petaluma, CA on 1983-01-22","downloads":177},
-{"identifier":"jg83-01-22.112901.jgb.sbd-patched.flac16","date":"1983-01-22","title":"Jerry Garcia live at Phoenix Theatre, Petaluma, CA on 1983-01-22","downloads":156},
-{"identifier":"jg83-01-22.jgb.sbd.106026.flac1644","date":"1983-01-22","title":"Jerry Garcia live at Phoenix Theatre, Petaluma, CA on 1983-01-22","downloads":163}
+{"identifier":"jg81-01-22.097266.jgb.aud.partial.latvala.knudsen-df.t-flac16","date":"1981-01-22","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1981-01-22","downloads":250},
+{"identifier":"jg83-01-22.08653.jgb.sbd.jupille.sbeok.shnf","date":"1983-01-22","title":"Jerry Garcia live at Phoenix Theatre, Petaluma, CA on 1983-01-22","downloads":187},
+{"identifier":"jg83-01-22.112901.jgb.sbd-patched.flac16","date":"1983-01-22","title":"Jerry Garcia live at Phoenix Theatre, Petaluma, CA on 1983-01-22","downloads":159},
+{"identifier":"jg83-01-22.jgb.sbd.106026.flac1644","date":"1983-01-22","title":"Jerry Garcia live at Phoenix Theatre, Petaluma, CA on 1983-01-22","downloads":164}
 ]
 }

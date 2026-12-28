@@ -1,23 +1,23 @@
 {
 "gd": [
-{"identifier":"gd1968-05-18.aud.dad.82515.flac16","date":"1968-05-18","venue":"SANTA CLARA FAIRGROUNDS","coverage":"San Jose, CA","downloads":13458,"avg_rating":4.25},
-{"identifier":"gd1968-05-18.aud.goodbear.50.shnf","date":"1968-05-18","venue":"County Fairgrounds","coverage":"Santa Clara, CA","downloads":18012,"avg_rating":5},
-{"identifier":"gd1968-05-18.aud.jorma.gmb.sbeok.94591.flac16","date":"1968-05-18","venue":"County Fairgrounds","coverage":"Santa Clara, CA","downloads":16910,"avg_rating":4.5},
-{"identifier":"gd1968-05-18.aud.kaukonen.11796.shnf","date":"1968-05-18","venue":"County Fairgrounds","coverage":"Santa Clara, CA","downloads":8892,"avg_rating":4.67},
-{"identifier":"gd68-05-18.aud.jools.18216.sbeok.shnf","date":"1968-05-18","venue":"Santa Clara County Fairgrounds","coverage":"San Jose, CA","downloads":26358,"avg_rating":4.53},
-{"identifier":"gd1972-05-18.sbd.miller.79057.sbeok.flac16","date":"1972-05-18","venue":"Kongressaal - Deutsches Museum","coverage":"Munich, West Germany","downloads":53629,"avg_rating":4.91},
-{"identifier":"gd1972-05-18.sbd.smith.94581.sbeok.flac16","date":"1972-05-18","venue":"Kongressaal - Deutsches Museum","coverage":"Munich, West Germany","downloads":7192},
-{"identifier":"gd1972-05-18.sdb.lai.146.sbefail.shnf","date":"1972-05-18","venue":"Kongressaal, Deutsches Museum","coverage":"Munich, West Germany","downloads":11280,"avg_rating":5},
-{"identifier":"gd72-05-18.sbd.unicorn.2266.sbeok.shnf","date":"1972-05-18","venue":"Kongressaal Deutsches Museum","coverage":"Muenchen, Germany","downloads":16734,"avg_rating":4.42},
-{"identifier":"gd1976-05-18.172892.studio.lennox.miksis.flac2496","date":"1976-05-18","venue":"Studio","coverage":"Unknown, CA","downloads":904},
-{"identifier":"gd1977-05-18.sbd.miller.79012.flac16","date":"1977-05-18","venue":"Fox Theatre","coverage":"Atlanta, GA","downloads":118010,"avg_rating":4.83},
-{"identifier":"gd77-05-18.sbd.ladner.4618.sbeok.shnf","date":"1977-05-18","venue":"Fox Theater","coverage":"Atlanta, GA","downloads":43064,"avg_rating":4.57},
-{"identifier":"gd77-05-18.sbd.murphy.5596.sbeok.shnf","date":"1977-05-18","venue":"Fox Theater","coverage":"Atlanta, GA","downloads":48409,"avg_rating":4.78}
+{"identifier":"gd1968-05-18.aud.dad.82515.flac16","date":"1968-05-18","venue":"SANTA CLARA FAIRGROUNDS","coverage":"San Jose, CA","downloads":13461,"avg_rating":4.25},
+{"identifier":"gd1968-05-18.aud.goodbear.50.shnf","date":"1968-05-18","venue":"County Fairgrounds","coverage":"Santa Clara, CA","downloads":18023,"avg_rating":5},
+{"identifier":"gd1968-05-18.aud.jorma.gmb.sbeok.94591.flac16","date":"1968-05-18","venue":"County Fairgrounds","coverage":"Santa Clara, CA","downloads":16937,"avg_rating":4.5},
+{"identifier":"gd1968-05-18.aud.kaukonen.11796.shnf","date":"1968-05-18","venue":"County Fairgrounds","coverage":"Santa Clara, CA","downloads":8898,"avg_rating":4.67},
+{"identifier":"gd68-05-18.aud.jools.18216.sbeok.shnf","date":"1968-05-18","venue":"Santa Clara County Fairgrounds","coverage":"San Jose, CA","downloads":26373,"avg_rating":4.53},
+{"identifier":"gd1972-05-18.sbd.miller.79057.sbeok.flac16","date":"1972-05-18","venue":"Kongressaal - Deutsches Museum","coverage":"Munich, West Germany","downloads":53696,"avg_rating":4.91},
+{"identifier":"gd1972-05-18.sbd.smith.94581.sbeok.flac16","date":"1972-05-18","venue":"Kongressaal - Deutsches Museum","coverage":"Munich, West Germany","downloads":7206},
+{"identifier":"gd1972-05-18.sdb.lai.146.sbefail.shnf","date":"1972-05-18","venue":"Kongressaal, Deutsches Museum","coverage":"Munich, West Germany","downloads":11295,"avg_rating":5},
+{"identifier":"gd72-05-18.sbd.unicorn.2266.sbeok.shnf","date":"1972-05-18","venue":"Kongressaal Deutsches Museum","coverage":"Muenchen, Germany","downloads":16754,"avg_rating":4.42},
+{"identifier":"gd1976-05-18.172892.studio.lennox.miksis.flac2496","date":"1976-05-18","venue":"Studio","coverage":"Unknown, CA","downloads":922},
+{"identifier":"gd1977-05-18.sbd.miller.79012.flac16","date":"1977-05-18","venue":"Fox Theatre","coverage":"Atlanta, GA","downloads":118123,"avg_rating":4.83},
+{"identifier":"gd77-05-18.sbd.ladner.4618.sbeok.shnf","date":"1977-05-18","venue":"Fox Theater","coverage":"Atlanta, GA","downloads":43089,"avg_rating":4.57},
+{"identifier":"gd77-05-18.sbd.murphy.5596.sbeok.shnf","date":"1977-05-18","venue":"Fox Theater","coverage":"Atlanta, GA","downloads":48429,"avg_rating":4.78}
 ],
 "jg": [
-{"identifier":"jg79-05-18.027919.recon.aud.unknown.warner.sbeok.t-flac16","date":"1979-05-18","title":"Jerry Garcia live at Old Waldorf, San Francisco, CA on 1979-05-18","downloads":178},
-{"identifier":"jg84-05-18.032156.jgb.fm.ladner.t-flac16","date":"1984-05-18","title":"Jerry Garcia live at Irvine Meadows Amphitheatre, Irvine, CA on 1984-05-18","downloads":123},
-{"identifier":"jg84-05-18.084138.jgb.RH.senn421.french.sbeok.t-flac16","date":"1984-05-18","title":"Jerry Garcia live at Irvine Meadows Amphitheatre, Irvine, CA on 1984-05-18","downloads":331,"avg_rating":5},
-{"identifier":"jg94-05-18.030850.jgb.fob-at831b.steveM.misSHN.sbeok.t-flac16","date":"1994-05-18","title":"Jerry Garcia live at Starlight Bowl, San Diego, CA on 1994-05-18","downloads":233}
+{"identifier":"jg79-05-18.027919.recon.aud.unknown.warner.sbeok.t-flac16","date":"1979-05-18","title":"Jerry Garcia live at Old Waldorf, San Francisco, CA on 1979-05-18","downloads":180},
+{"identifier":"jg84-05-18.032156.jgb.fm.ladner.t-flac16","date":"1984-05-18","title":"Jerry Garcia live at Irvine Meadows Amphitheatre, Irvine, CA on 1984-05-18","downloads":130},
+{"identifier":"jg84-05-18.084138.jgb.RH.senn421.french.sbeok.t-flac16","date":"1984-05-18","title":"Jerry Garcia live at Irvine Meadows Amphitheatre, Irvine, CA on 1984-05-18","downloads":336,"avg_rating":5},
+{"identifier":"jg94-05-18.030850.jgb.fob-at831b.steveM.misSHN.sbeok.t-flac16","date":"1994-05-18","title":"Jerry Garcia live at Starlight Bowl, San Diego, CA on 1994-05-18","downloads":241}
 ]
 }

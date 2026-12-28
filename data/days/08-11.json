@@ -1,28 +1,28 @@
 {
 "gd": [
-{"identifier":"gd1987-08-11.138303.FOB.Schoeps.Ammons.t-flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2596},
-{"identifier":"gd1987-08-11.138972.upg-aud.tobin.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2258,"avg_rating":4.5},
-{"identifier":"gd1987-08-11.138973.mtx.tobin.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":3003},
+{"identifier":"gd1987-08-11.138303.FOB.Schoeps.Ammons.t-flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2635},
+{"identifier":"gd1987-08-11.138972.upg-aud.tobin.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2299,"avg_rating":4.5},
+{"identifier":"gd1987-08-11.138973.mtx.tobin.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":3022},
 {"identifier":"gd1987-08-11.138974.dts.tobin.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":1983},
-{"identifier":"gd1987-08-11.138975.5-1.tobin.flac1648","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":5523},
-{"identifier":"gd1987-08-11.142088.fob.oade.schoeps.cmc3.mk41.jacobs.miller.clugston.flac1644","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2601},
-{"identifier":"gd1987-08-11.160460.beyerm201.holbrook.flac1644","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":667},
-{"identifier":"gd1987-08-11.160462.beyerm201.holbrook.flac2448","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":964},
-{"identifier":"gd1987-08-11.163607.senn.me80.hessberg.miller.clugston.flac1648","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":680},
-{"identifier":"gd1987-08-11.163608.senn.me80.hessberg.miller.clugston.flac2496","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":755},
-{"identifier":"gd1987-08-11.nak100.pasternak.81953.sbeok.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":7558,"avg_rating":4},
-{"identifier":"gd1987-08-11.nakcm304.beckham.suraci.82033.sbeok.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheater","coverage":"Morrison, Colorado","downloads":7107,"avg_rating":3.67},
-{"identifier":"gd1987-08-11.sbd.gans.miller.92056.sbeok.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":50355,"avg_rating":4.11},
-{"identifier":"gd87-08-11.sbd.4951.5247.sbeok.shnf","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":32279,"avg_rating":4.14},
-{"identifier":"gd87-08-11.sbd.miller.14944.sbeok.shnf","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":16602,"avg_rating":3.83}
+{"identifier":"gd1987-08-11.138975.5-1.tobin.flac1648","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":5552},
+{"identifier":"gd1987-08-11.142088.fob.oade.schoeps.cmc3.mk41.jacobs.miller.clugston.flac1644","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":2635},
+{"identifier":"gd1987-08-11.160460.beyerm201.holbrook.flac1644","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":701},
+{"identifier":"gd1987-08-11.160462.beyerm201.holbrook.flac2448","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":986},
+{"identifier":"gd1987-08-11.163607.senn.me80.hessberg.miller.clugston.flac1648","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":693},
+{"identifier":"gd1987-08-11.163608.senn.me80.hessberg.miller.clugston.flac2496","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":765},
+{"identifier":"gd1987-08-11.nak100.pasternak.81953.sbeok.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":7583,"avg_rating":4},
+{"identifier":"gd1987-08-11.nakcm304.beckham.suraci.82033.sbeok.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheater","coverage":"Morrison, Colorado","downloads":7108,"avg_rating":3.67},
+{"identifier":"gd1987-08-11.sbd.gans.miller.92056.sbeok.flac16","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":50413,"avg_rating":4.11},
+{"identifier":"gd87-08-11.sbd.4951.5247.sbeok.shnf","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":32313,"avg_rating":4.14},
+{"identifier":"gd87-08-11.sbd.miller.14944.sbeok.shnf","date":"1987-08-11","venue":"Red Rocks Amphitheatre","coverage":"Morrison, CO","downloads":16630,"avg_rating":3.83}
 ],
 "jg": [
-{"identifier":"jg74-08-11.006382.jgms.sonyECM250.falanga.warner.jjoops.sbeok.t-flac16","date":"1974-08-11","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1974-08-11","downloads":160},
-{"identifier":"jg1984-08-11_caldwell.nj.421senn.strizak.vita.24.48.flac","date":"1984-08-11","title":"Jerry Garcia LIVE at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":315},
-{"identifier":"jg84-08-11.021718.jgb.fob-nak300.reutelhuber.miller.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":132},
-{"identifier":"jg84-08-11.078159.jgb.senn421.vita.minches.sbeok.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":134,"avg_rating":4},
-{"identifier":"jg84-08-11.091396.jgb.nak300.damico.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":111},
-{"identifier":"jg84-08-11.111743.jgb.senn421.daweez.d5scott.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":123},
-{"identifier":"jg84-08-11.120062.jgb.akg224.dyche.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":132}
+{"identifier":"jg74-08-11.006382.jgms.sonyECM250.falanga.warner.jjoops.sbeok.t-flac16","date":"1974-08-11","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1974-08-11","downloads":161},
+{"identifier":"jg1984-08-11_caldwell.nj.421senn.strizak.vita.24.48.flac","date":"1984-08-11","title":"Jerry Garcia LIVE at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":317},
+{"identifier":"jg84-08-11.021718.jgb.fob-nak300.reutelhuber.miller.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":134},
+{"identifier":"jg84-08-11.078159.jgb.senn421.vita.minches.sbeok.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":137,"avg_rating":4},
+{"identifier":"jg84-08-11.091396.jgb.nak300.damico.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":113},
+{"identifier":"jg84-08-11.111743.jgb.senn421.daweez.d5scott.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":125},
+{"identifier":"jg84-08-11.120062.jgb.akg224.dyche.t-flac16","date":"1984-08-11","title":"Jerry Garcia live at Caldwell College, Caldwell, NJ on 1984-08-11","downloads":133}
 ]
 }

@@ -1,20 +1,20 @@
 {
 "gd": [
-{"identifier":"gd1970-02-01.126275.sbd.lee-smith.flac16","date":"1970-02-01","venue":"The Warehouse","coverage":"New Orleans, LA","downloads":22283,"avg_rating":4.8},
-{"identifier":"gd70-02-01.psbd.cousinit.18121.sbeok.shnf","date":"1970-02-01","venue":"The Warehouse","coverage":"New Orleans, LA","downloads":9456,"avg_rating":4.33},
-{"identifier":"gd70-02-01.sbd.kaplan.9629.sbeok.shnf","date":"1970-02-01","venue":"The Warehouse","coverage":"New Orleans, LA","downloads":44684,"avg_rating":4.1},
-{"identifier":"gd1971-02-01.sbd.Studio.Rehearsal.120486.flac16","date":"1971-02-01","venue":"Unknown","coverage":"Unknown, Unknown","downloads":13805,"avg_rating":4},
-{"identifier":"gd1978-02-01.138451.sbd.GEMS.flac16","date":"1978-02-01","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":27065,"avg_rating":5},
-{"identifier":"gd1978-02-01.aud.cousinit.97744.sbefail.flac16","date":"1978-02-01","venue":"Uptown Theatre","coverage":"Chicago, IL","downloads":22280,"avg_rating":4.57},
-{"identifier":"gd78-02-01.sbd.parillo.1017.sbeok.shnf","date":"1978-02-01","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":62789,"avg_rating":4.54},
-{"identifier":"gd83-02-01.sbd.miller.21266.sbeok.shnf","date":"1983-02-01","venue":"Stone House Studio - Rehearsals","coverage":"Novato, CA","downloads":19864,"avg_rating":3}
+{"identifier":"gd1970-02-01.126275.sbd.lee-smith.flac16","date":"1970-02-01","venue":"The Warehouse","coverage":"New Orleans, LA","downloads":22310,"avg_rating":4.8},
+{"identifier":"gd70-02-01.psbd.cousinit.18121.sbeok.shnf","date":"1970-02-01","venue":"The Warehouse","coverage":"New Orleans, LA","downloads":9462,"avg_rating":4.33},
+{"identifier":"gd70-02-01.sbd.kaplan.9629.sbeok.shnf","date":"1970-02-01","venue":"The Warehouse","coverage":"New Orleans, LA","downloads":44716,"avg_rating":4.1},
+{"identifier":"gd1971-02-01.sbd.Studio.Rehearsal.120486.flac16","date":"1971-02-01","venue":"Unknown","coverage":"Unknown, Unknown","downloads":13817,"avg_rating":4},
+{"identifier":"gd1978-02-01.138451.sbd.GEMS.flac16","date":"1978-02-01","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":27228,"avg_rating":5},
+{"identifier":"gd1978-02-01.aud.cousinit.97744.sbefail.flac16","date":"1978-02-01","venue":"Uptown Theatre","coverage":"Chicago, IL","downloads":22294,"avg_rating":4.57},
+{"identifier":"gd78-02-01.sbd.parillo.1017.sbeok.shnf","date":"1978-02-01","venue":"Uptown Theater","coverage":"Chicago, IL","downloads":62855,"avg_rating":4.54},
+{"identifier":"gd83-02-01.sbd.miller.21266.sbeok.shnf","date":"1983-02-01","venue":"Stone House Studio - Rehearsals","coverage":"Novato, CA","downloads":19882,"avg_rating":3}
 ],
 "jg": [
-{"identifier":"jg75-02-01.141814.bc.studio.gans.bershaw.t-flac16","date":"1975-02-01","title":"Jerry Garcia live at Audios Amigos Studios, San Francisco, CA on 1975-02-01","downloads":124},
-{"identifier":"jg80-02-01.010432.jgb.sonyECM990.angus.jupille.sbeok.t-flac16","date":"1980-02-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-01","downloads":136},
-{"identifier":"jg80-02-01.106203.jgb.all.aud-angus-hart.flac16","date":"1980-02-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-01","downloads":75},
-{"identifier":"jg80-02-01.106227.jgb.all.aud-jaret.flac16","date":"1980-02-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-01","downloads":119},
-{"identifier":"jg80-02-01.106229.jgb.all.aud-jaret.flac24","date":"1980-02-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-01","downloads":136,"avg_rating":4},
+{"identifier":"jg75-02-01.141814.bc.studio.gans.bershaw.t-flac16","date":"1975-02-01","title":"Jerry Garcia live at Audios Amigos Studios, San Francisco, CA on 1975-02-01","downloads":125},
+{"identifier":"jg80-02-01.010432.jgb.sonyECM990.angus.jupille.sbeok.t-flac16","date":"1980-02-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-01","downloads":137},
+{"identifier":"jg80-02-01.106203.jgb.all.aud-angus-hart.flac16","date":"1980-02-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-01","downloads":78},
+{"identifier":"jg80-02-01.106227.jgb.all.aud-jaret.flac16","date":"1980-02-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-01","downloads":122},
+{"identifier":"jg80-02-01.106229.jgb.all.aud-jaret.flac24","date":"1980-02-01","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-02-01","downloads":140,"avg_rating":4},
 {"identifier":"jg86-02-01.011341.jgjk.sonyECM939.pasternak.jupille.sbeok.t-flac16","date":"1986-02-01","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1986-02-01","downloads":55},
 {"identifier":"jg86-02-01.079919.jgjk.senn441.koucky.gmb.sbeok.t-flac16","date":"1986-02-01","title":"Jerry Garcia live at Orpheum Theatre, Boston, MA on 1986-02-01","downloads":92}
 ]

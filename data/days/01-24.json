@@ -1,29 +1,29 @@
 {
 "gd": [
-{"identifier":"gd1969-01-24.sbd.fix.miller.110304.flac16","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":25454,"avg_rating":4.75},
-{"identifier":"gd1969-01-24.sbd.kaplan.2244.sbeok.shnf","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":7755,"avg_rating":5},
-{"identifier":"gd1969-01-24.sbd.kaplan.2370.sbefail.shnf","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":4924,"avg_rating":5},
-{"identifier":"gd1969-01-24.sbd.miller.109640.flac16","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":10427,"avg_rating":5},
-{"identifier":"gd1969-01-24.sbd.unknown.5650.shnf","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":3905,"avg_rating":4},
-{"identifier":"gd69-01-24.sbd.kaplan.7922.sbeok.shnf","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":25489,"avg_rating":3.92},
-{"identifier":"gd70-01-24.sbd.kaplan.7890.sbeok.shnf","date":"1970-01-24","venue":"Honolulu Civic Auditorium","coverage":"Honolulu, HI","downloads":47226,"avg_rating":4.85},
-{"identifier":"gd1971-01-24.150274.sbd.miller.flac1644","date":"1971-01-24","venue":"Seattle Center Arena","coverage":"Seattle, WA","downloads":12817},
-{"identifier":"gd71-01-24.sbd.lai.6247.sbefail.shnf","date":"1971-01-24","venue":"Seattle Center Arena","coverage":"Seattle, WA","downloads":72381,"avg_rating":4.52},
-{"identifier":"gd83-01-24.sbd.miller.21264.sbeok.shnf","date":"1983-01-24","venue":"Stone House Studio - Rehearsals","coverage":"Novato, CA","downloads":17864,"avg_rating":3.5},
-{"identifier":"gd1993-01-24.116031.NeumannKMF4.daweez.d5scott.flac16","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":5268,"avg_rating":4},
-{"identifier":"gd1993-01-24.138078.SchoepsMK4.FOB.Darroch.Ammons.t-flac16","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2646},
-{"identifier":"gd1993-01-24.141070.set2.cmc3-mk4.ebel.flac1644","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":1315},
-{"identifier":"gd1993-01-24.142854.sbd.miller.flac2496","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":3470},
-{"identifier":"gd1993-01-24.142855.sbd.cm.miller.flac1644","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2598,"avg_rating":4},
-{"identifier":"gd1993-01-24.142856.sbd.miller.flac1644","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":5831,"avg_rating":4},
-{"identifier":"gd1993-01-24.set2.fob.schoeps.unknown.swayne.85009.sbeok.flac16","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum Arena","coverage":"Oakland, CA","downloads":6184,"avg_rating":3.5},
-{"identifier":"gd93-01-24.sbd.seff.5610.sbeok.shnf","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":19647,"avg_rating":3.33}
+{"identifier":"gd1969-01-24.sbd.fix.miller.110304.flac16","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":25471,"avg_rating":4.75},
+{"identifier":"gd1969-01-24.sbd.kaplan.2244.sbeok.shnf","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":7764,"avg_rating":5},
+{"identifier":"gd1969-01-24.sbd.kaplan.2370.sbefail.shnf","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":4925,"avg_rating":5},
+{"identifier":"gd1969-01-24.sbd.miller.109640.flac16","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":10439,"avg_rating":5},
+{"identifier":"gd1969-01-24.sbd.unknown.5650.shnf","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":3913,"avg_rating":4},
+{"identifier":"gd69-01-24.sbd.kaplan.7922.sbeok.shnf","date":"1969-01-24","venue":"Avalon Ballroom","coverage":"San Francisco, CA","downloads":25507,"avg_rating":3.92},
+{"identifier":"gd70-01-24.sbd.kaplan.7890.sbeok.shnf","date":"1970-01-24","venue":"Honolulu Civic Auditorium","coverage":"Honolulu, HI","downloads":47249,"avg_rating":4.85},
+{"identifier":"gd1971-01-24.150274.sbd.miller.flac1644","date":"1971-01-24","venue":"Seattle Center Arena","coverage":"Seattle, WA","downloads":12856},
+{"identifier":"gd71-01-24.sbd.lai.6247.sbefail.shnf","date":"1971-01-24","venue":"Seattle Center Arena","coverage":"Seattle, WA","downloads":72459,"avg_rating":4.52},
+{"identifier":"gd83-01-24.sbd.miller.21264.sbeok.shnf","date":"1983-01-24","venue":"Stone House Studio - Rehearsals","coverage":"Novato, CA","downloads":17876,"avg_rating":3.5},
+{"identifier":"gd1993-01-24.116031.NeumannKMF4.daweez.d5scott.flac16","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":5271,"avg_rating":4},
+{"identifier":"gd1993-01-24.138078.SchoepsMK4.FOB.Darroch.Ammons.t-flac16","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2648},
+{"identifier":"gd1993-01-24.141070.set2.cmc3-mk4.ebel.flac1644","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":1321},
+{"identifier":"gd1993-01-24.142854.sbd.miller.flac2496","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":3478},
+{"identifier":"gd1993-01-24.142855.sbd.cm.miller.flac1644","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":2603,"avg_rating":4},
+{"identifier":"gd1993-01-24.142856.sbd.miller.flac1644","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":5849,"avg_rating":4},
+{"identifier":"gd1993-01-24.set2.fob.schoeps.unknown.swayne.85009.sbeok.flac16","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum Arena","coverage":"Oakland, CA","downloads":6200,"avg_rating":3.5},
+{"identifier":"gd93-01-24.sbd.seff.5610.sbeok.shnf","date":"1993-01-24","venue":"Oakland-Alameda County Coliseum","coverage":"Oakland, CA","downloads":19666,"avg_rating":3.33}
 ],
 "jg": [
-{"identifier":"jg73-01-24.009783.jgms.late.sbd.jjoops.sbeok.t-flac1648","date":"1973-01-24","title":"Jerry Garcia live at Boarding House, San Francisco, CA on 1973-01-24","downloads":108},
+{"identifier":"jg73-01-24.009783.jgms.late.sbd.jjoops.sbeok.t-flac1648","date":"1973-01-24","title":"Jerry Garcia live at Boarding House, San Francisco, CA on 1973-01-24","downloads":110},
 {"identifier":"jg73-01-24.100216.jgms.sbd.andrewf.t-flac16","date":"1973-01-24","title":"Jerry Garcia live at Boarding House, San Francisco, CA on 1973-01-24","downloads":255},
-{"identifier":"jg80-01-24.004433.jgb.sbd.metz.sbefail.t-flac16","date":"1980-01-24","title":"Jerry Garcia live at Rio Theatre, Rodeo, CA on 1980-01-24","downloads":237},
-{"identifier":"jg83-01-24.019966.jgb.sbd.minches-ladner.sbeok.t-flac16","date":"1983-01-24","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1983-01-24","downloads":134},
-{"identifier":"jg87-01-24.111850.jgb.akg460.muir.sirmick.sbeok.t-flac16","date":"1987-01-24","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1987-01-24","downloads":150}
+{"identifier":"jg80-01-24.004433.jgb.sbd.metz.sbefail.t-flac16","date":"1980-01-24","title":"Jerry Garcia live at Rio Theatre, Rodeo, CA on 1980-01-24","downloads":242},
+{"identifier":"jg83-01-24.019966.jgb.sbd.minches-ladner.sbeok.t-flac16","date":"1983-01-24","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1983-01-24","downloads":143},
+{"identifier":"jg87-01-24.111850.jgb.akg460.muir.sirmick.sbeok.t-flac16","date":"1987-01-24","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1987-01-24","downloads":154}
 ]
 }

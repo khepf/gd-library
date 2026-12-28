@@ -1,19 +1,19 @@
 {
 "gd": [
-{"identifier":"gd1981-03-04.142326.reckoning.sbd.miller.flac2496","date":"1981-03-04","venue":"Club Front","coverage":"San Rafael, CA","downloads":13039,"avg_rating":3},
-{"identifier":"gd1981-03-04.142330.reckoning-gdmix.flac1644","date":"1981-03-04","venue":"Club Front","coverage":"San Rafael, CA","downloads":4945},
-{"identifier":"gd1981-03-04.142485.ReckoningOuttakes.cm.miller.flac1644","date":"1981-03-04","venue":"Club Front","coverage":"San Rafael, CA","downloads":5465},
-{"identifier":"gd1994-03-04.152011.sbd.latvala.flac16","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":3237},
+{"identifier":"gd1981-03-04.142326.reckoning.sbd.miller.flac2496","date":"1981-03-04","venue":"Club Front","coverage":"San Rafael, CA","downloads":13047,"avg_rating":3},
+{"identifier":"gd1981-03-04.142330.reckoning-gdmix.flac1644","date":"1981-03-04","venue":"Club Front","coverage":"San Rafael, CA","downloads":4946},
+{"identifier":"gd1981-03-04.142485.ReckoningOuttakes.cm.miller.flac1644","date":"1981-03-04","venue":"Club Front","coverage":"San Rafael, CA","downloads":5470},
+{"identifier":"gd1994-03-04.152011.sbd.latvala.flac16","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":3244},
 {"identifier":"gd1994-03-04.AKG451.Darby.119517.Flac1648","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":3986,"avg_rating":3.5},
-{"identifier":"gd1994-03-04.AKG451.Darby.119518.Flac1644","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":4443},
-{"identifier":"gd1994-03-04.sbd.sailor_saint.33697.flac16","date":"1994-03-04","venue":"Blockbuster Desert Sky Pavillion","coverage":"Phoenix, AZ","downloads":23503,"avg_rating":3.83},
-{"identifier":"gd1994-03-04.schoepsMK4.litzenberger.89172.sbeok.flac16","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":10760,"avg_rating":5},
-{"identifier":"gd94-03-04.sbd.kidder.8330.sbeok.shnf","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":17532,"avg_rating":3.55}
+{"identifier":"gd1994-03-04.AKG451.Darby.119518.Flac1644","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":4480},
+{"identifier":"gd1994-03-04.sbd.sailor_saint.33697.flac16","date":"1994-03-04","venue":"Blockbuster Desert Sky Pavillion","coverage":"Phoenix, AZ","downloads":23533,"avg_rating":3.83},
+{"identifier":"gd1994-03-04.schoepsMK4.litzenberger.89172.sbeok.flac16","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":10768,"avg_rating":5},
+{"identifier":"gd94-03-04.sbd.kidder.8330.sbeok.shnf","date":"1994-03-04","venue":"Desert Sky Pavilion","coverage":"Phoenix, AZ","downloads":17549,"avg_rating":3.55}
 ],
 "jg": [
-{"identifier":"jg84-03-04.085294.jgb.sbd.gmb.t-flac16","date":"1984-03-04","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1984-03-04","downloads":194},
-{"identifier":"jg89-03-04.021139.jgb.fob-nak700.reutelhuber.miller.sbeok.t-flac16","date":"1989-03-04","title":"Jerry Garcia live at Orpheum Theatre, San Francisco, CA on 1989-03-04","downloads":311},
-{"identifier":"jg95-03-04.016443.jgb.neumannKM54.vasseur.ladner.sbeok.t-flac16","date":"1995-03-04","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-03-04","downloads":178},
-{"identifier":"jg95-03-04.079635.jgb.schoepsMK4.russB.goodbear.t-flac1648","date":"1995-03-04","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-03-04","downloads":154}
+{"identifier":"jg84-03-04.085294.jgb.sbd.gmb.t-flac16","date":"1984-03-04","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1984-03-04","downloads":197},
+{"identifier":"jg89-03-04.021139.jgb.fob-nak700.reutelhuber.miller.sbeok.t-flac16","date":"1989-03-04","title":"Jerry Garcia live at Orpheum Theatre, San Francisco, CA on 1989-03-04","downloads":320},
+{"identifier":"jg95-03-04.016443.jgb.neumannKM54.vasseur.ladner.sbeok.t-flac16","date":"1995-03-04","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-03-04","downloads":183},
+{"identifier":"jg95-03-04.079635.jgb.schoepsMK4.russB.goodbear.t-flac1648","date":"1995-03-04","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1995-03-04","downloads":162}
 ]
 }

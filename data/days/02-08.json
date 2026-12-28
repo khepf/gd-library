@@ -1,17 +1,17 @@
 {
 "gd": [
-{"identifier":"gd70-02-08.sbd-aud.cotsman.19152.sbeok.shnf","date":"1970-02-08","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":34094,"avg_rating":3.83},
-{"identifier":"gd70-02-08.sbd-aud.cousinit.18123.sbeok.shnf","date":"1970-02-08","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":9910,"avg_rating":3.5},
-{"identifier":"gd70-02-08.sbd-aud.cribbs.17679.sbeok.shnf","date":"1970-02-08","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":17939,"avg_rating":3.67},
+{"identifier":"gd70-02-08.sbd-aud.cotsman.19152.sbeok.shnf","date":"1970-02-08","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":34122,"avg_rating":3.83},
+{"identifier":"gd70-02-08.sbd-aud.cousinit.18123.sbeok.shnf","date":"1970-02-08","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":9921,"avg_rating":3.5},
+{"identifier":"gd70-02-08.sbd-aud.cribbs.17679.sbeok.shnf","date":"1970-02-08","venue":"Fillmore West","coverage":"San Francisco, CA","downloads":17946,"avg_rating":3.67},
 {"identifier":"gd1986-02-08.140205.fob.schoeps.cmc4.mk41.oade.wise.miller.clugston.flac1644","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":2227},
-{"identifier":"gd1986-02-08.142380.mtx.tobin.flac1644","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":6561},
-{"identifier":"gd1986-02-08.142381.dts.tobin.flac1644","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":800},
-{"identifier":"gd1986-02-08.142388.5-1.tobin.flac1648","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":488},
-{"identifier":"gd1986-02-08.sbd.miller.32541.flac16","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":19611,"avg_rating":4},
-{"identifier":"gd1986-02-08.sbd.walker.scotton.miller.106033.flac16","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":16541,"avg_rating":4},
-{"identifier":"gd1986-02-08.senn441.padelimike.83804.flac16","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":11223,"avg_rating":4.6},
-{"identifier":"gd86-02-08.beyer.connor.2987.sbeok.shnf","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":23783,"avg_rating":4.25},
-{"identifier":"gd86-02-08.sbd.ladner.20724.sbeok.shnf","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":24674,"avg_rating":4.14}
+{"identifier":"gd1986-02-08.142380.mtx.tobin.flac1644","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":6575},
+{"identifier":"gd1986-02-08.142381.dts.tobin.flac1644","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":818},
+{"identifier":"gd1986-02-08.142388.5-1.tobin.flac1648","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":499},
+{"identifier":"gd1986-02-08.sbd.miller.32541.flac16","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":19653,"avg_rating":4},
+{"identifier":"gd1986-02-08.sbd.walker.scotton.miller.106033.flac16","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":16550,"avg_rating":4},
+{"identifier":"gd1986-02-08.senn441.padelimike.83804.flac16","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":11233,"avg_rating":4.6},
+{"identifier":"gd86-02-08.beyer.connor.2987.sbeok.shnf","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":23845,"avg_rating":4.25},
+{"identifier":"gd86-02-08.sbd.ladner.20724.sbeok.shnf","date":"1986-02-08","venue":"Henry J. Kaiser Convention Center","coverage":"Oakland, CA","downloads":24691,"avg_rating":4.14}
 ],
 "jg": []
 }

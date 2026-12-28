@@ -1,13 +1,13 @@
 {
 "gd": [
-{"identifier":"gd1978-12-22.161817.aud.keith.cotsman.sirmick.flac16","date":"1978-12-22","venue":"Dallas County Convention Center","coverage":"Dallas, TX","downloads":3896},
-{"identifier":"gd78-12-22.aud.cotsman.14562.sbeok.shnf","date":"1978-12-22","venue":"Dallas County Convention Center Arena","coverage":"Dallas, TX","downloads":108184,"avg_rating":3.33}
+{"identifier":"gd1978-12-22.161817.aud.keith.cotsman.sirmick.flac16","date":"1978-12-22","venue":"Dallas County Convention Center","coverage":"Dallas, TX","downloads":3920},
+{"identifier":"gd78-12-22.aud.cotsman.14562.sbeok.shnf","date":"1978-12-22","venue":"Dallas County Convention Center Arena","coverage":"Dallas, TX","downloads":108257,"avg_rating":3.25}
 ],
 "jg": [
 {"identifier":"jg76-12-22.014982.jgb.sbd.jupille.sbeok.t-flac16","date":"1976-12-22","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-12-22","downloads":151},
-{"identifier":"jg76-12-22.031802.jgb.sbd.sbeok.t-flac16","date":"1976-12-22","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-12-22","downloads":164},
-{"identifier":"jg76-12-22.136571.jgb.sbd.dolgushkin.miller.t-flac16","date":"1976-12-22","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-12-22","downloads":178},
+{"identifier":"jg76-12-22.031802.jgb.sbd.sbeok.t-flac16","date":"1976-12-22","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-12-22","downloads":168},
+{"identifier":"jg76-12-22.136571.jgb.sbd.dolgushkin.miller.t-flac16","date":"1976-12-22","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1976-12-22","downloads":179},
 {"identifier":"jg85-12-22.014981.jgb.sonyECM939LT.gale.sbeok.t-flac16","date":"1985-12-22","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1985-12-22","downloads":186},
-{"identifier":"jg90-12-22.013205.jgb.fob-nak700.unknown.ladner.sbeok.t-flac16","date":"1990-12-22","title":"Jerry Garcia live at San Francisco Civic Auditorium, San Francisco, CA on 1990-12-22","downloads":134}
+{"identifier":"jg90-12-22.013205.jgb.fob-nak700.unknown.ladner.sbeok.t-flac16","date":"1990-12-22","title":"Jerry Garcia live at San Francisco Civic Auditorium, San Francisco, CA on 1990-12-22","downloads":140}
 ]
 }

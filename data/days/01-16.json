@@ -1,12 +1,12 @@
 {
 "gd": [
-{"identifier":"gd1970-01-16.131910.sbd.droncit-restore-7111.flac16","date":"1970-01-16","venue":"Springer's Inn Portland","coverage":"Portland, OR","downloads":15841,"avg_rating":4.67},
-{"identifier":"gd1970-01-16.140967.sbd.lubar.dalton.miller.sirmick.flac1644","date":"1970-01-16","venue":"Springer's Inn Portland","coverage":"Portland, OR","downloads":11833,"avg_rating":4.33},
-{"identifier":"gd1970-01-16.178954.set1.sbd.spc.daniel.flac1644","date":"1970-01-16","venue":"Springer's Inn Portland","coverage":"Portland, OR","downloads":210},
-{"identifier":"gd70-01-16.sbd.popi.7111.sbeok.shnf","date":"1970-01-16","venue":"Springer's Inn Portland","coverage":"Portland, OR","downloads":89668,"avg_rating":4.05}
+{"identifier":"gd1970-01-16.131910.sbd.droncit-restore-7111.flac16","date":"1970-01-16","venue":"Springer's Inn Portland","coverage":"Portland, OR","downloads":15860,"avg_rating":4.67},
+{"identifier":"gd1970-01-16.140967.sbd.lubar.dalton.miller.sirmick.flac1644","date":"1970-01-16","venue":"Springer's Inn Portland","coverage":"Portland, OR","downloads":11860,"avg_rating":4.33},
+{"identifier":"gd1970-01-16.178954.set1.sbd.spc.daniel.flac1644","date":"1970-01-16","venue":"Springer's Inn Portland","coverage":"Portland, OR","downloads":218},
+{"identifier":"gd70-01-16.sbd.popi.7111.sbeok.shnf","date":"1970-01-16","venue":"Springer's Inn Portland","coverage":"Portland, OR","downloads":89739,"avg_rating":4.05}
 ],
 "jg": [
-{"identifier":"jg84-01-16.026715.jgb.senn441.otto.faintych.t-flac16","date":"1984-01-16","title":"Jerry Garcia live at Silva Concert Hall, Hult Center For The Performing Arts, Eugene, OR on 1984-01-16","downloads":148},
+{"identifier":"jg84-01-16.026715.jgb.senn441.otto.faintych.t-flac16","date":"1984-01-16","title":"Jerry Garcia live at Silva Concert Hall, Hult Center For The Performing Arts, Eugene, OR on 1984-01-16","downloads":149},
 {"identifier":"jg84-01-16.032136.jgb.s2-partial.sbd.gale.sbeok.t-flac16","date":"1984-01-16","title":"Jerry Garcia live at Silva Concert Hall, Hult Center For The Performing Arts, Eugene, OR on 1984-01-16","downloads":96},
 {"identifier":"jg86-01-16.116914.jgjk.sbd.s2.seaweed.flac16","date":"1986-01-16","title":"Jerry Garcia live at Keystone Palo Alto, Palo Alto, CA on 1986-01-16","downloads":165}
 ]

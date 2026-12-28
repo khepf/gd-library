@@ -1,14 +1,14 @@
 {
 "gd": [
-{"identifier":"gd1978-01-06.152854.s2.aud.lamarre.vernon.sirmick.flac16","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":1159},
-{"identifier":"gd1978-01-06.152855.s2.aud.lamarre.vernon.sirmick.flac24","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":1397},
-{"identifier":"gd1978-01-06.153175.sbd.menke.sirmick.flac16","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":7485,"avg_rating":4},
-{"identifier":"gd1978-01-06.170500.akg.d224e.holwein.menke.miller.clugston.flac1648","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":695},
-{"identifier":"gd1978-01-06.170501.akg.d224e.holwein.menke.miller.clugston.flac2496","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":1116,"avg_rating":5},
-{"identifier":"gd1978-01-06.170739.sbd.menke.miller.clugston.flac1648","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":636},
-{"identifier":"gd1978-01-06.170740.sbd.menke.miller.clugston.flac2496","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":1451},
-{"identifier":"gd1978-01-06.sbd.wizard.24629.sbeok.shnf","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":27216,"avg_rating":3.71},
-{"identifier":"gd78-01-06.sbd.clugston.6953.sbeok.shnf","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":59669,"avg_rating":3.73}
+{"identifier":"gd1978-01-06.152854.s2.aud.lamarre.vernon.sirmick.flac16","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":1164},
+{"identifier":"gd1978-01-06.152855.s2.aud.lamarre.vernon.sirmick.flac24","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":1407},
+{"identifier":"gd1978-01-06.153175.sbd.menke.sirmick.flac16","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":7500,"avg_rating":4},
+{"identifier":"gd1978-01-06.170500.akg.d224e.holwein.menke.miller.clugston.flac1648","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":703},
+{"identifier":"gd1978-01-06.170501.akg.d224e.holwein.menke.miller.clugston.flac2496","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":1142,"avg_rating":5},
+{"identifier":"gd1978-01-06.170739.sbd.menke.miller.clugston.flac1648","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":640},
+{"identifier":"gd1978-01-06.170740.sbd.menke.miller.clugston.flac2496","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":1472},
+{"identifier":"gd1978-01-06.sbd.wizard.24629.sbeok.shnf","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":27232,"avg_rating":3.71},
+{"identifier":"gd78-01-06.sbd.clugston.6953.sbeok.shnf","date":"1978-01-06","venue":"Swing Auditorium","coverage":"San Bernardino, CA","downloads":59692,"avg_rating":3.73}
 ],
 "jg": []
 }

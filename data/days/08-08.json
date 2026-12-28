@@ -1,24 +1,24 @@
 {
 "gd": [
-{"identifier":"gd1982-08-08.138624.nak300.holbrook.flac1644","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":8270,"avg_rating":4.5},
-{"identifier":"gd1982-08-08.138625.nak300.holbrook.flac2448","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":4394,"avg_rating":4},
-{"identifier":"gd1982-08-08.140124.beyer-m160.streeter.miller.sirmick.flac2496","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":2479},
-{"identifier":"gd1982-08-08.140500.beyer-m160.streeter.miller.sirmick.flac1644","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":2419,"avg_rating":1},
-{"identifier":"gd1982-08-08.141498.sbd.pcm.healy.streeter.lubar.dalton.miller.clugston.flac1644","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":3896},
-{"identifier":"gd1982-08-08.144730.sbd.healy.streeter.smith.miller.clugston.flac1648","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":10955},
-{"identifier":"gd1982-08-08.144731.sbd.healy.streeter.smith.miller.clugston.flac2496","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":8143,"avg_rating":5},
-{"identifier":"gd1982-08-08.167917.senn421.michael.mckenzie.miller.clugston.flac1644","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":1273},
-{"identifier":"gd1982-08-08.unk.barrick.333.sbefail.shnf","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":30249,"avg_rating":4.57},
-{"identifier":"gd82-08-08.sbd-wise.unknown.7690.sbeok.shnf","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":83778,"avg_rating":4.5},
-{"identifier":"gd82-08-08.sbd.skankweed.15580.sbeok.shnf","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":35610,"avg_rating":4.71}
+{"identifier":"gd1982-08-08.138624.nak300.holbrook.flac1644","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":8276,"avg_rating":4.5},
+{"identifier":"gd1982-08-08.138625.nak300.holbrook.flac2448","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":4412,"avg_rating":4},
+{"identifier":"gd1982-08-08.140124.beyer-m160.streeter.miller.sirmick.flac2496","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":2490},
+{"identifier":"gd1982-08-08.140500.beyer-m160.streeter.miller.sirmick.flac1644","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":2479,"avg_rating":1},
+{"identifier":"gd1982-08-08.141498.sbd.pcm.healy.streeter.lubar.dalton.miller.clugston.flac1644","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":3901},
+{"identifier":"gd1982-08-08.144730.sbd.healy.streeter.smith.miller.clugston.flac1648","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":10990},
+{"identifier":"gd1982-08-08.144731.sbd.healy.streeter.smith.miller.clugston.flac2496","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":8170,"avg_rating":5},
+{"identifier":"gd1982-08-08.167917.senn421.michael.mckenzie.miller.clugston.flac1644","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":1306},
+{"identifier":"gd1982-08-08.unk.barrick.333.sbefail.shnf","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":30253,"avg_rating":4.57},
+{"identifier":"gd82-08-08.sbd-wise.unknown.7690.sbeok.shnf","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":83833,"avg_rating":4.5},
+{"identifier":"gd82-08-08.sbd.skankweed.15580.sbeok.shnf","date":"1982-08-08","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":35628,"avg_rating":4.71}
 ],
 "jg": [
-{"identifier":"jg84-08-08.032239.jgb.senn441.schuncke.sbeok.t-flac16","date":"1984-08-08","title":"Jerry Garcia live at D.A.R. Constitution Hall, Washington, DC on 1984-08-08","downloads":150},
-{"identifier":"jg90-08-08.022378.jgb.aud.unknown.powell-ladner.sbeok.t-flac16","date":"1990-08-08","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-08-08","downloads":150},
-{"identifier":"jg90-08-08.030810.jgb.neumannKM140.darroch-paul.minches.sbeok.t-flac16","date":"1990-08-08","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-08-08","downloads":254},
-{"identifier":"jg93-08-08.013134.jgb.aud.unknown.sbeok.t-flac16","date":"1993-08-08","title":"Jerry Garcia live at Portland Meadows, Portland, OR on 1993-08-08","downloads":84},
-{"identifier":"jg93-08-08.034588.jgb.fob-schoepsMK4.bearpalm.gems.sbeok.t-flac16","date":"1993-08-08","title":"Jerry Garcia live at Portland Meadows, Portland, OR on 1993-08-08","downloads":194},
-{"identifier":"jg93-08-08.078974.jgb.nak700.gindoff.sbeok.t-flac16","date":"1993-08-08","title":"Jerry Garcia live at Portland Meadows, Portland, OR on 1993-08-08","downloads":134},
-{"identifier":"jg93-08-08.090483.jgb.sonics.severson.minches.sbeok.t-flac16","date":"1993-08-08","title":"Jerry Garcia live at Portland Meadows, Portland, OR on 1993-08-08","downloads":132}
+{"identifier":"jg84-08-08.032239.jgb.senn441.schuncke.sbeok.t-flac16","date":"1984-08-08","title":"Jerry Garcia live at D.A.R. Constitution Hall, Washington, DC on 1984-08-08","downloads":155},
+{"identifier":"jg90-08-08.022378.jgb.aud.unknown.powell-ladner.sbeok.t-flac16","date":"1990-08-08","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-08-08","downloads":160},
+{"identifier":"jg90-08-08.030810.jgb.neumannKM140.darroch-paul.minches.sbeok.t-flac16","date":"1990-08-08","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-08-08","downloads":272},
+{"identifier":"jg93-08-08.013134.jgb.aud.unknown.sbeok.t-flac16","date":"1993-08-08","title":"Jerry Garcia live at Portland Meadows, Portland, OR on 1993-08-08","downloads":103},
+{"identifier":"jg93-08-08.034588.jgb.fob-schoepsMK4.bearpalm.gems.sbeok.t-flac16","date":"1993-08-08","title":"Jerry Garcia live at Portland Meadows, Portland, OR on 1993-08-08","downloads":195},
+{"identifier":"jg93-08-08.078974.jgb.nak700.gindoff.sbeok.t-flac16","date":"1993-08-08","title":"Jerry Garcia live at Portland Meadows, Portland, OR on 1993-08-08","downloads":139},
+{"identifier":"jg93-08-08.090483.jgb.sonics.severson.minches.sbeok.t-flac16","date":"1993-08-08","title":"Jerry Garcia live at Portland Meadows, Portland, OR on 1993-08-08","downloads":134}
 ]
 }

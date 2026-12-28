@@ -1,27 +1,27 @@
 {
 "gd": [
-{"identifier":"gd1982-08-07.137625.sbd.miller.flac16","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":10999,"avg_rating":5},
-{"identifier":"gd1982-08-07.138622.beyerm201.holbrook.flac1644","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":3361,"avg_rating":5},
-{"identifier":"gd1982-08-07.138623.beyerm201.holbrook.flac2448","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":2201},
-{"identifier":"gd1982-08-07.141795.sbd.pcm.streeter.dalton.miller.clugston.flac1644","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":17911,"avg_rating":4.75},
-{"identifier":"gd1982-08-07.156561.s1.beyer.tompkins.flac2448","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":1236},
-{"identifier":"gd1982-08-07.165372.mtx.seamons.ht162.flac16","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":7795},
-{"identifier":"gd1982-08-07.aud.ohr.92183.flac16","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":7700,"avg_rating":3.71},
-{"identifier":"gd1982-08-07.fob.unknown.suraci.83513.sbeok.flac16","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":30601,"avg_rating":4.59},
-{"identifier":"gd82-08-07.sbd-streeter-wise.unknown.7689.sbeok.shnf","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":69235,"avg_rating":4.83},
-{"identifier":"gd82-08-07.sbd.popi.6148.sbeok.shnf","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":4138},
-{"identifier":"gd82-08-07.sbd.serafin.7720.sbeok.shnf","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":9055,"avg_rating":4.6}
+{"identifier":"gd1982-08-07.137625.sbd.miller.flac16","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":11011,"avg_rating":5},
+{"identifier":"gd1982-08-07.138622.beyerm201.holbrook.flac1644","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":3363,"avg_rating":5},
+{"identifier":"gd1982-08-07.138623.beyerm201.holbrook.flac2448","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":2205},
+{"identifier":"gd1982-08-07.141795.sbd.pcm.streeter.dalton.miller.clugston.flac1644","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":17948,"avg_rating":4.75},
+{"identifier":"gd1982-08-07.156561.s1.beyer.tompkins.flac2448","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":1240},
+{"identifier":"gd1982-08-07.165372.mtx.seamons.ht162.flac16","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":7808},
+{"identifier":"gd1982-08-07.aud.ohr.92183.flac16","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":7702,"avg_rating":3.71},
+{"identifier":"gd1982-08-07.fob.unknown.suraci.83513.sbeok.flac16","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":30657,"avg_rating":4.59},
+{"identifier":"gd82-08-07.sbd-streeter-wise.unknown.7689.sbeok.shnf","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":69264,"avg_rating":4.83},
+{"identifier":"gd82-08-07.sbd.popi.6148.sbeok.shnf","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":4139},
+{"identifier":"gd82-08-07.sbd.serafin.7720.sbeok.shnf","date":"1982-08-07","venue":"Alpine Valley Music Theatre","coverage":"East Troy, WI","downloads":9077,"avg_rating":4.6}
 ],
 "jg": [
-{"identifier":"jg77-08-07.086045.jgb.sbd-grn_mt_bros.flac16","date":"1977-08-07","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1977-08-07","downloads":180},
-{"identifier":"jg77-08-07.106923.jgb.sbd.miller.sbeok.t-flac16","date":"1977-08-07","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1977-08-07","downloads":269},
-{"identifier":"jg84-08-07.013410.jgb.fob-beyer160.ficca.sbeok.t-flac16","date":"1984-08-07","title":"Jerry Garcia live at Mann Music Center, Philadelphia, PA on 1984-08-07","downloads":140},
-{"identifier":"jg90-08-07.022379.jgb.sony.miller.ladner.sbeok.t-flac16","date":"1990-08-07","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-08-07","downloads":188},
-{"identifier":"jg90-08-07.030740.jgb.neumannKM140.darroch-paul.minches.sbeok.t-flac16","date":"1990-08-07","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-08-07","downloads":239},
-{"identifier":"jg93-08-07.006631.jgb.neumann.shaw.popi.sbeok.t-flac16","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":246},
-{"identifier":"jg93-08-07.027359.jgb.aud.unknown.sbeok.t-flac16","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":190},
-{"identifier":"jg93-08-07.030638.jgb.fob-schoepsMK4.unknown.sbeok.t-flac16","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":159},
-{"identifier":"jg93-08-07.079045.jgb.sonics.albright.t-flac1648","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":133},
-{"identifier":"jg93-08-07.090482.jgb.sonics.severson.minches.sbeok.t-flac16","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":352}
+{"identifier":"jg77-08-07.086045.jgb.sbd-grn_mt_bros.flac16","date":"1977-08-07","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1977-08-07","downloads":184},
+{"identifier":"jg77-08-07.106923.jgb.sbd.miller.sbeok.t-flac16","date":"1977-08-07","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1977-08-07","downloads":281},
+{"identifier":"jg84-08-07.013410.jgb.fob-beyer160.ficca.sbeok.t-flac16","date":"1984-08-07","title":"Jerry Garcia live at Mann Music Center, Philadelphia, PA on 1984-08-07","downloads":141},
+{"identifier":"jg90-08-07.022379.jgb.sony.miller.ladner.sbeok.t-flac16","date":"1990-08-07","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-08-07","downloads":191},
+{"identifier":"jg90-08-07.030740.jgb.neumannKM140.darroch-paul.minches.sbeok.t-flac16","date":"1990-08-07","title":"Jerry Garcia live at Warfield Theatre, San Francisco, CA on 1990-08-07","downloads":244},
+{"identifier":"jg93-08-07.006631.jgb.neumann.shaw.popi.sbeok.t-flac16","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":249},
+{"identifier":"jg93-08-07.027359.jgb.aud.unknown.sbeok.t-flac16","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":213},
+{"identifier":"jg93-08-07.030638.jgb.fob-schoepsMK4.unknown.sbeok.t-flac16","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":165},
+{"identifier":"jg93-08-07.079045.jgb.sonics.albright.t-flac1648","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":145},
+{"identifier":"jg93-08-07.090482.jgb.sonics.severson.minches.sbeok.t-flac16","date":"1993-08-07","title":"Jerry Garcia live at Seattle Center Memorial Stadium, Seattle, WA on 1993-08-07","downloads":356}
 ]
 }

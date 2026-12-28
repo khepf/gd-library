@@ -1,25 +1,25 @@
 {
 "gd": [
-{"identifier":"gd1989-05-27.155314.ultramatrix.miller.flac24","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":3678,"avg_rating":5},
-{"identifier":"gd1989-05-27.155440.UltraMatrix.sbd.cm.miller.t.flac16","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":4076},
-{"identifier":"gd1989-05-27.156346.gardner.suraci.nak.flac1644","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":905},
-{"identifier":"gd1989-05-27.156347.gardner.suraci.nak.flac2448","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":1158,"avg_rating":5},
-{"identifier":"gd1989-05-27.pzm.russjcan.93686.sbeok.flac16","date":"1989-05-27","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":5960,"avg_rating":3},
-{"identifier":"gd1989-05-27.sbd.walker-scotton.miller.87604.sbeok.flac16","date":"1989-05-27","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":46153,"avg_rating":4.8},
-{"identifier":"gd89-05-27.sbd.clugston.6667.sbefail.shnf","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":35197,"avg_rating":4.32},
-{"identifier":"gd1993-05-27.109587.sankens.fob.bernstein.flac16","date":"1993-05-27","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":8998,"avg_rating":5},
-{"identifier":"gd1993-05-27.137258.mk41.miller.flac1648","date":"1993-05-27","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":3375},
-{"identifier":"gd1993-05-27.fob.neumann.fink-wkiltz.91374.flac16","date":"1993-05-27","venue":"Cal Expo Amphitheatre","coverage":"Sacramento, CA","downloads":7356,"avg_rating":4.33},
-{"identifier":"gd1993-05-27.fob.schoeps.gems.100800.flac16","date":"1993-05-27","venue":"Cal Expo Amphitheatre","coverage":"Sacramento, CA","downloads":4788},
-{"identifier":"gd93-05-27.sbd.georges.1932.sbeok.shnf","date":"1993-05-27","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":19154,"avg_rating":4},
-{"identifier":"gd93-05-27.sbd.miller.27777.sbeok.flac","date":"1993-05-27","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":27420,"avg_rating":4.18}
+{"identifier":"gd1989-05-27.155314.ultramatrix.miller.flac24","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":3681,"avg_rating":5},
+{"identifier":"gd1989-05-27.155440.UltraMatrix.sbd.cm.miller.t.flac16","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":4086},
+{"identifier":"gd1989-05-27.156346.gardner.suraci.nak.flac1644","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":928},
+{"identifier":"gd1989-05-27.156347.gardner.suraci.nak.flac2448","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":1171,"avg_rating":5},
+{"identifier":"gd1989-05-27.pzm.russjcan.93686.sbeok.flac16","date":"1989-05-27","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":5980,"avg_rating":3},
+{"identifier":"gd1989-05-27.sbd.walker-scotton.miller.87604.sbeok.flac16","date":"1989-05-27","venue":"Oakland-Alameda County Coliseum Stadium","coverage":"Oakland, CA","downloads":46201,"avg_rating":4.8},
+{"identifier":"gd89-05-27.sbd.clugston.6667.sbefail.shnf","date":"1989-05-27","venue":"Oakland-Alameda County Stadium","coverage":"Oakland, CA","downloads":35252,"avg_rating":4.32},
+{"identifier":"gd1993-05-27.109587.sankens.fob.bernstein.flac16","date":"1993-05-27","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":9028,"avg_rating":5},
+{"identifier":"gd1993-05-27.137258.mk41.miller.flac1648","date":"1993-05-27","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":3377},
+{"identifier":"gd1993-05-27.fob.neumann.fink-wkiltz.91374.flac16","date":"1993-05-27","venue":"Cal Expo Amphitheatre","coverage":"Sacramento, CA","downloads":7371,"avg_rating":4.33},
+{"identifier":"gd1993-05-27.fob.schoeps.gems.100800.flac16","date":"1993-05-27","venue":"Cal Expo Amphitheatre","coverage":"Sacramento, CA","downloads":4790},
+{"identifier":"gd93-05-27.sbd.georges.1932.sbeok.shnf","date":"1993-05-27","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":19190,"avg_rating":4},
+{"identifier":"gd93-05-27.sbd.miller.27777.sbeok.flac","date":"1993-05-27","venue":"Cal Expo","coverage":"Sacramento, CA","downloads":27449,"avg_rating":4.18}
 ],
 "jg": [
-{"identifier":"jg87-05-27.020583.jgb.nak700.corley.ladner.sbeok.t-flac16","date":"1987-05-27","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1987-05-27","downloads":216},
-{"identifier":"jg89-05-27.079809.fogerty.sbd.sirmick.gems.sbeok.t-flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":193},
-{"identifier":"jg89-05-27.100114.fogerty.pzm.russjcan.sbeok.t-flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":117},
-{"identifier":"jg89-05-27.106726.fogerty.sbd.walker.scotton.miller.t-flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":144},
+{"identifier":"jg87-05-27.020583.jgb.nak700.corley.ladner.sbeok.t-flac16","date":"1987-05-27","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1987-05-27","downloads":218},
+{"identifier":"jg89-05-27.079809.fogerty.sbd.sirmick.gems.sbeok.t-flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":198},
+{"identifier":"jg89-05-27.100114.fogerty.pzm.russjcan.sbeok.t-flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":120},
+{"identifier":"jg89-05-27.106726.fogerty.sbd.walker.scotton.miller.t-flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":145},
 {"identifier":"jg89-05-27.109654.fogerty.fob-neumannKM84.hecht.t-flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":82},
-{"identifier":"jg89-05-27.109655.fogerty.mtx.amdig.flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":198}
+{"identifier":"jg89-05-27.109655.fogerty.mtx.amdig.flac16","date":"1989-05-27","title":"Jerry Garcia live at Oakland-Alameda County Coliseum Stadium, Oakland, CA on 1989-05-27","downloads":201}
 ]
 }

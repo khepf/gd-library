@@ -1,24 +1,24 @@
 {
 "gd": [
-{"identifier":"gd70-03-07.aud.hanno.6156.sbeok.shnf","date":"1970-03-07","venue":"Civic Auditorium","coverage":"Santa Monica, CA","downloads":51961,"avg_rating":3.59},
-{"identifier":"gd1981-03-07.128755.senn421.wise.minches.flac16","date":"1981-03-07","venue":"Cole Field House, U of Maryland","coverage":"College Park, MD","downloads":11667},
-{"identifier":"gd1981-03-07.128812.senn421.wise.minches.flac2496","date":"1981-03-07","venue":"Cole Field House, U of Maryland","coverage":"College Park, MD","downloads":4720},
-{"identifier":"gd1981-03-07.174923.Bernstein.MasterCassettes.t-flac2496","date":"1981-03-07","venue":"Cole Field House, University Of Maryland","coverage":"College Park, MD","downloads":886},
-{"identifier":"gd1981-03-07.nak700.glassberg.motb.82370.sbeok.flac16","date":"1981-03-07","venue":"Cole Field House","coverage":"College Park, MD","downloads":30133,"avg_rating":4.5},
-{"identifier":"gd1981-03-07.nak700.glassberg.motb.82371.sbeok.flac24","date":"1981-03-07","venue":"Cole Field House","coverage":"College Park, MD","downloads":17116,"avg_rating":5},
-{"identifier":"gd81-03-07.naks.munder.6961.sbeok.shnf","date":"1981-03-07","venue":"Cole Field House, U of Maryland","coverage":"College Park, MD","downloads":34622,"avg_rating":3.67},
-{"identifier":"gd81-03-07complete.aud-wise.senn421.22933.sbeok.shnf","date":"1981-03-07","venue":"Cole Field House, U of Maryland","coverage":"College Park, MD","downloads":105498,"avg_rating":4.12}
+{"identifier":"gd70-03-07.aud.hanno.6156.sbeok.shnf","date":"1970-03-07","venue":"Civic Auditorium","coverage":"Santa Monica, CA","downloads":52022,"avg_rating":3.59},
+{"identifier":"gd1981-03-07.128755.senn421.wise.minches.flac16","date":"1981-03-07","venue":"Cole Field House, U of Maryland","coverage":"College Park, MD","downloads":11687},
+{"identifier":"gd1981-03-07.128812.senn421.wise.minches.flac2496","date":"1981-03-07","venue":"Cole Field House, U of Maryland","coverage":"College Park, MD","downloads":4730},
+{"identifier":"gd1981-03-07.174923.Bernstein.MasterCassettes.t-flac2496","date":"1981-03-07","venue":"Cole Field House, University Of Maryland","coverage":"College Park, MD","downloads":915},
+{"identifier":"gd1981-03-07.nak700.glassberg.motb.82370.sbeok.flac16","date":"1981-03-07","venue":"Cole Field House","coverage":"College Park, MD","downloads":30211,"avg_rating":4.5},
+{"identifier":"gd1981-03-07.nak700.glassberg.motb.82371.sbeok.flac24","date":"1981-03-07","venue":"Cole Field House","coverage":"College Park, MD","downloads":17148,"avg_rating":5},
+{"identifier":"gd81-03-07.naks.munder.6961.sbeok.shnf","date":"1981-03-07","venue":"Cole Field House, U of Maryland","coverage":"College Park, MD","downloads":34703,"avg_rating":3.67},
+{"identifier":"gd81-03-07complete.aud-wise.senn421.22933.sbeok.shnf","date":"1981-03-07","venue":"Cole Field House, U of Maryland","coverage":"College Park, MD","downloads":105546,"avg_rating":4.12}
 ],
 "jg": [
-{"identifier":"jg73-03-07.31501.ms.sbd.partial.unknown.sbeok.flac16","date":"1973-03-07","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1973-03-07","downloads":316},
-{"identifier":"jg75-03-07.023338.lom.early.aud.unknown.powell-ladner.t-flac16","date":"1975-03-07","title":"Jerry Garcia live at Pitschell Players Cabaret, Los Angeles, CA on 1975-03-07","downloads":132},
-{"identifier":"jg75-03-07.141873.lom.aud.unknown.knudsen.gems.t-flac1648","date":"1975-03-07","title":"Jerry Garcia live at Pitschell Players Cabaret, Los Angeles, CA on 1975-03-07","downloads":122},
-{"identifier":"jg79-03-07.006364.recon.sbd.metz.sbefixed.t-flac16","date":"1979-03-07","title":"Jerry Garcia live at Rancho Nicasio, Nicasio, CA on 1979-03-07","downloads":277},
-{"identifier":"jg80-03-07.014594.jgb.sonyECM99.angus-hart.jupille.sbeok.t-flac16","date":"1980-03-07","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-03-07","downloads":251},
-{"identifier":"jg82-03-07.025945.jgb.fm.misSHN.sbeok.t-flac16","date":"1982-03-07","title":"Jerry Garcia live at The Saddle Rack, San Jose, CA on 1982-03-07","downloads":215},
-{"identifier":"jg82-03-07.097487.jgb.aud.burrowes.minches.t-flac16","date":"1982-03-07","title":"Jerry Garcia live at The Saddle Rack, San Jose, CA on 1982-03-07","downloads":180},
-{"identifier":"jg82-03-07.107838.jgb.sbd.knudsen.smith.motb.0143.flac16","date":"1982-03-07","title":"Jerry Garcia live at The Saddle Rack, San Jose, CA on 1982-03-07","downloads":451},
-{"identifier":"jg82-03-07.138596.jgb.pre-fm","date":"1982-03-07","title":"Jerry Garcia live at The Saddle Rack, San Jose, CA on 1982-03-07","downloads":249},
+{"identifier":"jg73-03-07.31501.ms.sbd.partial.unknown.sbeok.flac16","date":"1973-03-07","title":"Jerry Garcia live at Keystone, Berkeley, CA on 1973-03-07","downloads":321},
+{"identifier":"jg75-03-07.023338.lom.early.aud.unknown.powell-ladner.t-flac16","date":"1975-03-07","title":"Jerry Garcia live at Pitschell Players Cabaret, Los Angeles, CA on 1975-03-07","downloads":135},
+{"identifier":"jg75-03-07.141873.lom.aud.unknown.knudsen.gems.t-flac1648","date":"1975-03-07","title":"Jerry Garcia live at Pitschell Players Cabaret, Los Angeles, CA on 1975-03-07","downloads":135},
+{"identifier":"jg79-03-07.006364.recon.sbd.metz.sbefixed.t-flac16","date":"1979-03-07","title":"Jerry Garcia live at Rancho Nicasio, Nicasio, CA on 1979-03-07","downloads":279},
+{"identifier":"jg80-03-07.014594.jgb.sonyECM99.angus-hart.jupille.sbeok.t-flac16","date":"1980-03-07","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1980-03-07","downloads":255},
+{"identifier":"jg82-03-07.025945.jgb.fm.misSHN.sbeok.t-flac16","date":"1982-03-07","title":"Jerry Garcia live at The Saddle Rack, San Jose, CA on 1982-03-07","downloads":223},
+{"identifier":"jg82-03-07.097487.jgb.aud.burrowes.minches.t-flac16","date":"1982-03-07","title":"Jerry Garcia live at The Saddle Rack, San Jose, CA on 1982-03-07","downloads":181},
+{"identifier":"jg82-03-07.107838.jgb.sbd.knudsen.smith.motb.0143.flac16","date":"1982-03-07","title":"Jerry Garcia live at The Saddle Rack, San Jose, CA on 1982-03-07","downloads":462},
+{"identifier":"jg82-03-07.138596.jgb.pre-fm","date":"1982-03-07","title":"Jerry Garcia live at The Saddle Rack, San Jose, CA on 1982-03-07","downloads":251},
 {"identifier":"jg83-03-07.102491.jgb.aud.unknown.tenner.t-flac16","date":"1983-03-07","title":"Jerry Garcia live at The Stone, San Francisco, CA on 1983-03-07","downloads":151}
 ]
 }

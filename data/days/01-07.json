@@ -1,16 +1,16 @@
 {
 "gd": [
-{"identifier":"gd1978-01-07.127345.mtx.dusborne.flac16","date":"1978-01-07","venue":"Golden Hall, Community Concourse","coverage":"San Diego, CA","downloads":19192,"avg_rating":4.33},
-{"identifier":"gd1978-01-07.152609.sbd.miller.flac1644","date":"1978-01-07","venue":"Golden Hall, Community Concourse","coverage":"San Diego, CA","downloads":8058,"avg_rating":4.67},
-{"identifier":"gd1978-01-07.aud.unknown.89474.sbeok.flac16","date":"1978-01-07","venue":"Golden Hall","coverage":"San Diego, CA","downloads":37921,"avg_rating":3.93},
-{"identifier":"gd1978-01-07.sbd.clugston.7204.sbeok.shnf","date":"1978-01-07","venue":"Golden Hall - San Diego Community Concourse","coverage":"San Diego, CA","downloads":27161,"avg_rating":4.5},
-{"identifier":"gd78-01-07.sbd.cotsman.17806.sbeok.shnf","date":"1978-01-07","venue":"Golden Hall, Community Concourse","coverage":"San Diego, CA","downloads":50736,"avg_rating":4.15},
-{"identifier":"gd1979-01-07.nak300-wagner.miller.87739.flac16","date":"1979-01-07","venue":"Madison Square Garden","coverage":"New York City, NY","downloads":37336,"avg_rating":3.86},
-{"identifier":"gd79-01-07.aud.vernon.16467.sbeok.shnf","date":"1979-01-07","venue":"Madison Square Garden","coverage":"New York, NY","downloads":91590,"avg_rating":3.91}
+{"identifier":"gd1978-01-07.127345.mtx.dusborne.flac16","date":"1978-01-07","venue":"Golden Hall, Community Concourse","coverage":"San Diego, CA","downloads":19203,"avg_rating":4.33},
+{"identifier":"gd1978-01-07.152609.sbd.miller.flac1644","date":"1978-01-07","venue":"Golden Hall, Community Concourse","coverage":"San Diego, CA","downloads":8106,"avg_rating":4.67},
+{"identifier":"gd1978-01-07.aud.unknown.89474.sbeok.flac16","date":"1978-01-07","venue":"Golden Hall","coverage":"San Diego, CA","downloads":38015,"avg_rating":3.93},
+{"identifier":"gd1978-01-07.sbd.clugston.7204.sbeok.shnf","date":"1978-01-07","venue":"Golden Hall - San Diego Community Concourse","coverage":"San Diego, CA","downloads":27189,"avg_rating":4.5},
+{"identifier":"gd78-01-07.sbd.cotsman.17806.sbeok.shnf","date":"1978-01-07","venue":"Golden Hall, Community Concourse","coverage":"San Diego, CA","downloads":50746,"avg_rating":4.15},
+{"identifier":"gd1979-01-07.nak300-wagner.miller.87739.flac16","date":"1979-01-07","venue":"Madison Square Garden","coverage":"New York City, NY","downloads":37381,"avg_rating":3.86},
+{"identifier":"gd79-01-07.aud.vernon.16467.sbeok.shnf","date":"1979-01-07","venue":"Madison Square Garden","coverage":"New York, NY","downloads":91668,"avg_rating":3.91}
 ],
 "jg": [
-{"identifier":"jg76-01-07.004466.jgjb.rehearsal.sbd.kingston.sbeok.t-flac16","date":"1976-01-07","title":"Jerry Garcia live at Club Front, San Rafael, CA on 1976-01-07","downloads":97},
-{"identifier":"jg76-01-07.008385.jgjb.sbd.tjs.t-flac16","date":"1976-01-07","title":"Jerry Garcia live at Club Front, San Rafael, CA on 1976-01-07","downloads":374},
-{"identifier":"jg76-01-07.028366.jgjb.sbd.sbeok.t-flac16","date":"1976-01-07","title":"Jerry Garcia live at Club Front, San Rafael, CA on 1976-01-07","downloads":299}
+{"identifier":"jg76-01-07.004466.jgjb.rehearsal.sbd.kingston.sbeok.t-flac16","date":"1976-01-07","title":"Jerry Garcia live at Club Front, San Rafael, CA on 1976-01-07","downloads":98},
+{"identifier":"jg76-01-07.008385.jgjb.sbd.tjs.t-flac16","date":"1976-01-07","title":"Jerry Garcia live at Club Front, San Rafael, CA on 1976-01-07","downloads":391},
+{"identifier":"jg76-01-07.028366.jgjb.sbd.sbeok.t-flac16","date":"1976-01-07","title":"Jerry Garcia live at Club Front, San Rafael, CA on 1976-01-07","downloads":308}
 ]
 }

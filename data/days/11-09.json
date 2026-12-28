@@ -1,27 +1,27 @@
 {
 "gd": [
-{"identifier":"gd1970-11-09.179391.aud.andref.flac2448","date":"1970-11-09","venue":"Action House","coverage":"Island Park, NY","downloads":386},
+{"identifier":"gd1970-11-09.179391.aud.andref.flac2448","date":"1970-11-09","venue":"Action House","coverage":"Island Park, NY","downloads":399},
 {"identifier":"gd70-11-09.aud.hanno.7591.sbeok.shnf","date":"1970-11-09","venue":"Action House","coverage":"Island Park, NY","downloads":23234,"avg_rating":3.58},
 {"identifier":"gd73-11-09.sbd.kaplan.2657.sbefail.shnf","date":"1973-11-09","venue":"Winterland Arena","coverage":"San Francisco, CA","downloads":79305,"avg_rating":4.67},
-{"identifier":"gd1979-11-09.150448.sbd.gems.flac16","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":12544,"avg_rating":5},
-{"identifier":"gd1979-11-09.152437.shure-stevenson-onemoreshot.flacf","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":1773,"avg_rating":4},
-{"identifier":"gd1979-11-09.169522.akg.220e.wagner.miller.clugston.flac1648","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":416},
-{"identifier":"gd1979-11-09.169523.akg.220e.wagner.miller.clugston.flac2496","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":815},
-{"identifier":"gd1979-11-09.169947.mtx.chapin.flac1644","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":904},
-{"identifier":"gd1979-11-09.aud-unknown.andrewf.79702.flac16","date":"1979-11-09","venue":"Memorial Auditorium","coverage":"Buffalo, NY","downloads":11422,"avg_rating":4.2},
-{"identifier":"gd1979-11-09.aud.dennisc-andrewf.76499.flac16","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":3557},
-{"identifier":"gd1979-11-09.sbd.stern.tetzeli.fix-318.34936.reflac.flac16","date":"1979-11-09","venue":"Buffalo Auditorium","coverage":"Buffalo, NY","downloads":43643,"avg_rating":4.4},
-{"identifier":"gd79-11-09.sbd.stern.318.sbeok.shnf","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":62955,"avg_rating":4.52}
+{"identifier":"gd1979-11-09.150448.sbd.gems.flac16","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":12672,"avg_rating":5},
+{"identifier":"gd1979-11-09.152437.shure-stevenson-onemoreshot.flacf","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":1807,"avg_rating":4},
+{"identifier":"gd1979-11-09.169522.akg.220e.wagner.miller.clugston.flac1648","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":432},
+{"identifier":"gd1979-11-09.169523.akg.220e.wagner.miller.clugston.flac2496","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":848},
+{"identifier":"gd1979-11-09.169947.mtx.chapin.flac1644","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":956},
+{"identifier":"gd1979-11-09.aud-unknown.andrewf.79702.flac16","date":"1979-11-09","venue":"Memorial Auditorium","coverage":"Buffalo, NY","downloads":11471,"avg_rating":4.2},
+{"identifier":"gd1979-11-09.aud.dennisc-andrewf.76499.flac16","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":3569},
+{"identifier":"gd1979-11-09.sbd.stern.tetzeli.fix-318.34936.reflac.flac16","date":"1979-11-09","venue":"Buffalo Auditorium","coverage":"Buffalo, NY","downloads":43770,"avg_rating":4.4},
+{"identifier":"gd79-11-09.sbd.stern.318.sbeok.shnf","date":"1979-11-09","venue":"Community War Memorial Auditorium","coverage":"Buffalo, NY","downloads":63026,"avg_rating":4.52}
 ],
 "jg": [
-{"identifier":"jg74-11-09.008661.jgms.late.akg190e.slabicky.jjoops.sbeok.t-flac16","date":"1974-11-09","title":"Jerry Garcia live at Capitol Theatre, Passaic, NJ on 1974-11-09","downloads":236},
-{"identifier":"jg82-11-09.089126.jgb.aud-senn421.levene.sbefail.flac16","date":"1982-11-09","title":"Jerry Garcia live at E.M. Loew's Center for the Performing Arts, Worcester, MA on 1982-11-09","downloads":267},
-{"identifier":"jg82-11-09.110490.jgb.nak700.rolfe.miller.t-flac16","date":"1982-11-09","title":"Jerry Garcia live at E.M. Loew's Center for the Performing Arts, Worcester, MA on 1982-11-09","downloads":271},
-{"identifier":"jg82-11-09.123304.jgb.sbd.moore.berger.t-flac16","date":"1982-11-09","title":"Jerry Garcia live at E.M. Loew's Center for the Performing Arts, Worcester, MA on 1982-11-09","downloads":157},
-{"identifier":"jg91-11-09.004368.jgb.fob-schoepsMK4.unknown.sbeok.t-flac16","date":"1991-11-09","title":"Jerry Garcia live at Hampton Coliseum, Hampton, VA on 1991-11-09","downloads":289},
-{"identifier":"jg91-11-09.085796.jgb.fob-schoepsMK4.brennecke.herrold.t-flac1648","date":"1991-11-09","title":"Jerry Garcia live at Hampton Coliseum, Hampton, VA on 1991-11-09","downloads":183},
-{"identifier":"jg91-11-09.096602.jgb.nak300.bleich.sirmick.sbeok.t-flac16","date":"1991-11-09","title":"Jerry Garcia live at Hampton Coliseum, Hampton, VA on 1991-11-09","downloads":364},
-{"identifier":"jg93-11-09.011925.jgb.fob-schoepsMK4.unknown.sbeok.t-flac16","date":"1993-11-09","title":"Jerry Garcia live at Cumberland County Civic Center, Portland, ME on 1993-11-09","downloads":89},
-{"identifier":"jg93-11-09.096488.jgb.fob-schoepsMK4.unknown.miller.sbeok.t-flac16","date":"1993-11-09","title":"Jerry Garcia live at Cumberland County Civic Center, Portland, ME on 1993-11-09","downloads":172}
+{"identifier":"jg74-11-09.008661.jgms.late.akg190e.slabicky.jjoops.sbeok.t-flac16","date":"1974-11-09","title":"Jerry Garcia live at Capitol Theatre, Passaic, NJ on 1974-11-09","downloads":246},
+{"identifier":"jg82-11-09.089126.jgb.aud-senn421.levene.sbefail.flac16","date":"1982-11-09","title":"Jerry Garcia live at E.M. Loew's Center for the Performing Arts, Worcester, MA on 1982-11-09","downloads":276},
+{"identifier":"jg82-11-09.110490.jgb.nak700.rolfe.miller.t-flac16","date":"1982-11-09","title":"Jerry Garcia live at E.M. Loew's Center for the Performing Arts, Worcester, MA on 1982-11-09","downloads":281},
+{"identifier":"jg82-11-09.123304.jgb.sbd.moore.berger.t-flac16","date":"1982-11-09","title":"Jerry Garcia live at E.M. Loew's Center for the Performing Arts, Worcester, MA on 1982-11-09","downloads":159},
+{"identifier":"jg91-11-09.004368.jgb.fob-schoepsMK4.unknown.sbeok.t-flac16","date":"1991-11-09","title":"Jerry Garcia live at Hampton Coliseum, Hampton, VA on 1991-11-09","downloads":323},
+{"identifier":"jg91-11-09.085796.jgb.fob-schoepsMK4.brennecke.herrold.t-flac1648","date":"1991-11-09","title":"Jerry Garcia live at Hampton Coliseum, Hampton, VA on 1991-11-09","downloads":187},
+{"identifier":"jg91-11-09.096602.jgb.nak300.bleich.sirmick.sbeok.t-flac16","date":"1991-11-09","title":"Jerry Garcia live at Hampton Coliseum, Hampton, VA on 1991-11-09","downloads":410},
+{"identifier":"jg93-11-09.011925.jgb.fob-schoepsMK4.unknown.sbeok.t-flac16","date":"1993-11-09","title":"Jerry Garcia live at Cumberland County Civic Center, Portland, ME on 1993-11-09","downloads":110},
+{"identifier":"jg93-11-09.096488.jgb.fob-schoepsMK4.unknown.miller.sbeok.t-flac16","date":"1993-11-09","title":"Jerry Garcia live at Cumberland County Civic Center, Portland, ME on 1993-11-09","downloads":192}
 ]
 }
